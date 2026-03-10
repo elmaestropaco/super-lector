@@ -1,0 +1,403 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Súper Lector - Pruebas de velocidad lectora</title>
+    <link rel="icon" type="image/x-icon" href="assets/branding/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="assets/branding/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/branding/apple-touch-icon.png">
+    <link rel="manifest" href="assets/branding/site.webmanifest">
+    <meta name="theme-color" content="#00bcd4">
+    <link rel="preload" href="assets/fonts/Escolar_G.woff" as="font" type="font/woff" crossorigin>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Lexend:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css?v=20260304">
+</head>
+<body class="with-floating-theme with-floating-cta">
+
+<canvas id="confetti-canvas"></canvas>
+<div class="theme-panel theme-floating">
+    <div class="theme-label">🎨 Modo de color</div>
+    <div class="theme-icons">
+        <button class="btn-theme js-theme" data-theme="default" style="background:#00bcd4;" title="Tema Día">☀️</button>
+        <button class="btn-theme js-theme" data-theme="sepia" style="background:#d4a373;" title="Tema Sepia">📖</button>
+        <button class="btn-theme js-theme" data-theme="dark" style="background:#37474f;" title="Tema Noche">🌙</button>
+    </div>
+</div>
+
+<div class="container">
+    <div class="hero-head">
+        <div class="topbar">
+            <h1 class="app-title">🚀 Súper Lector - Pruebas de velocidad lectora</h1>
+        </div>
+        <p class="subtitle">📖 Entrena tu velocidad y comprensión lectoras 📖</p>
+    </div>
+
+    <div id="fase-seleccion" class="fase activa">
+        <div style="background: rgba(0,0,0,0.03); padding: 25px; border-radius: 20px; margin-bottom: 20px;">
+            <div class="mode-header">
+                <div class="mode-tabs" role="tablist" aria-label="Modo de evaluación">
+                    <button id="tab-clasico" class="mode-tab active" data-mode="clasico" role="tab" aria-selected="true">📚 Modo normal</button>
+                    <button id="tab-crono60" class="mode-tab" data-mode="crono60" role="tab" aria-selected="false">⏳ Modo cuenta atrás 60s</button>
+                </div>
+                <button id="btn-open-onboarding" class="btn-mini mode-help-btn" type="button" aria-label="Ayuda" title="Ayuda">❓</button>
+            </div>
+            <div id="mode-subtools" class="mode-subtools">
+                <label class="mode-sound"><input type="checkbox" id="chk-sonido-60" checked> 🔔 Sonido fin 60s</label>
+            </div>
+            <div style="margin-bottom:20px;">
+                <input type="text" id="nombre-alumno" placeholder="✍️ Escribe tu nombre aquí..." style="width: 80%; max-width: 400px; text-align:center; padding: 15px; font-size: 1.2rem;">
+            </div>
+
+            <div class="select-group">
+                <div class="select-item">
+                    <label class="select-label" for="sel-ciclo">🎓 Curso</label>
+                    <select id="sel-ciclo">
+                        <option value="" disabled selected>Selecciona curso</option>
+                        <option value="pri_1_2">🌱 1º - 2º Primaria</option>
+                        <option value="pri_3_4">🚀 3º - 4º Primaria</option>
+                        <option value="pri_5_6">🏅 5º - 6º Primaria</option>
+                        <option value="eso_1_2">🎓 1º - 2º ESO</option>
+                    </select>
+                </div>
+                <div class="select-item">
+                    <label class="select-label" for="sel-genero">📚 Temática</label>
+                    <select id="sel-genero">
+                        <option value="" disabled selected>Selecciona temática</option>
+                        <option value="aleatorio">🎲 Aleatorio</option>
+                        <option value="fantasia">🧚 Fantasía</option>
+                        <option value="ciencias">🔬 Ciencias</option>
+                        <option value="humor">😂 Humor</option>
+                        <option value="noticias">📰 Noticias</option>
+                        <option value="misterio">🕵️ Misterio</option>
+                        <option value="otros">🧩 Otros</option>
+                    </select>
+                </div>
+                <div class="select-item">
+                    <label class="select-label" for="sel-dificultad">🎯 Dificultad</label>
+                    <select id="sel-dificultad">
+                        <option value="" disabled selected>Selecciona dificultad</option>
+                        <option value="aleatorio">🎲 Aleatoria</option>
+                        <option value="facil">🟢 Fácil</option>
+                        <option value="medio">🟡 Medio</option>
+                        <option value="dificil">🔴 Difícil</option>
+                    </select>
+                </div>
+                <div class="select-item">
+                    <label class="select-label" for="sel-fuente">🔤 Tipo de letra</label>
+                    <select id="sel-fuente">
+                        <option value="fuente-normal">💻 Ordenador</option>
+                        <option value="fuente-imprenta">📰 Imprenta</option>
+                        <option value="fuente-ligada">✍️ Escolar</option>
+                    </select>
+                </div>
+            </div>
+            <details id="custom-panel" class="custom-panel">
+                <summary>🧩 Mis lecturas personalizadas (utiliza tu propia lectura en este dispositivo únicamente)</summary>
+                <div class="custom-box">
+                <div class="select-group">
+                    <div class="select-item">
+                        <label class="select-label" for="custom-title">🏷️ Título (opcional)</label>
+                        <input type="text" id="custom-title" placeholder="Mi lectura de hoy">
+                    </div>
+                    <div class="select-item">
+                        <label class="select-label" for="custom-ciclo">🎓 Curso (opcional)</label>
+                        <select id="custom-ciclo">
+                            <option value="">Sin curso</option>
+                            <option value="pri_1_2">🌱 1º - 2º Primaria</option>
+                            <option value="pri_3_4">🚀 3º - 4º Primaria</option>
+                            <option value="pri_5_6">🏅 5º - 6º Primaria</option>
+                            <option value="eso_1_2">🎓 1º - 2º ESO</option>
+                        </select>
+                    </div>
+                    <div class="select-item">
+                        <label class="select-label" for="custom-genero">📚 Temática (opcional)</label>
+                        <select id="custom-genero">
+                            <option value="">Sin temática</option>
+                            <option value="fantasia">🧚 Fantasía</option>
+                            <option value="ciencias">🔬 Ciencias</option>
+                            <option value="humor">😂 Humor</option>
+                            <option value="noticias">📰 Noticias</option>
+                            <option value="misterio">🕵️ Misterio</option>
+                            <option value="otros">🧩 Otros</option>
+                        </select>
+                    </div>
+                    <div class="select-item">
+                        <label class="select-label" for="custom-dificultad">🎯 Dificultad (opcional)</label>
+                        <select id="custom-dificultad">
+                            <option value="">Sin dificultad</option>
+                            <option value="facil">🟢 Fácil</option>
+                            <option value="medio">🟡 Medio</option>
+                            <option value="dificil">🔴 Difícil</option>
+                        </select>
+                    </div>
+                    <div class="select-item">
+                        <label class="select-label" for="custom-fuente">🔤 Tipo de letra (opcional)</label>
+                        <select id="custom-fuente">
+                            <option value="">Usar la general</option>
+                            <option value="fuente-normal">💻 Ordenador</option>
+                            <option value="fuente-imprenta">📰 Imprenta</option>
+                            <option value="fuente-ligada">✍️ Escolar</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="select-item custom-content-wrap">
+                    <label class="select-label" for="custom-content">📝 Lectura (obligatoria)</label>
+                    <textarea id="custom-content" rows="5" placeholder="Escribe o pega aquí el texto..."></textarea>
+                    <div id="custom-wordcount" class="muted">Palabras: 0</div>
+                </div>
+                <div class="select-item custom-content-wrap">
+                    <label class="select-label" for="custom-questions">❓ Preguntas (opcional)</label>
+                    <textarea id="custom-questions" rows="3" placeholder="Formato por línea: Pregunta|Opción1|Opción2|Opción3|1"></textarea>
+                </div>
+                <div class="custom-actions">
+                    <button class="btn-mini" id="btn-save-custom">💾 Guardar en mi dispositivo</button>
+                    <select id="sel-custom-text"></select>
+                    <button class="btn-mini" id="btn-delete-custom">🗑️ Borrar</button>
+                </div>
+                <div class="custom-options">
+                    <label><input type="checkbox" id="chk-usar-personalizado" checked> Practicar con esta lectura</label>
+                    <label><input type="checkbox" id="chk-mezclar-personalizado"> Mezclar con textos del mismo curso, temática y dificultad</label>
+                </div>
+                </div>
+            </details>
+            <div class="inicio-actions inicio-actions-col">
+                <button id="btn-cargar-lectura">🎲 Cargar Lectura</button>
+                <a class="link-button link-button-small" href="rubricas.html">📋 Ver rúbricas (valores aproximados)</a>
+            </div>
+            <div id="contador-lecturas" class="lecturas-counter" aria-live="polite">
+                📚 Banco de lecturas: <strong id="lecturas-total">0</strong>
+                <span id="lecturas-detalle" class="lecturas-detalle"></span>
+            </div>
+            <div id="estado-datos" class="status-box" style="display:none;"></div>
+        </div>
+
+        <div id="historial-container">
+            <h3>📊 Registro de Sesión</h3>
+            <div class="historial-tools">
+                <input type="text" id="filtro-historial" placeholder="🔎 Filtrar por alumno...">
+                <button class="btn-mini" id="btn-actualizar-historial">↻ Actualizar</button>
+                <button class="btn-mini" id="btn-exportar-csv">⬇️ CSV</button>
+                <button class="btn-mini" id="btn-exportar-backup">💾 Copia</button>
+                <button class="btn-mini" id="btn-importar-backup">📥 Restaurar</button>
+                <input type="file" id="file-backup" accept=".json,application/json" style="display:none;">
+            </div>
+            <div class="perfil-box">
+                <div class="perfil-tools">
+                    <label class="select-label" for="perfil-alumno">👤 Perfil del alumno</label>
+                    <select id="perfil-alumno"></select>
+                    <button class="btn-mini" id="btn-informe-perfil">📄 Informe PDF</button>
+                </div>
+                <div class="perfil-resumen" id="perfil-resumen">Selecciona un alumno para ver su progreso.</div>
+                <canvas id="grafico-progreso" width="860" height="240"></canvas>
+            </div>
+            <table id="tabla-historial">
+                <thead><tr><th>Fecha</th><th>Alumno</th><th>Título</th><th>PPM</th><th>Nota</th><th>Copiar</th><th>Diploma</th><th>Borrar</th></tr></thead>
+                <tbody id="cuerpo-historial"></tbody>
+            </table>
+            <div class="historial-footer">
+                <button class="btn-mini danger" id="btn-borrar-todo-historial">🗑️ Borrar todo</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="fase-lectura" class="fase">
+        <div class="toolbar-lectura">
+            <h3 style="margin:0; font-size:1rem; opacity:0.8;">📖 LECTURA <span id="badge-modo-lectura" class="mode-badge">Modo normal</span></h3>
+            <div>
+                <button class="btn-mini" id="btn-font-dec">A-</button>
+                <button class="btn-mini" id="btn-font-inc">A+</button>
+                <button class="btn-mini" id="btn-regla">📏 Regla</button>
+            </div>
+        </div>
+
+        <h2 id="titulo-texto" style="color:var(--color-secondary);">...</h2>
+
+        <div id="contenedor-texto">
+            <div id="regla-lectura"></div>
+            <div id="texto-lectura" class="fuente-normal">...</div>
+        </div>
+        <div id="modo60-panel" class="modo60-panel" style="display:none;">
+            <p id="modo60-status">⏱️ Tiempo restante: 60s</p>
+            <div class="modo60-progress">
+                <div id="modo60-progress-fill" class="modo60-progress-fill"></div>
+            </div>
+            <p id="modo60-help" style="display:none;">👉 Selecciona la última palabra que has leído y confirma.</p>
+            <p id="modo60-selected" class="modo60-selected" style="display:none;">Última palabra seleccionada: -</p>
+            <div class="modo60-adjust" style="display:none;" id="modo60-adjust">
+                <button id="btn-word-minus" class="btn-mini" type="button">➖ -1 palabra</button>
+                <button id="btn-word-plus" class="btn-mini" type="button">➕ +1 palabra</button>
+            </div>
+            <button id="btn-confirmar-palabra" class="secondary" style="display:none;">✅ Confirmar última palabra</button>
+        </div>
+
+        <button id="btn-empezar">🟢 Empezar</button>
+        <button id="btn-terminar" class="stop" style="display:none;">🔴 Terminar</button>
+    </div>
+
+    <div id="fase-preguntas" class="fase">
+        <h2>🧠 Comprensión</h2>
+        <div id="cuestionario"></div>
+        <button id="btn-corregir">✅ Corregir</button>
+        <button id="btn-volver" style="display:none;" class="secondary">🏠 Inicio</button>
+    </div>
+
+    <div id="fase-resultados" class="fase">
+        <div class="result-top-actions">
+            <button id="btn-inicio-resultados-top" class="btn-mini secondary" type="button">🏠 Inicio</button>
+            <button id="btn-open-help-resultados" class="btn-mini mode-help-btn" type="button" aria-label="Ayuda de resultados" title="Ayuda de resultados">❓</button>
+        </div>
+        <h2>🎉 Resultados</h2>
+        <div id="badge-modo-resultados" class="mode-badge mode-badge-result">Modo normal</div>
+        <h3 id="nombre-resultado" style="color:var(--color-secondary);"></h3>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div>⚡ VELOCIDAD</div>
+                <div class="stat-val" id="res-ppm">0</div>
+                <div>PPM</div>
+            </div>
+            <div class="stat-card">
+                <div>🧠 COMPRENSIÓN</div>
+                <div class="stat-val" id="res-nota">0%</div>
+                <div>ACIERTOS</div>
+            </div>
+            <div class="stat-card">
+                <div>⏱️ TIEMPO</div>
+                <div class="stat-val stat-val-small" id="res-tiempo">0:00</div>
+                <div>LECTURA</div>
+            </div>
+            <div class="stat-card">
+                <div>📝 PALABRAS</div>
+                <div class="stat-val stat-val-small" id="res-palabras">0</div>
+                <div>EN TEXTO</div>
+            </div>
+        </div>
+
+        <div style="background: rgba(255, 235, 59, 0.3); padding:15px; border-radius:15px; margin-bottom:20px;">
+            <p id="mensaje-feedback" style="font-size: 1.3rem; font-weight:bold; margin:0;">...</p>
+        </div>
+
+        <button id="btn-imprimir" style="background:#5c6bc0;">🖨️ Imprimir Diploma</button>
+        <button id="btn-revisar" class="secondary">🔍 Revisar</button>
+        <button id="btn-inicio-resultados" class="secondary">🏠 Inicio</button>
+        <button id="btn-nuevo-texto">🔄 Nuevo Texto</button>
+    </div>
+</div>
+<aside id="forms-cta" aria-label="Formulario de propuesta de lecturas">
+    <h4>📝 ¿Quieres que incluyamos tus textos?</h4>
+    <p>Completa el formulario y la añadiremos lo antes posible.</p>
+    <a class="cta-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeDsak74t7nHvk4taSItgauIGP9F6DurYpuuLJzbxPJuDHMVg/viewform?usp=header" target="_blank" rel="noopener noreferrer">
+        Abrir formulario
+    </a>
+</aside>
+
+<div id="area-impresion">
+        <div class="print-diploma">
+        <div class="print-header">
+            <img class="print-logo" src="assets/branding/favicon.svg" alt="Logo">
+            <h1>🏅 Diploma de Velocidad Lectora</h1>
+            <p>Se reconoce el esfuerzo y la comprensión lectora de</p>
+            <p class="print-student" id="print-nombre"></p>
+        </div>
+
+        <div class="print-meta">
+            <p>📅 Fecha: <span id="print-fecha"></span></p>
+            <p>📖 Lectura: <span id="print-titulo"></span></p>
+        </div>
+
+        <div class="print-message" id="print-mensaje"></div>
+        <div class="print-badge" id="print-insignia"></div>
+
+        <div class="print-stats">
+            <div class="print-stat">
+                <div class="print-label">⚡ Velocidad</div>
+                <div class="print-value"><span id="print-ppm"></span> PPM</div>
+            </div>
+            <div class="print-stat">
+                <div class="print-label">🧠 Comprensión</div>
+                <div class="print-value"><span id="print-nota"></span></div>
+            </div>
+        </div>
+
+        <div class="print-footer">
+            <div class="print-sign">
+                <p>Firma del docente</p>
+                <div class="print-line"></div>
+            </div>
+            <div class="print-sign">
+                <p>Firma del alumno/a</p>
+                <div class="print-line"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<button id="btn-scroll-top" class="scroll-top-btn" aria-label="Subir arriba" title="Subir arriba">⬆️</button>
+
+<div id="onboarding-modal" class="onboarding-modal" style="display:none;" aria-hidden="true">
+    <div class="onboarding-card">
+        <h3>👋 Bienvenido/a a Súper Lector</h3>
+        <div id="onboarding-step" class="onboarding-step"></div>
+        <div class="onboarding-actions">
+            <button id="btn-onboarding-next" class="btn-mini">Siguiente</button>
+            <button id="btn-onboarding-close" class="btn-mini secondary">Cerrar</button>
+        </div>
+    </div>
+</div>
+
+<div id="help-resultados-modal" class="onboarding-modal" style="display:none;" aria-hidden="true">
+    <div class="onboarding-card">
+        <h3>❓ Ayuda: Resultados</h3>
+        <div id="help-resultados-step" class="onboarding-step"></div>
+        <div class="onboarding-actions">
+            <button id="btn-help-resultados-next" class="btn-mini">Siguiente</button>
+            <button id="btn-help-resultados-close" class="btn-mini secondary">Cerrar</button>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-main">
+        <strong>Profe Paco</strong>
+        <span> | </span>
+        <span>© 2026 Francisco Serrano Jiménez. Todos los derechos reservados.</span>
+    </div>
+    <div class="footer-links">
+        <a href="https://sites.google.com/view/elprofepaco/inicio" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm7.9 9h-3.07a15.7 15.7 0 0 0-1.39-5A8.23 8.23 0 0 1 19.9 11ZM12 4.1c.98 1.2 1.76 3.14 2.08 5.9H9.92C10.24 7.24 11.02 5.3 12 4.1ZM8.56 6a15.7 15.7 0 0 0-1.39 5H4.1A8.23 8.23 0 0 1 8.56 6ZM4.1 13h3.07a15.7 15.7 0 0 0 1.39 5A8.23 8.23 0 0 1 4.1 13ZM12 19.9c-.98-1.2-1.76-3.14-2.08-5.9h4.16c-.32 2.76-1.1 4.7-2.08 5.9ZM15.44 18a15.7 15.7 0 0 0 1.39-5h3.07A8.23 8.23 0 0 1 15.44 18Z"/>
+            </svg>
+            Web
+        </a>
+        <a href="https://www.instagram.com/tecnoyedu/" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-icon icon-instagram" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.93 1.37a1.32 1.32 0 1 1 0 2.64 1.32 1.32 0 0 1 0-2.64ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"/>
+            </svg>
+            Instagram
+        </a>
+        <a href="https://tecnologiayeducacion.substack.com/" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M3 3h18v3H3V3Zm0 5h18v2H3V8Zm0 4h18v9l-9-4-9 4v-9Z"/>
+            </svg>
+            Substack
+        </a>
+        <a href="mailto:pacoserrano.edu@gmail.com">
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm0 2v.2l9 5.6 9-5.6V7l-9 5.6L3 7.2V7Z"/>
+            </svg>
+            Contacto
+        </a>
+    </div>
+    <div class="footer-note">Herramienta educativa de uso orientativo.</div>
+</footer>
+
+<script src="js/data/biblioteca.js?v=20260304"></script>
+<script id="script-lecturas-importadas" src="data/lecturas/all.js?v=20260304" onload="window.__importadasCargadas=true" onerror="window.__importadasError=true"></script>
+<script src="js/app.js?v=20260304"></script>
+
+</body>
+</html>
