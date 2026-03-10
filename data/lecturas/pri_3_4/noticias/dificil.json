@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "92",
+        "titulo":  "Especie en las profundidades",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "Una expedición científica que exploraba el fondo del océano usando submarinos no tripulados ha descubierto una nueva especie de medusa. Este animal marino vive a más de mil metros de profundidad, donde no llega la luz del sol. Para sobrevivir en esa oscuridad total, la medusa brilla con una fascinante luz azul, un fenómeno biológico conocido como bioluminiscencia.",
+        "palabras":  58,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué herramienta tecnológica usó la expedición científica?",
+                              "opciones":  [
+                                               "submarinos no tripulados",
+                                               "buceadores profesionales",
+                                               "redes de pesca"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué profundidad vive la nueva especie descubierta?",
+                              "opciones":  [
+                                               "a cien metros",
+                                               "a más de mil metros",
+                                               "en la superficie del mar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué no hay luz del sol donde vive la medusa?",
+                              "opciones":  [
+                                               "porque siempre está nublado",
+                                               "porque el agua es oscura",
+                                               "porque está a mucha profundidad"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo se llama el fenómeno por el que la medusa brilla?",
+                              "opciones":  [
+                                               "fotosíntesis",
+                                               "bioluminiscencia",
+                                               "electricidad natural"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  93
+    },
+    {
+        "id":  "93",
+        "titulo":  "Proyecto de energía solar",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "El ayuntamiento de la ciudad ha aprobado un ambicioso plan ecológico. El objetivo es que, para el año 2030, todos los edificios públicos y colegios funcionen exclusivamente con energía solar. Para lograrlo, instalarán miles de paneles fotovoltaicos en los tejados. Esta medida reducirá drásticamente la contaminación del aire y ayudará a combatir el cambio climático en la región.",
+        "palabras":  58,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué tipo de plan ha aprobado el ayuntamiento?",
+                              "opciones":  [
+                                               "un plan de tráfico",
+                                               "un plan ecológico",
+                                               "un plan deportivo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuándo esperan alcanzar su objetivo principal?",
+                              "opciones":  [
+                                               "el año que viene",
+                                               "para el año 2030",
+                                               "en diez años"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué aparato instalarán en los tejados de los edificios?",
+                              "opciones":  [
+                                               "chimeneas nuevas",
+                                               "paneles fotovoltaicos",
+                                               "antenas de radio"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué gran problema mundial ayudará a combatir esta medida?",
+                              "opciones":  [
+                                               "el ruido de los coches",
+                                               "el cambio climático",
+                                               "la falta de agua"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  94
+    },
+    {
+        "id":  "94",
+        "titulo":  "Eclipse lunar inusual",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "El próximo martes, si el cielo está despejado, podremos observar un eclipse lunar total. Este fenómeno astronómico ocurre cuando la Tierra se interpone exactamente entre el Sol y la Luna, proyectando su enorme sombra sobre nuestro satélite. Durante unos minutos, la Luna no desaparecerá por completo, sino que se teñirá de un espectacular color rojizo, por lo que muchos la conocen popularmente como \"Luna de sangre\".",
+        "palabras":  66,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué día de la semana se podrá observar el fenómeno?",
+                              "opciones":  [
+                                               "el próximo martes",
+                                               "el fin de semana",
+                                               "el próximo lunes"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué cuerpos celestes participan directamente en este eclipse?",
+                              "opciones":  [
+                                               "Marte, la Tierra y el Sol",
+                                               "la Tierra, el Sol y la Luna",
+                                               "solo la Tierra y la Luna"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué astro proyecta su sombra sobre el satélite?",
+                              "opciones":  [
+                                               "el Sol",
+                                               "la Luna",
+                                               "la Tierra"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué color se teñirá la Luna durante el eclipse?",
+                              "opciones":  [
+                                               "de un color rojizo",
+                                               "de un color azulado",
+                                               "de blanco brillante"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  95
+    }
+]

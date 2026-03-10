@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "139",
+        "titulo":  "El ladrón de calcetines",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "Durante meses, en la casa de la familia Gómez desaparecían misteriosamente los calcetines del pie izquierdo. El padre estaba convencido de que la lavadora tenía un agujero secreto que se tragaba la ropa de algodón. Un sábado, al mover el gran sofá del salón para limpiar a fondo, descubrieron la verdad. Su gato Benito, que siempre parecía estar durmiendo plácidamente, había construido un trono real gigante juntando más de cuarenta calcetines desparejados. El felino los miró con desprecio por haber destruido su obra maestra.",
+        "palabras":  84,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué prenda desaparecía constantemente en la casa?",
+                              "opciones":  [
+                                               "los calcetines del pie derecho",
+                                               "los calcetines del pie izquierdo",
+                                               "las camisetas blancas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué extraña teoría tenía el padre sobre las desapariciones?",
+                              "opciones":  [
+                                               "que los robaba un fantasma",
+                                               "que se los llevaba el viento",
+                                               "que la lavadora se los tragaba"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuándo descubrieron la verdad de lo que pasaba?",
+                              "opciones":  [
+                                               "al mover el sofá para limpiar a fondo",
+                                               "al vaciar los cajones del armario",
+                                               "al abrir el horno de la cocina"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué había construido el gato Benito con las prendas?",
+                              "opciones":  [
+                                               "una cama para los ratones",
+                                               "una pelota gigante",
+                                               "un trono real gigante"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  140
+    },
+    {
+        "id":  "140",
+        "titulo":  "El peluquero miope",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "Don Fermín era el peluquero más simpático del pueblo, pero se negaba rotundamente a ponerse sus gafas nuevas porque decía que le hacían cara de búho triste. El día antes de las fiestas, el alcalde acudió a su salón para que le recortara un poco las patillas y le dejara presentable para el discurso oficial. Don Fermín, guiándose más por la intuición que por la vista, se equivocó de máquina cortapelo. Cuando el alcalde se miró al espejo, descubrió horrorizado que le había dejado una cresta de estilo punk en todo el centro de la cabeza.",
+        "palabras":  96,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué el peluquero Don Fermín no quería usar sus gafas?",
+                              "opciones":  [
+                                               "porque estaban rotas",
+                                               "porque decía que le hacían cara de búho triste",
+                                               "porque no veía bien con ellas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué acudió el alcalde a la peluquería?",
+                              "opciones":  [
+                                               "para teñirse el pelo de rubio",
+                                               "para afeitarse la barba larga",
+                                               "para que le recortara las patillas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué se equivocó el peluquero al hacer su trabajo?",
+                              "opciones":  [
+                                               "porque estaba hablando por teléfono",
+                                               "porque se guio por la intuición",
+                                               "porque no tenía luz en el local"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué corte de pelo le hizo accidentalmente al alcalde?",
+                              "opciones":  [
+                                               "le rapó la cabeza al cero",
+                                               "le dejó una cresta de estilo punk",
+                                               "le hizo rizos permanentes"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  141
+    },
+    {
+        "id":  "141",
+        "titulo":  "La huelga del frigorífico",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "Cansado de recibir solo sobras aburridas, el frigorífico inteligente de los señores Ruiz decidió declararse en huelga de brazos caídos. Una noche, bloqueó sus puertas electrónicas y proyectó un mensaje luminoso en su pantalla táctil: \"Exijo postres de chocolate y helados de fresa. Basta ya de brócoli congelado y tuppers con sopa sosa\". La familia intentó engañarlo dibujando un pastel en un cartón, pero la máquina, que estaba conectada a internet, buscó la receta del cartón en Google y, ofendida, comenzó a escupir cubitos de hielo por la cocina.",
+        "palabras":  89,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué electrodoméstico decidió declararse en huelga?",
+                              "opciones":  [
+                                               "el horno microondas",
+                                               "el frigorífico inteligente",
+                                               "la lavadora automática"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué alimentos exigía recibir la máquina rebelde?",
+                              "opciones":  [
+                                               "verduras frescas y pescado",
+                                               "postres de chocolate y helados de fresa",
+                                               "solo botellas de agua fría"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Con qué alimento aburrido estaba enfadado el aparato?",
+                              "opciones":  [
+                                               "con la sopa sosa y el brócoli congelado",
+                                               "con las manzanas podridas",
+                                               "con el queso curado"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo reaccionó la máquina ante el engaño de la familia?",
+                              "opciones":  [
+                                               "empezó a pitar muy fuerte",
+                                               "se apagó para siempre",
+                                               "comenzó a escupir cubitos de hielo"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  142
+    }
+]

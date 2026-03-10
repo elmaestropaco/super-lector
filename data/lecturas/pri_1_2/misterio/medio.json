@@ -1,0 +1,98 @@
+﻿[
+    {
+        "id":  "41",
+        "titulo":  "El ladrón de juguetes",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "Los juguetes del cuarto de juegos estaban desapareciendo. Faltaba un coche azul, una pelota y un osito de peluche. Sofía decidió hacer guardia por la noche con una linterna. Descubrió que su hermano pequeño los estaba metiendo en una caja secreta debajo de su cama para hacer un tesoro pirata.",
+        "palabras":  50,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué estaba desapareciendo?",
+                              "opciones":  [
+                                               "la comida",
+                                               "los juguetes",
+                                               "los libros"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué juguete faltaba además de la pelota y el osito?",
+                              "opciones":  [
+                                               "un tren",
+                                               "un coche azul",
+                                               "un avión"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Con qué hizo guardia Sofía?",
+                              "opciones":  [
+                                               "con una linterna",
+                                               "con una lupa",
+                                               "con un perro"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Para qué se llevaba los juguetes el hermano?",
+                              "opciones":  [
+                                               "para tirarlos",
+                                               "para un tesoro pirata",
+                                               "para venderlos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  42
+    },
+    {
+        "id":  "42",
+        "titulo":  "El mensaje en el espejo",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "Después de ducharse, Pablo vio unas letras escritas en el espejo empañado del baño. Ponía: \"Busca en la cocina\". Pablo fue corriendo y encontró una nota en la nevera que decía: \"Mira en el horno\". Al abrir el horno frío, ¡encontró su regalo de cumpleaños escondido!",
+        "palabras":  46,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde estaban escritas las letras?",
+                              "opciones":  [
+                                               "en un papel",
+                                               "en el espejo del baño",
+                                               "en la puerta"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A dónde le mandaba el primer mensaje?",
+                              "opciones":  [
+                                               "a su cuarto",
+                                               "al jardín",
+                                               "a la cocina"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde estaba la nota de la cocina?",
+                              "opciones":  [
+                                               "en el horno",
+                                               "en la nevera",
+                                               "en el suelo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué había escondido al final del misterio?",
+                              "opciones":  [
+                                               "un pastel",
+                                               "su regalo de cumpleaños",
+                                               "un disfraz"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  43
+    }
+]

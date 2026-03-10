@@ -1,0 +1,98 @@
+﻿[
+    {
+        "id":  "26",
+        "titulo":  "El loro policía",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "En el parque de la ciudad vive un loro verde que se escapó de una casa. Este loro aprendió a imitar el sonido del silbato de un policía. Cada vez que alguien pisa el césped o tira un papel al suelo, el loro hace \"¡Piii, piii!\". La gente se asusta y mira para todos lados buscando al policía, pero solo ven a un pájaro riéndose en la rama de un pino. Al final, el alcalde le dio una placa de juguete como premio por mantener el parque limpio.",
+        "palabras":  88,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué color es el loro?",
+                              "opciones":  [
+                                               "azul",
+                                               "rojo",
+                                               "verde"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué sonido aprendió a imitar el loro?",
+                              "opciones":  [
+                                               "una ambulancia",
+                                               "el silbato de un policía",
+                                               "el ladrido de un perro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde se esconde el loro cuando hace el sonido?",
+                              "opciones":  [
+                                               "en la rama de un pino",
+                                               "dentro de una papelera",
+                                               "en un tejado"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué le regaló el alcalde al loro?",
+                              "opciones":  [
+                                               "un silbato de verdad",
+                                               "una placa de juguete",
+                                               "una bolsa de semillas"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  27
+    },
+    {
+        "id":  "27",
+        "titulo":  "El alienígena que comía calcetines",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "Zog es un extraterrestre verde y bajito que aterrizó por error en el jardín de la familia Pérez. Zog no come hamburguesas ni verduras, ¡su comida favorita son los calcetines sucios! Entró en la casa por la ventana y se comió todos los calcetines de la cesta de la ropa. Cuando la abuela lo pilló masticando un calcetín de rayas rojas, en lugar de asustarse, le ofreció una bufanda vieja para el postre.",
+        "palabras":  73,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde aterrizó el extraterrestre Zog?",
+                              "opciones":  [
+                                               "en la escuela",
+                                               "en el jardín de la familia Pérez",
+                                               "en el techo de un coche"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es la comida favorita de Zog?",
+                              "opciones":  [
+                                               "las verduras",
+                                               "los calcetines sucios",
+                                               "los zapatos viejos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por dónde entró a la casa?",
+                              "opciones":  [
+                                               "por la puerta principal",
+                                               "por la chimenea",
+                                               "por la ventana"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le ofreció la abuela para el postre?",
+                              "opciones":  [
+                                               "un pastel",
+                                               "una bufanda vieja",
+                                               "un guante"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  28
+    }
+]

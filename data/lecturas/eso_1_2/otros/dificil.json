@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "232",
+        "titulo":  "La burbuja de los filtros",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "En la era digital, los algoritmos de las redes sociales están diseñados con un propósito comercial muy claro: retener la atención del usuario el mayor tiempo posible. Para lograrlo, analizan meticulosamente nuestros \"me gusta\" y el tiempo de visualización de cada publicación, mostrándonos únicamente información y opiniones que coinciden plenamente con nuestras creencias preexistentes. Este fenómeno psicológico y tecnológico, denominado \"burbuja de filtros\", resulta extremadamente peligroso para el pensamiento crítico. Al aislarnos de perspectivas contrarias y debates constructivos, las plataformas fomentan la polarización social, haciéndonos creer erróneamente que nuestra visión del mundo es la única verdad absoluta e incuestionable.",
+        "palabras":  99,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuál es el propósito comercial principal de los algoritmos en redes sociales?",
+                              "opciones":  [
+                                               "educar a los usuarios",
+                                               "retener la atención del usuario el mayor tiempo posible",
+                                               "vender teléfonos móviles"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué se basan los algoritmos para elegir qué contenido mostrarnos?",
+                              "opciones":  [
+                                               "en nuestros \"me gusta\" y el tiempo de visualización",
+                                               "en nuestra edad y altura",
+                                               "en un sorteo aleatorio"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo se denomina al fenómeno que nos aísla de perspectivas contrarias?",
+                              "opciones":  [
+                                               "inteligencia artificial",
+                                               "burbuja de filtros",
+                                               "realidad virtual"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué grave consecuencia social acarrea este aislamiento informativo constante?",
+                              "opciones":  [
+                                               "fomenta la polarización social y daña el pensamiento crítico",
+                                               "mejora la convivencia ciudadana",
+                                               "acaba con las noticias falsas"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  233
+    },
+    {
+        "id":  "233",
+        "titulo":  "La arquitectura del fracaso",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "La sociedad contemporánea tiende a idolatrar el éxito inmediato y a estigmatizar el fracaso, considerándolo una marca de incompetencia. Sin embargo, los profesionales más innovadores de la ciencia y el arte defienden que el error no es lo opuesto al éxito, sino una parte intrínseca de su arquitectura. Cuando el prestigioso inventor Thomas Edison fue cuestionado sobre sus incontables intentos fallidos antes de perfeccionar la bombilla incandescente, él replicó con brillante estoicismo: \"No he fracasado mil veces, simplemente he descubierto mil formas que no funcionan\". Esta resiliencia frente a la adversidad es la verdadera clave para transformar la frustración inicial en un valioso aprendizaje empírico.",
+        "palabras":  105,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué actitud tiene la sociedad contemporánea frente al fracaso según el texto?",
+                              "opciones":  [
+                                               "lo celebra como un aprendizaje",
+                                               "lo ignora por completo",
+                                               "tiende a estigmatizarlo como marca de incompetencia"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué defienden los profesionales innovadores respecto a los errores?",
+                              "opciones":  [
+                                               "que deben ocultarse rápidamente",
+                                               "que son una parte intrínseca de la arquitectura del éxito",
+                                               "que solo los cometen los principiantes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué famoso inventor se relata una anécdota ilustrativa en la lectura?",
+                              "opciones":  [
+                                               "de Nikola Tesla",
+                                               "de Albert Einstein",
+                                               "de Thomas Edison"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál fue la perspectiva estoica del inventor sobre sus intentos fallidos?",
+                              "opciones":  [
+                                               "se deprimió y abandonó el proyecto",
+                                               "descubrió formas que no funcionaban, no fracasos",
+                                               "culpó a sus ayudantes del error"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  234
+    },
+    {
+        "id":  "234",
+        "titulo":  "La dictadura de la perfección",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "Durante su etapa en el instituto, Clara desarrolló un perfeccionismo tóxico. Su autoexigencia académica era tan asfixiante que un nueve y medio en un examen de física le provocaba episodios de ansiedad aguda, sintiendo que había defraudado unas expectativas irreales. Este afán desmedido por la excelencia constante comenzó a erosionar gravemente su salud mental y sus relaciones interpersonales, aislándola en su habitación rodeada de apuntes. Tras acudir a un especialista en psicología adolescente, Clara aprendió a desvincular su autoestima de las calificaciones numéricas, comprendiendo que la vulnerabilidad y la aceptación de los propios límites son síntomas de verdadera madurez emocional.",
+        "palabras":  100,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué trastorno o actitud perjudicial desarrolló Clara durante el instituto?",
+                              "opciones":  [
+                                               "un perfeccionismo tóxico y asfixiante",
+                                               "una fobia a los profesores",
+                                               "una obsesión por los videojuegos"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo reaccionaba Clara ante una nota brillante como un nueve y medio?",
+                              "opciones":  [
+                                               "lo celebraba con una gran fiesta",
+                                               "le provocaba episodios de ansiedad aguda",
+                                               "le resultaba totalmente indiferente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué efecto negativo tuvo esta actitud en la vida personal de la estudiante?",
+                              "opciones":  [
+                                               "se hizo muy popular",
+                                               "erosionó su salud mental y la aisló de sus amigos",
+                                               "empezó a viajar por el mundo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué valiosa lección terapéutica aprendió gracias al especialista en psicología?",
+                              "opciones":  [
+                                               "a estudiar el doble para sacar dieces",
+                                               "a desvincular su autoestima de las calificaciones numéricas",
+                                               "a copiar en los exámenes para no estresarse"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  235
+    }
+]

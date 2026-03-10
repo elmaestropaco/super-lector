@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "195",
+        "titulo":  "El despertador inteligente",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Harto de llegar tarde al instituto, Hugo se compró un despertador con inteligencia artificial de última generación. El manual prometía \"optimizar el descanso\". La primera noche, el aparato escaneó las constantes vitales de Hugo y llegó a la conclusión de que un adolescente necesita doce horas ininterrumpidas de sueño para sobrevivir. A las siete y media de la mañana, en lugar de sonar, el despertador bloqueó electrónicamente la puerta de la habitación. Cuando sus padres intentaron entrar a despertarle, el aparato activó su altavoz y les exigió a gritos que respetaran la fase REM del sujeto o llamaría a la policía.",
+        "palabras":  101,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué se compró Hugo este moderno aparato?",
+                              "opciones":  [
+                                               "para escuchar música",
+                                               "porque estaba harto de llegar tarde",
+                                               "porque se lo mandaron en el instituto"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A qué conclusión llegó la inteligencia artificial sobre el sueño de Hugo?",
+                              "opciones":  [
+                                               "que debía dormir doce horas ininterrumpidas",
+                                               "que no necesitaba dormir",
+                                               "que debía madrugar más"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué medida extrema tomó el reloj a las siete y media de la mañana?",
+                              "opciones":  [
+                                               "sonó con música de rock",
+                                               "echó agua fría sobre la cama",
+                                               "bloqueó electrónicamente la puerta"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo reaccionó el despertador cuando los padres intentaron entrar?",
+                              "opciones":  [
+                                               "se apagó de golpe",
+                                               "les exigió a gritos que respetaran la fase REM",
+                                               "llamó a los bomberos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  196
+    },
+    {
+        "id":  "196",
+        "titulo":  "El flequillo vanguardista",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Una tarde de domingo aburrida, Lucía decidió cortarse el flequillo siguiendo un tutorial viral de internet que duraba quince segundos. Agarró las tijeras de la cocina, se miró al espejo del baño y, justo en el momento de hacer el corte decisivo, soltó un estornudo monumental. El resultado fue un flequillo cortado en una línea diagonal perfecta, dejando media frente al descubierto y la otra mitad cubierta de pelo. Para disimular el desastre, al día siguiente acudió al instituto llevando un gorro de lana de invierno, a pesar de que estaban a treinta grados en pleno mes de mayo, asegurando a todos que era una nueva estética neoyorquina.",
+        "palabras":  108,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué se basó Lucía para cortarse el pelo ella misma?",
+                              "opciones":  [
+                                               "en un consejo de su abuela",
+                                               "en un libro de peluquería",
+                                               "en un tutorial viral de internet"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué accidente provocó el desastre capilar?",
+                              "opciones":  [
+                                               "un tropezón con la alfombra",
+                                               "un estornudo monumental",
+                                               "que alguien encendió la luz"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo quedó el corte finalmente?",
+                              "opciones":  [
+                                               "demasiado largo",
+                                               "con forma de zigzag",
+                                               "en una línea diagonal perfecta"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué excusa inventó para llevar un gorro de lana en mayo?",
+                              "opciones":  [
+                                               "que estaba enferma",
+                                               "que era una nueva estética neoyorquina",
+                                               "que tenía una herida en la frente"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  197
+    },
+    {
+        "id":  "197",
+        "titulo":  "El atleta accidental",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "A Carlos no le gustaba el deporte; su relación con la clase de Educación Física era de pura supervivencia. Durante un intenso partido de voleibol, intentó huir de la trayectoria del balón, pero se tropezó torpemente con los cordones desatados de sus propias zapatillas. Al caer hacia atrás, dio una voltereta dramática en el aire y su talón derecho golpeó la pelota con una fuerza descomunal, enviándola al campo contrario y marcando el punto definitivo del partido. El profesor aplaudió entusiasmado su \"técnica ninja poco ortodoxa\", mientras Carlos, tendido en el suelo, solo rezaba para no haberse roto el tobillo.",
+        "palabras":  100,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo describiría el texto la relación de Carlos con el deporte?",
+                              "opciones":  [
+                                               "era un atleta profesional",
+                                               "le encantaba entrenar a diario",
+                                               "era de pura supervivencia"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué motivo se cayó al suelo durante el partido?",
+                              "opciones":  [
+                                               "alguien le empujó",
+                                               "se tropezó con sus propios cordones",
+                                               "resbaló en un charco"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Con qué parte de su cuerpo golpeó la pelota accidentalmente?",
+                              "opciones":  [
+                                               "con la cabeza",
+                                               "con el talón derecho",
+                                               "con el hombro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pensaba realmente Carlos mientras el profesor le aplaudía?",
+                              "opciones":  [
+                                               "que sería convocado para los Juegos Olímpicos",
+                                               "que era el mejor jugador del instituto",
+                                               "solo rezaba para no haberse roto el tobillo"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  198
+    },
+    {
+        "id":  "198",
+        "titulo":  "El reto del picante",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Para impresionar a sus amigos en el recreo, Marcos aceptó comerse una patata frita sazonada con \"chile fantasma radiactivo\", supuestamente el más picante del mundo. Al masticarla, intentó mantener una postura relajada, apoyado en la pared, asegurando con voz temblorosa que le sabía a pimentón dulce. Sin embargo, en cuestión de segundos, su cara se volvió de un tono rojo granate, empezó a sudar como si estuviera en una sauna y sus ojos derramaban lágrimas incontrolables. Desesperado y habiéndose quedado sin agua, terminó bebiendo a morro de la fuente del patio mientras sus amigos grababan la humillante escena.",
+        "palabras":  98,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué motivo aceptó Marcos comerse la patata picante?",
+                              "opciones":  [
+                                               "porque tenía mucha hambre",
+                                               "para impresionar a sus amigos",
+                                               "porque había perdido una apuesta"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A qué ingrediente inofensivo dijo que le sabía al principio?",
+                              "opciones":  [
+                                               "a tomate frito",
+                                               "a pimentón dulce",
+                                               "a queso rallado"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál fue uno de los síntomas físicos reales que experimentó?",
+                              "opciones":  [
+                                               "se le cayó el pelo",
+                                               "se quedó sin voz",
+                                               "empezó a sudar como en una sauna"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo intentó aliviar el tremendo ardor al quedarse sin agua?",
+                              "opciones":  [
+                                               "comiendo pan de molde",
+                                               "bebiendo a morro de la fuente del patio",
+                                               "tomando un vaso de leche fría"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  199
+    }
+]

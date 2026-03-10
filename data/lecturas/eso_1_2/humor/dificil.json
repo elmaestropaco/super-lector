@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "202",
+        "titulo":  "La tragedia del router",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "Justo en el preciso instante en que David se sentó a disputar la esperadísima gran final de su torneo de videojuegos online, las luces verdes de su router parpadearon dos veces y se volvieron de un fatídico color rojo sangre. David cayó de rodillas ante el aparato de plástico, tratándolo como a un paciente a punto de morir en una serie de médicos. Empezó a realizarle una especie de reanimación cardiopulmonar presionando agresivamente el botón de \"Reset\" mientras le suplicaba a gritos: \"¡No vayas hacia la luz, quédate conmigo!\". El drama concluyó cuando su abuela se asomó al pasillo y confesó, escoba en mano, que había desenchufado \"esa cajita negra con antenas\" para poder conectar la aspiradora.",
+        "palabras":  117,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué momento crítico ocurrió el incidente informático?",
+                              "opciones":  [
+                                               "mientras veía una película",
+                                               "justo al empezar la gran final de su torneo online",
+                                               "cuando estaba descargando un libro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color se volvieron las luces del aparato?",
+                              "opciones":  [
+                                               "verde fluorescente",
+                                               "azul oscuro",
+                                               "rojo sangre"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo reaccionó David ante la desconexión del aparato?",
+                              "opciones":  [
+                                               "llamó a la compañía telefónica",
+                                               "se fue a dormir enfadado",
+                                               "le hizo \"reanimación\" presionando el botón Reset"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién era la verdadera responsable del terrible apagón digital?",
+                              "opciones":  [
+                                               "un hacker ruso",
+                                               "su abuela con la aspiradora",
+                                               "el perro que mordió el cable"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  203
+    },
+    {
+        "id":  "203",
+        "titulo":  "El mosquito filosófico",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "Eran las tres de la madrugada en pleno agosto y una guerra psicológica se libraba en la habitación de Álex. Un único mosquito le impedía dormir. Sin embargo, no volaba de forma normal, sino trazando complejas figuras geométricas en el aire y zumbando cerca de su oreja con lo que Álex interpretó como un tono de burla y superioridad intelectual. Armado con una revista enrollada a modo de espada samurái, Álex pasó una hora persiguiendo al insecto, destrozando sus propios pósteres y tirando una lámpara al suelo. Al final, exhausto y bañado en sudor, vio al mosquito posarse plácidamente sobre la punta de su nariz. Álex, asumiendo la derrota total, suspiró y decidió que el mosquito era ahora el dueño legal de la habitación.",
+        "palabras":  124,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué mes y a qué hora transcurre este enfrentamiento?",
+                              "opciones":  [
+                                               "en diciembre a las doce",
+                                               "en agosto a las tres de la madrugada",
+                                               "en abril a media tarde"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué peculiaridad tenía el vuelo de este molesto insecto?",
+                              "opciones":  [
+                                               "volaba muy lento y en círculos",
+                                               "trazaba complejas figuras geométricas",
+                                               "chocaba continuamente contra el cristal"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué arma improvisada empuñó Álex durante su batalla?",
+                              "opciones":  [
+                                               "una zapatilla sucia",
+                                               "un cojín de plumas",
+                                               "una revista enrollada a modo de espada"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál fue el acto final que hizo que Álex asumiera la derrota?",
+                              "opciones":  [
+                                               "el mosquito se marchó volando",
+                                               "el mosquito se posó plácidamente en su nariz",
+                                               "el mosquito llamó a otros amigos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  204
+    },
+    {
+        "id":  "204",
+        "titulo":  "La obra maestra accidental",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "En la soporífera clase de Educación Plástica, Samuel cometió el error de apoyar el codo sobre un tarro abierto de témpera negra. Al levantar el brazo sobresaltado, derramó toda su paleta de colores turbios y oscuros directamente sobre el lienzo blanco impoluto que debía entregar. Presa del pánico más absoluto, frotó los manchurrones con el codo de su sudadera intentando limpiarlo, esparciendo el desastre aún más. En ese momento, el excéntrico profesor de arte pasó por su lado, soltó un dramático grito de asombro y calificó la mancha como \"una representación cruda y visceral de la angustia existencial adolescente\". Le puso un diez, y Samuel asintió con cara de intelectual, ocultando el pañuelo de papel que llevaba en la otra mano.",
+        "palabras":  121,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué accidente provocó el desastre en el lienzo de Samuel?",
+                              "opciones":  [
+                                               "alguien le tiró agua",
+                                               "apoyó el codo sobre un tarro de témpera",
+                                               "el viento volcó los pinceles"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo intentó solucionar desesperadamente la mancha de pintura?",
+                              "opciones":  [
+                                               "frotando con el codo de su sudadera",
+                                               "lavándolo en el grifo",
+                                               "pintando una flor encima"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué opinión le mereció el resultado al excéntrico profesor de arte?",
+                              "opciones":  [
+                                               "le pareció una falta de respeto al arte",
+                                               "dijo que era una representación de la angustia adolescente",
+                                               "pensó que estaba sin terminar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo reaccionó Samuel al recibir la máxima nota por su error?",
+                              "opciones":  [
+                                               "confesó la verdad inmediatamente",
+                                               "rompió el lienzo llorando",
+                                               "asintió con cara de intelectual disimulando"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  205
+    }
+]

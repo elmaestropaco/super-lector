@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "162",
+        "titulo":  "La herencia invisible",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "El excéntrico millonario Lord Harrington falleció dejando como única herencia a su familia un pergamino completamente en blanco dentro de un marco de oro. Sus avariciosos sobrinos, furiosos, pensaron que era una burla final y tiraron el cuadro a la basura. Sin embargo, la astuta sirvienta, recordando la pasión de su antiguo jefe por la química, rescató el pergamino y lo sostuvo con cuidado sobre la llama de una vela. El calor hizo reaccionar la tinta invisible, a base de jugo de limón, revelando el verdadero testamento: toda su fortuna iba destinada al orfanato local.",
+        "palabras":  95,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto físico dejó el millonario como única herencia visible?",
+                              "opciones":  [
+                                               "un pergamino en blanco en un marco",
+                                               "un baúl lleno de piedras",
+                                               "un libro sin páginas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué afición del difunto fue la clave absoluta para resolver el enigma?",
+                              "opciones":  [
+                                               "su pasión por los caballos",
+                                               "su amor por la literatura",
+                                               "su pasión por la química"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Con qué ingenioso método reveló la sirvienta el mensaje oculto?",
+                              "opciones":  [
+                                               "mojándolo en agua salada",
+                                               "sosteniéndolo sobre la llama de una vela",
+                                               "iluminándolo con una linterna UV"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A quién destinó el excéntrico millonario su inmensa fortuna al final?",
+                              "opciones":  [
+                                               "a sus sobrinos avariciosos",
+                                               "al orfanato local",
+                                               "a la propia sirvienta astuta"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  163
+    },
+    {
+        "id":  "163",
+        "titulo":  "El robo a puerta cerrada",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "El brillante diamante \"Estrella del Sur\" se exponía sobre un pedestal en el interior de un cubo de cristal blindado y herméticamente sellado. Durante una exclusiva fiesta de gala en el museo, las luces se apagaron por un cortocircuito durante exactamente cinco segundos. Al volver la luz, la valiosa joya había desaparecido sin dejar rastro, pero el cubo de cristal seguía perfectamente sellado y sin un solo rasguño. El inspector Vargas dedujo la genialidad del robo: el diamante expuesto era falso, esculpido en hielo puro. El calor de los focos lo derritió por completo, dejando solo un charquito de agua, mientras que el ladrón se había llevado el original horas antes.",
+        "palabras":  111,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde estaba expuesto exactamente el famoso diamante?",
+                              "opciones":  [
+                                               "en el cuello de una condesa",
+                                               "en el interior de un cubo de cristal sellado",
+                                               "en una caja fuerte con clave"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué evento repentino aprovecharon para ocultar la desaparición?",
+                              "opciones":  [
+                                               "un apagón de luz de cinco segundos",
+                                               "un incendio en la cocina del museo",
+                                               "un terremoto que agitó la sala"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué detalle hacía que el robo pareciera algo totalmente imposible?",
+                              "opciones":  [
+                                               "que había mil policías vigilando",
+                                               "que el cubo seguía perfectamente sellado",
+                                               "que el diamante pesaba cien kilos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué le ocurrió físicamente a la gema que estaba expuesta en la sala?",
+                              "opciones":  [
+                                               "se volvió completamente invisible",
+                                               "se la tragó un perro adiestrado",
+                                               "era de hielo puro y se derritió"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  164
+    },
+    {
+        "id":  "164",
+        "titulo":  "La ilusión del arquitecto",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "Numerosos huéspedes que se alojaban en la suite 404 del Gran Hotel bajaban a recepción quejándose de que la habitación parecía encoger lentamente durante la noche, causándoles una terrible sensación de claustrofobia. El director temía un colapso estructural inminente en el edificio. Un ingeniero acudió con sensores láser y demostró que las paredes no se habían movido ni un milímetro. El misterio resultó ser una trampa visual: el excéntrico arquitecto original instaló paneles motorizados en la pared que, muy despacio, cambiaban el ángulo de las rayas del papel pintado de verticales a horizontales, creando una sofocante ilusión óptica.",
+        "palabras":  98,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué se quejaban alarmados los huéspedes de la suite 404?",
+                              "opciones":  [
+                                               "de ruidos de cadenas misteriosos",
+                                               "de que la habitación parecía encoger lentamente",
+                                               "de que hacía un frío insoportable"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué temía el director del hotel que estuviera ocurriendo?",
+                              "opciones":  [
+                                               "un colapso estructural inminente",
+                                               "un robo organizado por fantasmas",
+                                               "una invasión de termitas en la madera"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué herramienta de precisión utilizó el ingeniero para investigar?",
+                              "opciones":  [
+                                               "una lupa gigante",
+                                               "un detector de metales",
+                                               "sensores láser"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál era la verdadera y desconcertante causa de la claustrofobia?",
+                              "opciones":  [
+                                               "el techo bajaba con cuerdas",
+                                               "el papel pintado cambiaba de rayas verticales a horizontales",
+                                               "había humo denso en la sala"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  165
+    }
+]

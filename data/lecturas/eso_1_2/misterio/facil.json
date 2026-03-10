@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "215",
+        "titulo":  "La estatua que lloraba",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Los vecinos del pintoresco pueblo de San Marcos estaban conmocionados. Cada mañana, al amanecer, la estatua de bronce del fundador de la plaza mayor aparecía con unas extrañas lágrimas resbalando por sus frías mejillas de metal. Algunos hablaban de un milagro, otros de un presagio terrible. Sin embargo, la joven detective aficionada Lucía decidió madrugar y observar. Descubrió que el \"milagro\" tenía una explicación científica: la panadería que estaba justo detrás de la estatua encendía sus hornos a las cinco de la madrugada, y el vapor de aire caliente, al chocar con el bronce helado por la noche, creaba una intensa condensación que simulaba lágrimas.",
+        "palabras":  105,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué extraño fenómeno ocurría con la estatua de bronce cada amanecer?",
+                              "opciones":  [
+                                               "cambiaba de posición",
+                                               "aparecía cubierta de flores",
+                                               "parecía derramar lágrimas por las mejillas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo interpretaban los vecinos más supersticiosos este suceso?",
+                              "opciones":  [
+                                               "como una broma pesada",
+                                               "como un milagro o un presagio terrible",
+                                               "como un defecto del metal"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué negocio local estaba situado justo detrás del monumento?",
+                              "opciones":  [
+                                               "una panadería con hornos potentes",
+                                               "una floristería",
+                                               "una fuente de agua fría"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cuál era la verdadera causa científica de las supuestas lágrimas?",
+                              "opciones":  [
+                                               "el agua de la lluvia acumulada",
+                                               "la condensación del vapor caliente sobre el bronce frío",
+                                               "un sistema de tuberías oculto"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  216
+    },
+    {
+        "id":  "216",
+        "titulo":  "El robo teledirigido",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Un valioso collar de rubíes desapareció de la vitrina central del museo durante la noche, a pesar de que las puertas de la sala estaban cerradas con llave y los guardias no escucharon nada. Al investigar, el inspector notó que la rejilla del conducto de ventilación estaba ligeramente torcida y había pequeñas marcas de ruedas de goma en el polvo del suelo, trazando una línea recta desde la pared hasta el expositor. El astuto ladrón no había pisado la sala; había introducido un coche de juguete teledirigido equipado con un gancho improvisado a través de los conductos de aire para pescar la joya con total impunidad.",
+        "palabras":  106,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto valioso fue robado del museo de la ciudad?",
+                              "opciones":  [
+                                               "un anillo de diamantes",
+                                               "un collar de rubíes",
+                                               "una corona de oro macizo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué detalle de seguridad hacía que el robo pareciera imposible?",
+                              "opciones":  [
+                                               "la sala estaba llena de perros",
+                                               "las puertas estaban cerradas con llave",
+                                               "había cámaras por todas partes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué extrañas marcas encontró el inspector en el polvo del suelo?",
+                              "opciones":  [
+                                               "pisadas de zapatos enormes",
+                                               "huellas de un animal salvaje",
+                                               "pequeñas marcas de ruedas de goma"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo logró el ladrón extraer la joya sin entrar en la habitación?",
+                              "opciones":  [
+                                               "usando un coche de juguete teledirigido con un gancho",
+                                               "con una caña de pescar larga",
+                                               "haciendo un agujero en el techo"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  217
+    },
+    {
+        "id":  "217",
+        "titulo":  "El mensaje horneado",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "El famoso pastelero del barrio recibió una nota amenazante en la que le exigían la receta secreta de su tarta de chocolate. Lo terrorífico del caso es que el mensaje estaba dentro de un bollo suizo completamente sellado y horneado que él mismo acababa de sacar del horno. Nadie se había acercado a su bandeja. El pastelero, aterrorizado, llamó a la policía creyendo que era magia negra. El agente, tras inspeccionar la cocina, resolvió el caso al interrogar al joven aprendiz: este había introducido el papel envuelto en papel de aluminio dentro de la masa cruda antes de meterla en el horno para gastarle una broma de mal gusto a su jefe.",
+        "palabras":  112,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué exigía exactamente la nota amenazante que recibió el pastelero?",
+                              "opciones":  [
+                                               "dinero en efectivo",
+                                               "la receta secreta de su tarta de chocolate",
+                                               "que cerrara la tienda inmediatamente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde se encontraba escondido de forma casi imposible el mensaje?",
+                              "opciones":  [
+                                               "debajo de la caja registradora",
+                                               "dentro de un bollo suizo recién horneado y sellado",
+                                               "en el bolsillo de su delantal"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué creyó el pastelero asustado que estaba ocurriendo en su local?",
+                              "opciones":  [
+                                               "que había fantasmas en la cocina",
+                                               "que era víctima de magia negra",
+                                               "que se había vuelto loco"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo logró el culpable introducir la nota sin romper el bollo?",
+                              "opciones":  [
+                                               "haciendo un corte invisible con un cuchillo",
+                                               "usando una jeringuilla especial",
+                                               "metiendo el papel en la masa cruda antes de hornearla"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  218
+    },
+    {
+        "id":  "218",
+        "titulo":  "El violín delator",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "A pocas horas de su gran audición para el conservatorio, el arco del violín de Marcos desapareció de su taquilla cerrada con código. Entre los sospechosos estaban sus tres mayores rivales musicales. El detective escolar examinó la taquilla y encontró un pequeño rastro de polvo blanco muy fino en el teclado numérico del candado. Inmediatamente, pidió a los tres sospechosos que le mostraran las manos. Uno de ellos, Andrés, que además practicaba gimnasia deportiva en el pabellón contiguo, tenía las yemas de los dedos manchadas de magnesio, el polvo blanco usado para no resbalar en las anillas. El misterio quedó resuelto en diez minutos.",
+        "palabras":  104,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto crucial para la audición desapareció de la taquilla?",
+                              "opciones":  [
+                                               "la partitura musical original",
+                                               "el violín entero",
+                                               "el arco del violín"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué pista fundamental descubrió el detective en el candado numérico?",
+                              "opciones":  [
+                                               "una gota de sangre",
+                                               "un pequeño rastro de polvo blanco muy fino",
+                                               "una huella dactilar negra"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué otro deporte practicaba el principal sospechoso del robo?",
+                              "opciones":  [
+                                               "natación sincronizada",
+                                               "gimnasia deportiva en el pabellón contiguo",
+                                               "atletismo de velocidad"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué era exactamente la sustancia blanca encontrada en la escena?",
+                              "opciones":  [
+                                               "harina de trigo",
+                                               "tiza de la pizarra",
+                                               "magnesio usado para no resbalar en las anillas"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  219
+    }
+]

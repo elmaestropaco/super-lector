@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "229",
+        "titulo":  "El poder de una mañana",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "El instituto organizó una jornada de voluntariado en la protectora de animales municipal. Muchos alumnos se apuntaron pensando que se pasarían la mañana acariciando perritos adorables. Al llegar, se encontraron con una realidad mucho más dura: tuvieron que fregar perreras llenas de barro, limpiar comederos oxidados y clasificar pesados sacos de pienso. Aunque terminaron agotados y oliendo a perro mojado, la experiencia les marcó profundamente. Al ver la mirada de agradecimiento de los animales rescatados, comprendieron que el verdadero altruismo no siempre es una tarea cómoda ni glamurosa, pero sí inmensamente necesaria.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde se organizó la jornada de voluntariado del instituto?",
+                              "opciones":  [
+                                               "en un comedor social",
+                                               "en la protectora de animales municipal",
+                                               "en un hospital infantil"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué esperaban hacer los alumnos al apuntarse a la actividad?",
+                              "opciones":  [
+                                               "pasar la mañana acariciando perritos adorables",
+                                               "estudiar biología animal",
+                                               "adoptar una mascota"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué tareas reales y duras tuvieron que realizar en el refugio?",
+                              "opciones":  [
+                                               "bañar a los gatos",
+                                               "fregar perreras y clasificar pesados sacos de pienso",
+                                               "entrenar a perros policía"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué conclusión sacaron sobre el verdadero altruismo?",
+                              "opciones":  [
+                                               "que siempre es fácil y divertido",
+                                               "que no siempre es cómodo pero sí inmensamente necesario",
+                                               "que solo los adultos pueden hacerlo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  230
+    },
+    {
+        "id":  "230",
+        "titulo":  "La trampa de la moda rápida",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "A Valeria le fascinaba comprar ropa barata a través de aplicaciones de internet. Casi cada semana estrenaba una camiseta de colores brillantes que apenas le costaba un par de euros. Sin embargo, en la clase de Geografía, su profesor proyectó un documental sobre la industria textil conocida como \"fast fashion\" o moda rápida. Valeria descubrió horrorizada las pésimas condiciones laborales de los trabajadores en las fábricas de otros continentes y el enorme impacto ecológico de los tintes químicos vertidos en los ríos. Impactada por la realidad que ocultaban esos precios tan bajos, decidió empezar a comprar ropa de segunda mano y donar lo que ya no usaba.",
+        "palabras":  107,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde solía comprar Valeria su ropa barata casi cada semana?",
+                              "opciones":  [
+                                               "en mercadillos locales",
+                                               "a través de aplicaciones de internet",
+                                               "en tiendas de lujo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Sobre qué tema trataba el documental de la clase de Geografía?",
+                              "opciones":  [
+                                               "el cambio climático",
+                                               "la industria textil conocida como moda rápida",
+                                               "la historia de los continentes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué cruda realidad descubrió Valeria en el documental?",
+                              "opciones":  [
+                                               "las pésimas condiciones laborales y el impacto ecológico",
+                                               "que la ropa se hacía con plásticos",
+                                               "que los tintes eran naturales"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué decisión ecológica y ética tomó Valeria a partir de ese día?",
+                              "opciones":  [
+                                               "dejar de vestirse",
+                                               "empezar a comprar ropa de segunda mano y donar",
+                                               "fabricar su propia ropa"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  231
+    },
+    {
+        "id":  "231",
+        "titulo":  "El espectador silencioso",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "A la salida del instituto, un grupo de alumnos de tercero rodeó a un chico de primero para burlarse de su mochila infantil. Hugo lo estaba viendo todo desde la distancia. Sentía un nudo en el estómago, pero tenía miedo de intervenir y convertirse en el próximo blanco de las burlas. Recordó entonces las palabras de su tutor: \"A veces, el silencio del espectador duele más que el insulto del acosador\". Lleno de un valor repentino, Hugo se acercó al grupo, agarró al chico de primero por el brazo y le dijo en voz alta: \"Vamos, que llegamos tarde al entrenamiento\". Los abusones, desconcertados por su firmeza, se dispersaron sin decir nada.",
+        "palabras":  112,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué estaba haciendo el grupo de alumnos a la salida del instituto?",
+                              "opciones":  [
+                                               "jugando al fútbol",
+                                               "burlándose de la mochila infantil de un chico de primero",
+                                               "haciendo los deberes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué Hugo dudaba si debía intervenir o no en la situación?",
+                              "opciones":  [
+                                               "porque tenía prisa por ir a casa",
+                                               "por miedo a convertirse en el blanco de las burlas",
+                                               "porque no conocía al chico"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué frase de su tutor recordó Hugo para armarse de valor?",
+                              "opciones":  [
+                                               "El silencio del espectador duele más que el insulto del acosador",
+                                               "Más vale prevenir que curar",
+                                               "No te metas en problemas de otros"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo resolvió Hugo la situación de forma pacífica y firme?",
+                              "opciones":  [
+                                               "llamando a la policía",
+                                               "peleándose con los abusones",
+                                               "agarrando al chico y diciendo que llegaban tarde al entrenamiento"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  232
+    }
+]

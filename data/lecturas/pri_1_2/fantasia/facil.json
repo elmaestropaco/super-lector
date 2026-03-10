@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "1",
+        "titulo":  "El hada despistada",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Lila es un hada muy buena pero olvida todo. Un día perdió su varita mágica en el bosque. Buscó bajo las setas y las hojas secas. Al final, un sapo verde se la devolvió muy contento.",
+        "palabras":  36,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama el hada?",
+                              "opciones":  [
+                                               "Lila",
+                                               "Rosa",
+                                               "Luna"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué perdió en el bosque?",
+                              "opciones":  [
+                                               "un anillo",
+                                               "su varita",
+                                               "un zapato"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde buscó primero?",
+                              "opciones":  [
+                                               "en el río",
+                                               "bajo las setas",
+                                               "en una cueva"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién le devolvió su varita?",
+                              "opciones":  [
+                                               "un pájaro",
+                                               "un conejo",
+                                               "un sapo"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  2
+    },
+    {
+        "id":  "2",
+        "titulo":  "El duende del jardín",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Tito es un duende pequeño con un gorro rojo. Vive escondido entre las macetas de mi abuela. Le gusta cuidar las flores y regar las plantas por la noche. Si le dejas un caramelo, te regala una piedra brillante.",
+        "palabras":  39,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué color es el gorro de Tito?",
+                              "opciones":  [
+                                               "azul",
+                                               "rojo",
+                                               "verde"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde vive escondido?",
+                              "opciones":  [
+                                               "en el tejado",
+                                               "entre las macetas",
+                                               "en el garaje"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué le gusta hacer por la noche?",
+                              "opciones":  [
+                                               "regar las plantas",
+                                               "cantar",
+                                               "dormir"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué te regala si le das un caramelo?",
+                              "opciones":  [
+                                               "una flor",
+                                               "una moneda",
+                                               "una piedra"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  3
+    },
+    {
+        "id":  "3",
+        "titulo":  "La escoba mágica",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "La bruja Maruja tiene una escoba muy veloz. No la usa para barrer el suelo de su casa. La usa para volar por el cielo nocturno y contar las estrellas. Su gato negro viaja con ella sentado en la punta.",
+        "palabras":  40,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama la bruja?",
+                              "opciones":  [
+                                               "Maruja",
+                                               "Berta",
+                                               "Pepa"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Para qué usa su escoba?",
+                              "opciones":  [
+                                               "para barrer",
+                                               "para volar",
+                                               "para fregar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué cuenta cuando vuela?",
+                              "opciones":  [
+                                               "los pájaros",
+                                               "las nubes",
+                                               "las estrellas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién viaja con ella?",
+                              "opciones":  [
+                                               "su perro",
+                                               "su gato",
+                                               "su loro"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  4
+    }
+]

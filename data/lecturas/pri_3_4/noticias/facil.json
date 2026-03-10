@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "85",
+        "titulo":  "Reforestación escolar",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Los alumnos del colegio San Jorge han plantado cien árboles en el parque de su barrio. El alcalde asistió al acto y felicitó a los niños por cuidar el medio ambiente. Los nuevos robles y pinos darán sombra en verano y ayudarán a limpiar el aire de la ciudad.",
+        "palabras":  49,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué colegio plantó los árboles?",
+                              "opciones":  [
+                                               "San Jorge",
+                                               "San Miguel",
+                                               "San Pablo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cuántos árboles plantaron?",
+                              "opciones":  [
+                                               "cincuenta",
+                                               "cien",
+                                               "doscientos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién asistió al acto para felicitarlos?",
+                              "opciones":  [
+                                               "el director",
+                                               "el policía",
+                                               "el alcalde"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué tipos de árboles plantaron?",
+                              "opciones":  [
+                                               "manzanos y perales",
+                                               "robles y pinos",
+                                               "naranjos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  86
+    },
+    {
+        "id":  "86",
+        "titulo":  "Nuevo dinosaurio",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Un grupo de científicos ha descubierto los huesos de un nuevo dinosaurio en Argentina. Se trata de un animal herbívoro de cuello muy largo que vivió hace millones de años. Los huesos se llevarán al museo de la capital para que todos los visitantes puedan ver lo grande que era.",
+        "palabras":  50,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde descubrieron los huesos?",
+                              "opciones":  [
+                                               "en España",
+                                               "en Argentina",
+                                               "en México"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué comía este dinosaurio?",
+                              "opciones":  [
+                                               "carne",
+                                               "plantas",
+                                               "peces"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo era su cuello?",
+                              "opciones":  [
+                                               "muy corto",
+                                               "muy largo",
+                                               "no tenía cuello"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A dónde llevarán los huesos?",
+                              "opciones":  [
+                                               "a un castillo",
+                                               "a la universidad",
+                                               "al museo de la capital"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  87
+    },
+    {
+        "id":  "87",
+        "titulo":  "Campeón de ajedrez",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Martín, un niño de nueve años, ha ganado el campeonato regional de ajedrez este domingo. Aprendió a jugar con su abuelo cuando tenía solo cinco años. El premio fue una copa dorada y un tablero de ajedrez de madera tallada a mano. Martín dice que su pieza favorita es el caballo.",
+        "palabras":  51,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuántos años tiene Martín?",
+                              "opciones":  [
+                                               "ocho",
+                                               "nueve",
+                                               "diez"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Con quién aprendió a jugar?",
+                              "opciones":  [
+                                               "con su padre",
+                                               "con su abuelo",
+                                               "con su profesor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué ganó además de la copa dorada?",
+                              "opciones":  [
+                                               "una medalla",
+                                               "un libro",
+                                               "un tablero de madera"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál es su pieza favorita?",
+                              "opciones":  [
+                                               "el rey",
+                                               "la reina",
+                                               "el caballo"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  88
+    },
+    {
+        "id":  "88",
+        "titulo":  "Adopción de mascotas",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "La protectora de animales \"Huellas\" organizó ayer un día de puertas abiertas. Muchas familias acudieron para adoptar perros y gatos que no tenían hogar. En total, veinte animales encontraron una nueva familia que los cuidará. Los voluntarios estaban muy felices por el éxito del evento solidario.",
+        "palabras":  46,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama la protectora?",
+                              "opciones":  [
+                                               "Garras",
+                                               "Huellas",
+                                               "Patitas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué animales se adoptaron principalmente?",
+                              "opciones":  [
+                                               "perros y gatos",
+                                               "pájaros y peces",
+                                               "conejos"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cuántos animales encontraron hogar?",
+                              "opciones":  [
+                                               "diez",
+                                               "veinte",
+                                               "treinta"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se sentían los voluntarios del refugio?",
+                              "opciones":  [
+                                               "muy felices",
+                                               "tristes",
+                                               "cansados"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  89
+    }
+]

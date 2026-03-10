@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "43",
+        "titulo":  "Las luces parpadeantes",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "Todas las noches a las ocho, las farolas de la calle de Sara se apagaban y se encendían tres veces. Los vecinos pensaban que era un fantasma. Sara siguió los cables de luz hasta el final de la calle. Allí descubrió a un búho enorme que se posaba sobre el interruptor principal, encendiéndola y apagándola con su peso cada vez que aterrizaba.",
+        "palabras":  62,
+        "preguntas":  [
+                          {
+                              "p":  "¿A qué hora pasaba el misterio?",
+                              "opciones":  [
+                                               "a las ocho",
+                                               "a las diez",
+                                               "a las doce"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué hacían las farolas?",
+                              "opciones":  [
+                                               "hacían ruido",
+                                               "se apagaban y encendían",
+                                               "cambiaban de color"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pensaban los vecinos que era?",
+                              "opciones":  [
+                                               "un fantasma",
+                                               "un ladrón",
+                                               "un ovni"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Quién causaba realmente el problema?",
+                              "opciones":  [
+                                               "un gato",
+                                               "un murciélago",
+                                               "un búho enorme"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  44
+    },
+    {
+        "id":  "44",
+        "titulo":  "La sombra en la tienda",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "Durante el campamento, Marcos y Leo dormían en su tienda de campaña. En mitad de la noche, vieron una sombra gigante con cuernos proyectada en la tela por la luz de la luna. Estaban muy asustados. Al amanecer, salieron y vieron que la sombra terrible era solo una rama de árbol seca y una mochila colgada que parecían un monstruo.",
+        "palabras":  60,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde dormían Marcos y Leo?",
+                              "opciones":  [
+                                               "en una cabaña",
+                                               "en una tienda de campaña",
+                                               "en un hotel"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué vieron proyectado en la tela?",
+                              "opciones":  [
+                                               "una sombra con cuernos",
+                                               "un oso gigante",
+                                               "un lobo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Por qué se veía la sombra?",
+                              "opciones":  [
+                                               "por una linterna",
+                                               "por la luz de la luna",
+                                               "por el fuego del campamento"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué era realmente la sombra?",
+                              "opciones":  [
+                                               "un monstruo",
+                                               "una rama y una mochila",
+                                               "un profesor"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  45
+    },
+    {
+        "id":  "45",
+        "titulo":  "El mapa del desván",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "En el desván de su abuelo, Lucía encontró una botella de cristal con un papel enrollado. Era un mapa con una X roja marcada en el viejo parque del pueblo. Fue a investigar con unas palas pequeñas y cavó junto a la fuente de piedra. En lugar de monedas de oro, desenterró una cápsula del tiempo que su abuelo había escondido de niño, llena de canicas y chapas.",
+        "palabras":  68,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde encontró Lucía la botella?",
+                              "opciones":  [
+                                               "en el sótano",
+                                               "en el jardín",
+                                               "en el desván"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué había dentro de la botella de cristal?",
+                              "opciones":  [
+                                               "arena",
+                                               "un mapa",
+                                               "un barco"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde estaba marcada la X roja?",
+                              "opciones":  [
+                                               "en el parque del pueblo",
+                                               "en la playa",
+                                               "en el bosque"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué encontró al cavar junto a la fuente?",
+                              "opciones":  [
+                                               "monedas de oro",
+                                               "una cápsula del tiempo",
+                                               "huesos de dinosaurio"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  46
+    }
+]

@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "72",
+        "titulo":  "La cadena alimentaria",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "En todos los ecosistemas de la naturaleza existe un delicado equilibrio llamado cadena alimentaria, que explica quién se come a quién para sobrevivir. En la base se encuentran los organismos productores, como las plantas y las algas, que fabrican sus propios nutrientes con el sol. A continuación están los consumidores primarios, como los ciervos o los conejos, que son herbívoros y se alimentan de la vegetación. Finalmente, los consumidores secundarios son animales carnívoros, como los lobos o las águilas, que cazan a otros animales para obtener energía.",
+        "palabras":  87,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué explica la cadena alimentaria?",
+                              "opciones":  [
+                                               "cómo crecen las plantas",
+                                               "quién se come a quién para sobrevivir",
+                                               "dónde duermen los animales"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quiénes se encuentran en la base de la cadena?",
+                              "opciones":  [
+                                               "los lobos y las águilas",
+                                               "los organismos productores como plantas",
+                                               "los herbívoros"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué se alimentan los consumidores primarios?",
+                              "opciones":  [
+                                               "de carne",
+                                               "de otros animales",
+                                               "de la vegetación"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué tipo de dieta tienen los consumidores secundarios?",
+                              "opciones":  [
+                                               "son carnívoros",
+                                               "son herbívoros",
+                                               "comen de todo"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  73
+    },
+    {
+        "id":  "73",
+        "titulo":  "El sistema circulatorio",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "El sistema circulatorio es la red de transporte fundamental del cuerpo humano. Su motor principal es el corazón, un músculo infatigable que bombea sangre sin descanso a través de unos tubos llamados vasos sanguíneos. Las arterias son las carreteras que llevan la sangre rica en oxígeno desde el corazón hasta todos los órganos y músculos. Por otro lado, las venas se encargan de hacer el camino de vuelta, transportando la sangre que necesita ser limpiada en los pulmones.",
+        "palabras":  78,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuál es el motor principal del sistema circulatorio?",
+                              "opciones":  [
+                                               "el cerebro",
+                                               "los pulmones",
+                                               "el corazón"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por dónde viaja la sangre en nuestro cuerpo?",
+                              "opciones":  [
+                                               "por los huesos",
+                                               "por tubos llamados vasos sanguíneos",
+                                               "por los nervios"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué transportan exactamente las arterias?",
+                              "opciones":  [
+                                               "sangre que necesita ser limpiada",
+                                               "sangre rica en oxígeno",
+                                               "agua y minerales"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es la función principal de las venas?",
+                              "opciones":  [
+                                               "llevar el oxígeno al cerebro",
+                                               "hacer el camino de vuelta al corazón",
+                                               "fabricar más sangre"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  74
+    },
+    {
+        "id":  "74",
+        "titulo":  "La energía renovable",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "Para que funcionen nuestros electrodomésticos necesitamos generar electricidad. Tradicionalmente hemos quemado carbón o petróleo, pero estos combustibles contaminan la atmósfera y algún día se agotarán. Por eso, los ingenieros han desarrollado fuentes de energía renovable, que son limpias e inagotables. Los paneles solares capturan la radiación del sol, mientras que los enormes aerogeneradores blancos que vemos en las montañas transforman la fuerza del viento en corriente eléctrica sin emitir gases nocivos.",
+        "palabras":  71,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué problema principal tienen el carbón y el petróleo?",
+                              "opciones":  [
+                                               "son muy caros",
+                                               "contaminan la atmósfera y se agotarán",
+                                               "no dan suficiente energía"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuáles son las dos características de la energía renovable?",
+                              "opciones":  [
+                                               "es cara y escasa",
+                                               "es limpia e inagotable",
+                                               "es oscura y pesada"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué capturan los paneles solares?",
+                              "opciones":  [
+                                               "el agua de lluvia",
+                                               "la fuerza del viento",
+                                               "la radiación del sol"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué elemento aprovechan los aerogeneradores para crear electricidad?",
+                              "opciones":  [
+                                               "el calor de la tierra",
+                                               "la fuerza del viento",
+                                               "las mareas del océano"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  75
+    }
+]

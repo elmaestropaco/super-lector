@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "62",
+        "titulo":  "El laberinto de cristal",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "En el corazón helado de la montaña de los elfos se esconde el temido Laberinto de Cristal. Sus enormes paredes son espejos tallados que reflejan ilusiones para confundir a los viajeros y hacer que se pierdan. Solo aquellos aventureros que llevan en el bolsillo una piedra de obsidiana negra pueden encontrar el camino correcto, ya que el mineral mágico brilla con una luz cálida y anaranjada cuando se acercan a la salida, guiándolos en la oscuridad de los pasadizos.",
+        "palabras":  79,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde se ubica exactamente el Laberinto de Cristal?",
+                              "opciones":  [
+                                               "en un desierto de arena",
+                                               "en el corazón de la montaña de los elfos",
+                                               "en el fondo de un lago"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué característica peligrosa tienen las paredes del laberinto?",
+                              "opciones":  [
+                                               "se mueven solas",
+                                               "lanzan rayos de fuego",
+                                               "reflejan ilusiones para confundir"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué objeto es imprescindible para salir victorioso?",
+                              "opciones":  [
+                                               "una espada de plata",
+                                               "una piedra de obsidiana negra",
+                                               "un mapa estelar antiguo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo indica el mineral mágico que la salida está cerca?",
+                              "opciones":  [
+                                               "se vuelve muy pesado",
+                                               "emite un sonido agudo",
+                                               "brilla con luz cálida y anaranjada"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  63
+    },
+    {
+        "id":  "63",
+        "titulo":  "El pintor de auroras",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "Durante las largas y frías noches de invierno en el Polo Norte, un anciano solitario llamado Kael sale de su iglú cargando un pincel colosal. Kael no pinta sobre lienzos de tela o muros, sino directamente sobre el inmenso cielo nocturno. Con una pintura luminosa de receta secreta, traza gigantescas olas rítmicas de color verde y violeta. Los humanos que habitan en el sur llaman a su arte \"auroras boreales\", ignorando por completo que son la obra maestra de un mago.",
+        "palabras":  81,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde reside el anciano protagonista de esta historia?",
+                              "opciones":  [
+                                               "en una cabaña del bosque",
+                                               "en un iglú en el Polo Norte",
+                                               "en lo alto de un castillo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Sobre qué superficie realiza Kael sus pinturas?",
+                              "opciones":  [
+                                               "sobre lienzos de tela fina",
+                                               "sobre bloques de hielo polar",
+                                               "sobre el inmenso cielo nocturno"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué colores destacan en las olas gigantescas que traza?",
+                              "opciones":  [
+                                               "rojos y amarillos",
+                                               "verdes y violetas",
+                                               "azules y blancos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué nombre científico le dan los humanos a las obras de este mago?",
+                              "opciones":  [
+                                               "estrellas fugaces espectaculares",
+                                               "nubes radiactivas",
+                                               "auroras boreales"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  64
+    },
+    {
+        "id":  "64",
+        "titulo":  "El susurro de los libros",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "En los cimientos de la Gran Biblioteca de Alejandría existe un pasillo subterráneo prohibido al público. Los estantes de roble macizo guardan libros tan antiguos que han desarrollado voluntad propia con el paso de los siglos. Si un visitante se acerca en absoluto silencio, puede escuchar nítidamente cómo los volúmenes susurran las historias de sus páginas. Sin embargo, si un lector inexperto abre un tomo sin pedir permiso antes, las palabras saltan del papel y escapan despavoridas por la ventana, dejando las hojas completamente en blanco.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué biblioteca histórica se sitúa el relato?",
+                              "opciones":  [
+                                               "en la Biblioteca Nacional",
+                                               "en la Gran Biblioteca de Alejandría",
+                                               "en la Biblioteca de Roma"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué material robusto están construidos los estantes?",
+                              "opciones":  [
+                                               "de cristal blindado",
+                                               "de acero inoxidable",
+                                               "de roble macizo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué hacen los tomos antiguos si te acercas sin hacer ruido?",
+                              "opciones":  [
+                                               "susurran las historias de sus páginas",
+                                               "se caen estrepitosamente al suelo",
+                                               "cambian el color de sus tapas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué ocurre trágicamente si abres un libro sin autorización?",
+                              "opciones":  [
+                                               "el libro se prende en llamas",
+                                               "las palabras escapan por la ventana",
+                                               "el lector se queda profundamente dormido"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  65
+    }
+]

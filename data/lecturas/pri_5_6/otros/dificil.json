@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "172",
+        "titulo":  "El truco del anuncio",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "Durante el intermedio de su programa favorito, Mario vio un anuncio de unas zapatillas deportivas espectacular. El comercial mostraba a jóvenes saltando entre rascacielos y sonriendo constantemente, con un lema que decía: \"Si las llevas, serás imparable\". Mario le rogó a su madre que se las comprara. Ella le propuso un ejercicio de pensamiento crítico: analizar qué vendía realmente el anuncio. Mario dedujo que no le estaban vendiendo un calzado de calidad, sino la falsa ilusión de popularidad y éxito. Entendió que la publicidad a menudo manipula nuestras emociones para crear necesidades artificiales.",
+        "palabras":  93,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué producto se promocionaba en el espectacular anuncio de televisión?",
+                              "opciones":  [
+                                               "una bebida energética",
+                                               "unas zapatillas deportivas",
+                                               "un videojuego de aventuras"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sensación o promesa transmitía el comercial a los espectadores?",
+                              "opciones":  [
+                                               "ser imparable y exitoso",
+                                               "ahorrar mucho dinero",
+                                               "caminar más cómodo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué ejercicio educativo le propuso su madre hacer juntos?",
+                              "opciones":  [
+                                               "ahorrar su paga semanal",
+                                               "analizar críticamente qué vendía el anuncio",
+                                               "hacer deporte todos los días"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué conclusión extrajo Mario sobre la publicidad en general?",
+                              "opciones":  [
+                                               "que siempre dice la verdad absoluta",
+                                               "que manipula las emociones creando falsas necesidades",
+                                               "que hace que los productos sean más baratos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  173
+    },
+    {
+        "id":  "173",
+        "titulo":  "Cadena de favores",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "El colegio organizó un fin de semana de voluntariado en el banco de alimentos del barrio. Al principio, muchos alumnos pensaron que sería un trabajo aburrido clasificar latas y paquetes de legumbres en cajas de cartón. Sin embargo, al ver la larga fila de familias que dependían de aquella ayuda para poder cenar, la perspectiva de los estudiantes cambió drásticamente. Comprendieron que su pequeña aportación logística era un eslabón vital en una cadena de solidaridad comunitaria. Descubrieron que dedicar tiempo a los demás genera una satisfacción personal mucho más profunda que cualquier premio material.",
+        "palabras":  94,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué tipo de organización colaboraron los estudiantes del colegio?",
+                              "opciones":  [
+                                               "en un refugio de animales abandonados",
+                                               "en un hospital infantil",
+                                               "en un banco de alimentos del barrio"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué tarea específica tenían que realizar los voluntarios?",
+                              "opciones":  [
+                                               "cocinar platos calientes",
+                                               "clasificar latas y paquetes de legumbres en cajas",
+                                               "repartir folletos por la calle"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hecho real les hizo cambiar drásticamente de perspectiva?",
+                              "opciones":  [
+                                               "cobrar un sueldo por el trabajo",
+                                               "ver la fila de familias que dependían de la ayuda",
+                                               "salir en las noticias locales"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué profunda enseñanza personal se llevaron de la experiencia?",
+                              "opciones":  [
+                                               "que ayudar a otros da una satisfacción más profunda que un premio",
+                                               "que clasificar comida es fácil",
+                                               "que el trabajo físico es demasiado duro"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  174
+    },
+    {
+        "id":  "174",
+        "titulo":  "El agua invisible",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "En una charla sobre ecología, los alumnos de sexto aprendieron el concepto de \"huella hídrica\", que se refiere al volumen total de agua dulce que se utiliza para producir los bienes que consumimos diariamente. Se quedaron atónitos al descubrir que para fabricar unos simples pantalones vaqueros se necesitan unos diez mil litros de agua, desde el cultivo intenso del algodón hasta los procesos químicos de teñido industrial. Esta revelación impactante les hizo ser mucho más conscientes de que el verdadero despilfarro de los recursos naturales no ocurre solo cuando dejamos un grifo abierto en casa.",
+        "palabras":  95,
+        "preguntas":  [
+                          {
+                              "p":  "¿A qué se refiere exactamente el concepto de \"huella hídrica\"?",
+                              "opciones":  [
+                                               "al agua que bebemos al día",
+                                               "al volumen de agua para producir los bienes que consumimos",
+                                               "a la marca que dejamos en la nieve"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuántos litros de agua se estiman necesarios para hacer unos pantalones vaqueros?",
+                              "opciones":  [
+                                               "cien litros",
+                                               "unos diez mil litros",
+                                               "un millón de litros"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué fases del proceso de los pantalones se gasta tanta agua?",
+                              "opciones":  [
+                                               "solo en lavar la ropa en la tienda",
+                                               "en el transporte en barco",
+                                               "en cultivar el algodón y los procesos de teñido"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué importante reflexión final sacaron los alumnos de sexto curso?",
+                              "opciones":  [
+                                               "que dejar el grifo abierto no importa",
+                                               "que el verdadero despilfarro ocurre en la producción industrial",
+                                               "que deben dejar de usar pantalones vaqueros"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  175
+    }
+]

@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "95",
+        "titulo":  "El caso del reloj desaparecido",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "En la mansión de los abuelos, el gran reloj de cuco de la sala desapareció misteriosamente. Nadie había entrado ni salido. La joven detective Alba encontró unas marcas de arrastre en la alfombra que llevaban hasta el armario de las escobas. Al abrir la puerta, allí estaba el reloj, escondido por su hermano pequeño que quería gastar una broma.",
+        "palabras":  59,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto desapareció en la mansión?",
+                              "opciones":  [
+                                               "un cuadro",
+                                               "un reloj de cuco",
+                                               "una estatua"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién actuó como detective?",
+                              "opciones":  [
+                                               "la abuela",
+                                               "el hermano",
+                                               "la joven Alba"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué pista encontró en el suelo?",
+                              "opciones":  [
+                                               "marcas de arrastre",
+                                               "huellas de barro",
+                                               "plumas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Dónde estaba escondido el objeto?",
+                              "opciones":  [
+                                               "en el ático",
+                                               "en el armario de las escobas",
+                                               "en el jardín"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  96
+    },
+    {
+        "id":  "96",
+        "titulo":  "El misterio de las llaves",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Todas las mañanas, las llaves del conserje del colegio desaparecían de su mesa. Don Paco estaba desesperado buscando por los pasillos. Un día, unos alumnos vieron un destello plateado volando hacia el viejo roble del patio. Resultó ser una urraca traviesa que coleccionaba objetos brillantes en su nido de ramas.",
+        "palabras":  50,
+        "preguntas":  [
+                          {
+                              "p":  "¿De quién eran las llaves que desaparecían?",
+                              "opciones":  [
+                                               "del director",
+                                               "del conserje Don Paco",
+                                               "de un profesor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Con qué frecuencia desaparecían?",
+                              "opciones":  [
+                                               "todas las mañanas",
+                                               "una vez al mes",
+                                               "por las tardes"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Hacia dónde volaba el destello plateado?",
+                              "opciones":  [
+                                               "hacia el tejado",
+                                               "hacia el gimnasio",
+                                               "hacia el viejo roble"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué animal era el culpable del misterio?",
+                              "opciones":  [
+                                               "una urraca traviesa",
+                                               "un gato callejero",
+                                               "un ratón blanco"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  97
+    },
+    {
+        "id":  "97",
+        "titulo":  "Las letras borradas",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "La profesora de matemáticas dejó escrita una suma muy larga en la pizarra antes del recreo. Al volver, los números habían desaparecido por completo y solo quedaba polvo de tiza en el suelo. Marcos, el delegado de clase, se dio cuenta de que la ventana estaba abierta. Una ráfaga de viento fuerte había tirado el borrador, que resbaló limpiando todo a su paso.",
+        "palabras":  63,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué asignatura impartía la profesora?",
+                              "opciones":  [
+                                               "lengua",
+                                               "matemáticas",
+                                               "ciencias"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuándo desaparecieron los números?",
+                              "opciones":  [
+                                               "por la noche",
+                                               "antes del colegio",
+                                               "durante el recreo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué había quedado en el suelo de la clase?",
+                              "opciones":  [
+                                               "papeles",
+                                               "polvo de tiza",
+                                               "charcos de agua"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué había borrado la pizarra realmente?",
+                              "opciones":  [
+                                               "el delegado",
+                                               "un alumno",
+                                               "un borrador tirado por el viento"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  98
+    },
+    {
+        "id":  "98",
+        "titulo":  "El ladrón de manzanas",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Cada noche, alguien se llevaba las manzanas más rojas del huerto del señor Tomás. Él pensaba que era un zorro muy astuto. Una noche, Tomás se escondió detrás de un barril con una linterna. A medianoche, escuchó un ruido suave y encendió la luz. ¡No era un zorro, sino el caballo de su vecino que estiraba el cuello por encima de la valla!",
+        "palabras":  63,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué fruta robaban del huerto?",
+                              "opciones":  [
+                                               "peras",
+                                               "naranjas",
+                                               "manzanas rojas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién creía el señor Tomás que era el ladrón?",
+                              "opciones":  [
+                                               "un lobo",
+                                               "un zorro astuto",
+                                               "unos niños"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde se escondió para vigilar?",
+                              "opciones":  [
+                                               "en la casa",
+                                               "detrás de un árbol",
+                                               "detrás de un barril"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién era el verdadero culpable?",
+                              "opciones":  [
+                                               "el caballo del vecino",
+                                               "un zorro plateado",
+                                               "un ciervo hambriento"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  99
+    }
+]

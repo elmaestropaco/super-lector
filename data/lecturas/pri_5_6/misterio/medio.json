@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "159",
+        "titulo":  "El código del campanario",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "El viejo campanario de piedra de la iglesia llevaba décadas clausurado. Sin embargo, de repente, la campana empezó a sonar a las tres y cuarto de la madrugada cada noche. No era un repique normal, sino una secuencia rítmica de toques cortos y largos. Sofía, que había leído libros sobre navegación antigua, reconoció de inmediato el código Morse: tres cortos, tres largos, tres cortos. Significaba S-O-S. Al subir las polvorientas escaleras de madera, descubrieron a un búho herido que, al intentar liberar su ala atrapada, golpeaba la cuerda de la campana.",
+        "palabras":  91,
+        "preguntas":  [
+                          {
+                              "p":  "¿A qué hora exacta comenzaba a sonar el misterioso campanario?",
+                              "opciones":  [
+                                               "a medianoche",
+                                               "a las tres y cuarto de la madrugada",
+                                               "al amanecer"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué patrón extraño y rítmico tenían los sonidos?",
+                              "opciones":  [
+                                               "tocaban una melodía alegre",
+                                               "eran toques cortos y largos",
+                                               "sonaban muy flojo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sistema de comunicación reconoció Sofía al escucharlo?",
+                              "opciones":  [
+                                               "el lenguaje de signos",
+                                               "el alfabeto griego",
+                                               "el código Morse"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién estaba pidiendo auxilio de forma totalmente accidental?",
+                              "opciones":  [
+                                               "un ladrón atrapado",
+                                               "el antiguo campanero",
+                                               "un búho con el ala herida"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  160
+    },
+    {
+        "id":  "160",
+        "titulo":  "El estuche vacío",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "Un violín Stradivarius de incalculable valor se esfumó de su estuche de terciopelo rojo justo antes del gran concierto de la orquesta sinfónica. La puerta del camerino estaba cerrada por dentro y no había ventanas lo suficientemente grandes por las que escapar. El detective observó detenidamente la sala y notó un rastro de ceniza de puro que llevaba hacia la trampilla del techo. El violín no había sido robado; el maestro, extremadamente nervioso, había subido a la azotea a practicar en secreto para relajarse, dejando el estuche vacío bajo llave.",
+        "palabras":  90,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto de incalculable valor desapareció antes del concierto?",
+                              "opciones":  [
+                                               "una batuta de oro",
+                                               "un piano de cola",
+                                               "un violín Stradivarius"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué característica hacía imposible que alguien hubiera entrado?",
+                              "opciones":  [
+                                               "había perros vigilando",
+                                               "la puerta estaba cerrada por dentro",
+                                               "había cámaras de seguridad"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pista inusual notó el detective en el suelo del camerino?",
+                              "opciones":  [
+                                               "un rastro de ceniza de puro",
+                                               "huellas de barro mojado",
+                                               "una mancha de aceite de motor"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Dónde estaba realmente el valioso instrumento musical?",
+                              "opciones":  [
+                                               "en la azotea con el maestro",
+                                               "vendido en una tienda de empeños",
+                                               "escondido bajo el sofá"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  161
+    },
+    {
+        "id":  "161",
+        "titulo":  "El cartero de medianoche",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "Clara empezó a recibir hermosos poemas escritos a máquina en su buzón, pero el cartero oficial del barrio juraba que él jamás los había entregado. Los misteriosos sobres carecían de sello y tenían un sutil pero inconfundible aroma a pan recién horneado y levadura. Intrigada, Clara decidió quedarse despierta una noche espiando por la ventana. A las cinco de la madrugada, vio al tímido aprendiz del panadero deslizando un sobre blanco por la ranura antes de marcharse corriendo a encender los hornos de su tienda.",
+        "palabras":  85,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué recibía Clara de forma misteriosa en su buzón?",
+                              "opciones":  [
+                                               "cartas de amenaza",
+                                               "hermosos poemas escritos a máquina",
+                                               "facturas sin pagar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué afirmaba tajantemente el cartero oficial del barrio?",
+                              "opciones":  [
+                                               "que él jamás los había entregado",
+                                               "que las cartas eran para otra persona",
+                                               "que las había perdido por el camino"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué pista olfativa fundamental tenían los misteriosos sobres?",
+                              "opciones":  [
+                                               "olían a perfume caro y rosas",
+                                               "olían a pan recién horneado y levadura",
+                                               "olían a tinta fresca"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién era en realidad el tímido admirador secreto de Clara?",
+                              "opciones":  [
+                                               "el cartero oficial",
+                                               "el hijo del alcalde",
+                                               "el aprendiz del panadero"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  162
+    }
+]

@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "225",
+        "titulo":  "Un fin de semana desconectado",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Marcos estaba obsesionado con su teléfono móvil. Pasaba las tardes enteras haciendo \"scroll\" infinito en las redes sociales, viendo vídeos cortos sin sentido. Un viernes, su madre le propuso un reto innegociable: pasar el fin de semana en una cabaña rural sin cobertura ni wifi. Al principio, Marcos sintió ansiedad y aburrimiento extremo. Sin embargo, el sábado por la tarde descubrió una vieja guitarra en el desván y le pidió a su abuelo que le enseñara un par de acordes. Volvió a casa el domingo dándose cuenta de que el mundo real tiene mucha más resolución que una pantalla de seis pulgadas.",
+        "palabras":  102,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué hacía Marcos todas las tardes?",
+                              "opciones":  [
+                                               "estudiar para los exámenes",
+                                               "hacer \"scroll\" en redes sociales",
+                                               "jugar al fútbol en el parque"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué reto innegociable le propuso su madre?",
+                              "opciones":  [
+                                               "estar sin móvil en una cabaña",
+                                               "leer tres libros",
+                                               "no comer dulces"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué instrumento descubrió Marcos en el desván?",
+                              "opciones":  [
+                                               "un piano",
+                                               "una batería",
+                                               "una vieja guitarra"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué importante lección aprendió al volver a casa?",
+                              "opciones":  [
+                                               "que no le gustaba la música",
+                                               "que el mundo real tiene más resolución que una pantalla",
+                                               "que el wifi es imprescindible"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  226
+    },
+    {
+        "id":  "226",
+        "titulo":  "El monstruo del mañana",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "A Elena le encantaba dejar todas sus obligaciones para el último minuto, un hábito conocido como procrastinación. Siempre pensaba: \"Ya lo haré mañana\". Cuando le mandaron un trabajo de ciencias con un mes de plazo, decidió que tenía tiempo de sobra. La noche antes de la entrega, Elena estaba desesperada, llorando frente a una cartulina en blanco a las dos de la madrugada. Entregó un proyecto mediocre y sacó una mala nota. Prometió solemnemente que, a partir de ese día, dividiría sus tareas en pequeñas partes diarias para no volver a alimentar al monstruo del estrés de última hora.",
+        "palabras":  99,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama el hábito de dejar todo para el final?",
+                              "opciones":  [
+                                               "concentración",
+                                               "procrastinación",
+                                               "anticipación"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuánto tiempo tenía Elena para hacer el trabajo?",
+                              "opciones":  [
+                                               "un día",
+                                               "una semana",
+                                               "un mes"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿A qué hora estaba haciendo el proyecto desesperada?",
+                              "opciones":  [
+                                               "a las cinco de la tarde",
+                                               "a las dos de la madrugada",
+                                               "a las ocho de la mañana"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué estrategia decidió usar para el futuro?",
+                              "opciones":  [
+                                               "copiar de un compañero",
+                                               "dividir las tareas en pequeñas partes diarias",
+                                               "pedirle ayuda a su madre"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  227
+    },
+    {
+        "id":  "227",
+        "titulo":  "Las zapatillas rotas",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "En clase de gimnasia, un grupo de chicos se reía disimuladamente de las zapatillas deportivas de David, que estaban bastante desgastadas y tenían un pequeño agujero en la puntera. Leo, el capitán del equipo, escuchó las burlas y decidió intervenir. En lugar de reñirles, se acercó a David y le chocó la mano, elogiando públicamente cómo había corrido en la pista ese día. Luego, en el vestuario, Leo les explicó a los demás que la familia de David estaba pasando por un mal momento económico. Los chicos, avergonzados de su actitud superficial, le pidieron disculpas a David al salir del instituto.",
+        "palabras":  101,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué se reían disimuladamente algunos chicos?",
+                              "opciones":  [
+                                               "del corte de pelo de David",
+                                               "de las zapatillas desgastadas de David",
+                                               "de la forma de correr de Leo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién decidió intervenir al escuchar las burlas?",
+                              "opciones":  [
+                                               "el profesor de gimnasia",
+                                               "Leo, el capitán del equipo",
+                                               "el director del centro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué David llevaba las zapatillas en mal estado?",
+                              "opciones":  [
+                                               "porque le gustaba la moda antigua",
+                                               "porque su familia pasaba por un mal momento económico",
+                                               "porque había perdido las nuevas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo reaccionaron los chicos al conocer la verdad?",
+                              "opciones":  [
+                                               "se sintieron orgullosos",
+                                               "siguieron riéndose",
+                                               "avergonzados, le pidieron disculpas"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  228
+    },
+    {
+        "id":  "228",
+        "titulo":  "El arte de escuchar",
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Durante los trabajos en grupo, Sofía siempre quería imponer sus ideas. Hablaba muy alto, interrumpía constantemente a sus compañeros y no dejaba que nadie más participara. Un día, el profesor les propuso un ejercicio llamado \"el bastón de la palabra\". Solo podía hablar la persona que sostuviera un rotulador rojo, y los demás debían escuchar en silencio hasta que terminara. Al verse obligada a callar, Sofía escuchó la propuesta de su compañero Mario, que era mucho más creativa y original que la suya. Entendió que oír no es lo mismo que escuchar activamente a los demás.",
+        "palabras":  96,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se comportaba Sofía durante los trabajos en grupo?",
+                              "opciones":  [
+                                               "no hablaba nunca",
+                                               "imponía sus ideas e interrumpía a los demás",
+                                               "hacía todos los dibujos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué objeto se utilizó como \"el bastón de la palabra\"?",
+                              "opciones":  [
+                                               "una varita mágica",
+                                               "una regla de madera",
+                                               "un rotulador rojo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le pareció a Sofía la propuesta de su compañero Mario?",
+                              "opciones":  [
+                                               "aburrida y difícil",
+                                               "mucho más creativa y original que la suya",
+                                               "totalmente inútil"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué gran lección aprendió Sofía con el ejercicio?",
+                              "opciones":  [
+                                               "que ella siempre tiene razón",
+                                               "que oír no es lo mismo que escuchar activamente",
+                                               "que los trabajos en grupo no sirven"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  229
+    }
+]

@@ -1,0 +1,98 @@
+﻿[
+    {
+        "id":  "53",
+        "titulo":  "Cruzar la calle con cuidado",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "Aprender a cruzar la calle es muy importante para no tener accidentes. Siempre hay que buscar un paso de cebra, que son esas rayas blancas pintadas en el suelo. Antes de dar un paso, debes mirar primero a la izquierda y luego a la derecha para asegurarte de que no viene ningún coche. Si hay un semáforo, solo puedes cruzar cuando el muñeco peatón está de color verde brillante.",
+        "palabras":  69,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por dónde hay que cruzar la calle?",
+                              "opciones":  [
+                                               "por cualquier sitio",
+                                               "por el paso de cebra",
+                                               "por detrás de los coches"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color son las rayas del paso de cebra?",
+                              "opciones":  [
+                                               "amarillas",
+                                               "blancas",
+                                               "rojas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Hacia dónde debes mirar antes de cruzar?",
+                              "opciones":  [
+                                               "arriba y abajo",
+                                               "solo a la derecha",
+                                               "izquierda y derecha"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuándo puedes cruzar si hay un semáforo?",
+                              "opciones":  [
+                                               "cuando el muñeco es rojo",
+                                               "cuando el muñeco es verde",
+                                               "cuando parpadea amarillo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  54
+    },
+    {
+        "id":  "54",
+        "titulo":  "Cuidar nuestro planeta",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "Reciclar es una forma estupenda de cuidar la naturaleza y mantener limpia nuestra ciudad. En casa, podemos separar la basura en distintos cubos. El papel y el cartón, como las cajas de zapatos, deben ir al contenedor azul. Los envases de plástico y las latas de refresco van al contenedor amarillo. Si todos ponemos de nuestra parte reciclando, conseguiremos que los bosques crezcan más sanos y haya menos contaminación en el aire.",
+        "palabras":  72,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué conseguimos reciclando la basura?",
+                              "opciones":  [
+                                               "ensuciar más",
+                                               "cuidar la naturaleza",
+                                               "perder tiempo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué contenedor se tira una caja de zapatos?",
+                              "opciones":  [
+                                               "en el azul",
+                                               "en el amarillo",
+                                               "en el verde"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué tipo de cosas van al contenedor amarillo?",
+                              "opciones":  [
+                                               "el cristal",
+                                               "restos de comida",
+                                               "plástico y latas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué pasará si todos reciclamos?",
+                              "opciones":  [
+                                               "los bosques crecerán sanos",
+                                               "habrá más contaminación",
+                                               "los animales desaparecerán"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  55
+    }
+]

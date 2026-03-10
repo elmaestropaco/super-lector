@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "135",
+        "titulo":  "El inventor de excusas",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Mateo tenía fama de inventar las excusas más rocambolescas para no entregar los deberes. Un martes, se presentó ante el profesor de matemáticas muy serio y le explicó que una nave espacial llena de hámsteres alienígenas había aterrizado en su balcón. Según su relato, los roedores mutantes confundieron su cuaderno de problemas con un bloque de queso espacial y se lo comieron en tres segundos. El profesor, aguantando la risa, le puso un cero pero le felicitó por su gran imaginación literaria.",
+        "palabras":  82,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué fama tenía Mateo en el colegio?",
+                              "opciones":  [
+                                               "de ser el más estudioso",
+                                               "de inventar excusas rocambolescas",
+                                               "de llegar siempre tarde"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué animal alienígena protagonizaba su excusa?",
+                              "opciones":  [
+                                               "perros voladores",
+                                               "gatos verdes",
+                                               "hámsteres alienígenas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Con qué confundieron supuestamente el cuaderno?",
+                              "opciones":  [
+                                               "con una cama cómoda",
+                                               "con un bloque de queso espacial",
+                                               "con un manual de vuelo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo reaccionó finalmente el profesor de matemáticas?",
+                              "opciones":  [
+                                               "se enfadó muchísimo",
+                                               "le puso un cero y le felicitó",
+                                               "llamó a sus padres"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  136
+    },
+    {
+        "id":  "136",
+        "titulo":  "La abuela motorista",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "La abuela Rosa anunció en la cena familiar que estaba harta de ir a comprar el pan caminando despacio. Al día siguiente, apareció en la puerta de casa con una chaqueta de cuero negra llena de tachuelas, unas gafas de aviador y un casco con llamas dibujadas. Toda la familia pensó que se había comprado una moto de gran cilindrada. Sin embargo, al salir a la calle, descubrieron que su gran vehículo rebelde era un patinete eléctrico amarillo flúor con una cesta de mimbre para las barras de pan.",
+        "palabras":  89,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué estaba harta la abuela Rosa?",
+                              "opciones":  [
+                                               "de cocinar todos los días",
+                                               "de ir a comprar el pan caminando despacio",
+                                               "de ver la televisión"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo era el casco que se compró?",
+                              "opciones":  [
+                                               "rosa con lunares",
+                                               "negro y aburrido",
+                                               "con llamas dibujadas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué vehículo pensaba la familia que había comprado?",
+                              "opciones":  [
+                                               "un coche deportivo",
+                                               "una moto de gran cilindrada",
+                                               "un tractor agrícola"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál era realmente el vehículo rebelde de la abuela?",
+                              "opciones":  [
+                                               "un patinete eléctrico amarillo flúor",
+                                               "una bicicleta de carreras",
+                                               "unos patines en línea"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  137
+    },
+    {
+        "id":  "137",
+        "titulo":  "El fantasma asustadizo",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "El castillo de los Montes Verdes tenía un fantasma residente llamado Rufino, que llevaba quinientos años arrastrando cadenas. El problema era que Rufino era extremadamente cobarde. Una noche, los nuevos dueños del castillo encendieron por primera vez su moderno robot aspirador. Al ver a ese extraño disco negro moviéndose solo por el suelo y haciendo ruido, Rufino soltó un grito de terror, tiró las cadenas al aire y se encerró en el armario de las escobas, negándose a salir hasta que atraparan a esa bestia redonda.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuánto tiempo llevaba Rufino arrastrando cadenas?",
+                              "opciones":  [
+                                               "diez años",
+                                               "quinientos años",
+                                               "un siglo entero"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál era el mayor defecto del fantasma Rufino?",
+                              "opciones":  [
+                                               "era muy ruidoso",
+                                               "era extremadamente cobarde",
+                                               "era demasiado perezoso"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué aparato asustó terriblemente al fantasma?",
+                              "opciones":  [
+                                               "una lavadora vieja",
+                                               "un secador de pelo",
+                                               "un moderno robot aspirador"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde se escondió Rufino tras soltar el grito?",
+                              "opciones":  [
+                                               "debajo de la cama",
+                                               "en el armario de las escobas",
+                                               "en la torre más alta"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  138
+    },
+    {
+        "id":  "138",
+        "titulo":  "La receta desastrosa",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Para celebrar el aniversario de sus padres, los gemelos Álex y Carla decidieron hornear un bizcocho de vainilla sorpresa. Como no encontraban la esencia de vainilla en la despensa, usaron un bote amarillo que les pareció similar. Tras una hora en el horno, la cocina olía de una forma muy extraña. Al cortar la tarta y darle el primer bocado, los padres descubrieron el terrible error culinario: los gemelos habían vaciado medio bote de mostaza picante en la masa. Tuvieron que pedir pizzas de emergencia para cenar.",
+        "palabras":  87,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué querían celebrar los gemelos Álex y Carla?",
+                              "opciones":  [
+                                               "el cumpleaños de su perro",
+                                               "el aniversario de sus padres",
+                                               "el fin de curso"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué ingrediente no encontraban en la despensa?",
+                              "opciones":  [
+                                               "la esencia de vainilla",
+                                               "el azúcar blanco",
+                                               "la harina de trigo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué producto amarillo utilizaron por error en la receta?",
+                              "opciones":  [
+                                               "zumo de limón",
+                                               "crema pastelera",
+                                               "mostaza picante"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo solucionaron el desastre culinario de la cena?",
+                              "opciones":  [
+                                               "comieron sopa de sobre",
+                                               "pidieron pizzas de emergencia",
+                                               "se fueron a dormir sin cenar"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  139
+    }
+]

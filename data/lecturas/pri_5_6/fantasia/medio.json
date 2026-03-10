@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "119",
+        "titulo":  "El coleccionista de sombras",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "En los callejones más estrechos de la ciudad victoriana, vagaba un hombre alto vestido con una gabardina negra y un sombrero de copa. Era conocido como el Coleccionista de Sombras. Su trabajo consistía en atrapar con una red de hilo de plata las sombras que se desprendían de las personas distraídas. Una vez capturadas, las introducía en pequeños frascos de cristal sellados con cera roja. No lo hacía por maldad, sino para devolverlas a sus dueños originales a cambio de una moneda de cobre, evitando así que las personas se desvanecieran poco a poco al perder su oscuridad vital.",
+        "palabras":  99,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué herramienta usaba el hombre para atrapar su objetivo?",
+                              "opciones":  [
+                                               "un farol mágico",
+                                               "una red de hilo de plata",
+                                               "una caja de madera"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde guardaba las sombras una vez que las capturaba?",
+                              "opciones":  [
+                                               "en pequeños frascos de cristal",
+                                               "en su sombrero de copa",
+                                               "en los bolsillos de la gabardina"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Por qué motivo se dedicaba a coleccionar estas sombras?",
+                              "opciones":  [
+                                               "para hacer conjuros malignos",
+                                               "para venderlas en el mercado",
+                                               "para devolverlas a sus dueños"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué grave consecuencia sufrían las personas que perdían su sombra?",
+                              "opciones":  [
+                                               "se quedaban ciegas",
+                                               "se desvanecían poco a poco",
+                                               "perdían la memoria"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  120
+    },
+    {
+        "id":  "120",
+        "titulo":  "La ciudad sumergida de cristal",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "A miles de metros bajo el nivel del océano Pacífico, protegida por las inmensas fosas marinas, se yergue la espléndida Atlántida de Cristal. Sus majestuosas torres están construidas con un vidrio irrompible que soporta la brutal presión del agua. Sus habitantes, criaturas acuáticas que poseen branquias tras las orejas y piernas escamosas, no caminan por las calles, sino que nadan impulsados por las corrientes que ellos mismos tejen con sus manos. La ciudad entera se ilumina de noche gracias a gigantescas perlas luminiscentes que recogen la escasa luz de los peces abisales.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde se encuentra ubicada la espléndida ciudad de cristal?",
+                              "opciones":  [
+                                               "bajo el océano Atlántico",
+                                               "bajo el nivel del océano Pacífico",
+                                               "en el fondo de un gran lago"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué no se rompen las majestuosas torres de la ciudad?",
+                              "opciones":  [
+                                               "porque no hay presión",
+                                               "porque están hechas de vidrio irrompible",
+                                               "porque una cúpula las protege"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se desplazan los habitantes por las calles de la ciudad?",
+                              "opciones":  [
+                                               "caminando lentamente",
+                                               "montando en caballitos de mar",
+                                               "nadando impulsados por corrientes que tejen"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál es la fuente de energía que ilumina la ciudad de noche?",
+                              "opciones":  [
+                                               "fuego mágico que no se apaga con el agua",
+                                               "gigantescas perlas luminiscentes",
+                                               "algas fluorescentes"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  121
+    },
+    {
+        "id":  "121",
+        "titulo":  "El relojero del tiempo perdido",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "El señor Balthazar poseía una minúscula relojería en el barrio antiguo. No reparaba maquinarias convencionales, sino relojes de bolsillo dotados de engranajes temporales mágicos. Estos dispositivos especiales permitían a su portador retroceder en el tiempo exactamente quince segundos. Era un margen muy breve, pero suficiente para evitar derramar una taza de café hirviendo, tropezar en una escalera o decir una palabra hiriente por accidente. Balthazar era muy estricto y solo vendía sus creaciones a personas que demostraban tener un corazón noble y arrepentido.",
+        "palabras":  83,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué tipo de mecanismos reparaba el señor Balthazar?",
+                              "opciones":  [
+                                               "relojes digitales modernos",
+                                               "relojes de pared cuco",
+                                               "relojes con engranajes temporales mágicos"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuánto tiempo exacto permitían retroceder estos dispositivos?",
+                              "opciones":  [
+                                               "una hora",
+                                               "quince segundos",
+                                               "un minuto entero"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál era la utilidad principal de retroceder ese breve lapso de tiempo?",
+                              "opciones":  [
+                                               "ganar la lotería",
+                                               "dormir un poco más",
+                                               "evitar pequeños accidentes o errores"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué requisito exigía el relojero para vender una de sus creaciones?",
+                              "opciones":  [
+                                               "pagar con monedas de oro",
+                                               "tener un corazón noble y arrepentido",
+                                               "ser un relojero experto"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  122
+    }
+]

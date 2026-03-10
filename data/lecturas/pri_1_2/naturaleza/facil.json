@@ -1,0 +1,19 @@
+﻿{
+    "id":  "L00001",
+    "titulo":  "El bosque mágico",
+    "curso":  "pri_1_2",
+    "tematica":  "naturaleza",
+    "dificultad":  "facil",
+    "contenido":  "Había una vez un bosque mágico lleno de árboles gigantes y animales curiosos.",
+    "palabras":  13,
+    "preguntas":  {
+                      "p":  "¿Qué había en el bosque?",
+                      "opciones":  [
+                                       "árboles",
+                                       "coches",
+                                       "robots"
+                                   ],
+                      "correcta":  0
+                  },
+    "source_row":  2
+}

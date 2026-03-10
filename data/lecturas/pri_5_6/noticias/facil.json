@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "145",
+        "titulo":  "Ruinas bajo la plaza mayor",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Durante las obras para construir un nuevo aparcamiento subterráneo en el centro de la ciudad, los obreros han hallado los restos de una antigua muralla medieval. El ayuntamiento ha paralizado inmediatamente las excavadoras para permitir que un equipo de arqueólogos examine las piedras centenarias. Se cree que este muro protegía a los ciudadanos de los ataques piratas hace más de quinientos años, por lo que el lugar podría convertirse en un museo abierto al público.",
+        "palabras":  75,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué estaban construyendo cuando encontraron los restos?",
+                              "opciones":  [
+                                               "un parque infantil",
+                                               "un centro comercial",
+                                               "un aparcamiento subterráneo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué restos históricos descubrieron los obreros?",
+                              "opciones":  [
+                                               "una muralla medieval",
+                                               "un barco hundido",
+                                               "un templo romano"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Para qué servía originalmente esa construcción de piedra?",
+                              "opciones":  [
+                                               "para almacenar trigo",
+                                               "para proteger de ataques piratas",
+                                               "para canalizar el agua"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué decisión tomó el ayuntamiento de inmediato?",
+                              "opciones":  [
+                                               "paralizar las excavadoras",
+                                               "destruir las ruinas",
+                                               "llamar a la policía"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  146
+    },
+    {
+        "id":  "146",
+        "titulo":  "Autobuses que limpian el aire",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "La capital ha estrenado hoy una nueva flota de autobuses urbanos que no solo funcionan con electricidad, sino que llevan un filtro especial en el techo. Este innovador sistema absorbe el aire contaminado de las calles mientras el vehículo circula y lo expulsa completamente limpio. Los ingenieros calculan que cada autobús purificará el equivalente al aire que respiran tres mil personas en un día, ayudando a combatir el cambio climático de forma directa.",
+        "palabras":  73,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué tipo de energía utilizan los nuevos vehículos?",
+                              "opciones":  [
+                                               "gasolina sin plomo",
+                                               "electricidad",
+                                               "gas natural"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde llevan instalado el sistema de filtrado?",
+                              "opciones":  [
+                                               "en las ruedas",
+                                               "en el motor principal",
+                                               "en el techo del autobús"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué hace exactamente este innovador sistema?",
+                              "opciones":  [
+                                               "hace que el autobús corra más",
+                                               "absorbe aire sucio y lo expulsa limpio",
+                                               "emite un olor a pino"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A cuántas personas equivale el aire purificado diariamente por un autobús?",
+                              "opciones":  [
+                                               "a cien personas",
+                                               "a diez mil personas",
+                                               "a tres mil personas"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  147
+    },
+    {
+        "id":  "147",
+        "titulo":  "Maratón por los océanos",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Este domingo se celebró la primera maratón solidaria para la protección de la fauna marina. Más de cinco mil corredores recorrieron los diez kilómetros del paseo marítimo vistiendo camisetas de color azul océano. Todo el dinero recaudado con las inscripciones se destinará a un hospital de tortugas marinas heridas por los plásticos. El ganador de la prueba, un joven atleta local, dedicó su medalla de oro a todos los voluntarios que limpian las playas cada fin de semana.",
+        "palabras":  78,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuál era el objetivo principal de la maratón solidaria?",
+                              "opciones":  [
+                                               "recaudar fondos para un hospital",
+                                               "construir un polideportivo",
+                                               "comprar medallas nuevas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿De qué color vestían los cinco mil participantes?",
+                              "opciones":  [
+                                               "verde esperanza",
+                                               "blanco brillante",
+                                               "azul océano"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde se llevó a cabo la carrera atlética?",
+                              "opciones":  [
+                                               "en la montaña",
+                                               "en el paseo marítimo",
+                                               "en el centro del pueblo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A quién dedicó su victoria el ganador de la prueba?",
+                              "opciones":  [
+                                               "a su entrenador personal",
+                                               "a su familia lejana",
+                                               "a los voluntarios que limpian las playas"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  148
+    },
+    {
+        "id":  "148",
+        "titulo":  "Inventores de colegio",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Los alumnos de sexto de primaria del colegio San Martín han ganado un concurso nacional de robótica. Han diseñado un dron equipado con cámaras térmicas capaz de detectar pequeños incendios forestales antes de que se propaguen por el bosque. El jurado destacó que el aparato es muy barato de fabricar usando piezas recicladas de ordenadores viejos. Como premio, los estudiantes viajarán a una feria de tecnología en Japón el próximo mes de julio.",
+        "palabras":  73,
+        "preguntas":  [
+                          {
+                              "p":  "¿Quiénes han ganado el concurso nacional?",
+                              "opciones":  [
+                                               "estudiantes universitarios",
+                                               "alumnos de sexto del San Martín",
+                                               "profesores de ciencias"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué tipo de aparato tecnológico han diseñado?",
+                              "opciones":  [
+                                               "un coche autónomo",
+                                               "un submarino pequeño",
+                                               "un dron con cámaras térmicas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál es la principal utilidad de este invento?",
+                              "opciones":  [
+                                               "detectar incendios a tiempo",
+                                               "repartir paquetes urgentes",
+                                               "grabar partidos de fútbol"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué país viajarán como premio por su victoria?",
+                              "opciones":  [
+                                               "a Estados Unidos",
+                                               "a Japón",
+                                               "a Alemania"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  149
+    }
+]

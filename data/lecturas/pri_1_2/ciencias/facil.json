@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "10",
+        "titulo":  "El sol nos da calor",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "El sol es una estrella muy grande. Nos da luz y calor todos los días. Sin el sol, las plantas no podrían crecer. Tampoco habría días, solo noches frías y oscuras.",
+        "palabras":  31,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué es el sol?",
+                              "opciones":  [
+                                               "un planeta",
+                                               "una estrella",
+                                               "una luna"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué nos da el sol?",
+                              "opciones":  [
+                                               "luz y calor",
+                                               "agua y viento",
+                                               "nieve y lluvia"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué pasaría con las plantas sin el sol?",
+                              "opciones":  [
+                                               "crecerían mucho",
+                                               "no podrían crecer",
+                                               "cambiarían de color"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo serían los días sin el sol?",
+                              "opciones":  [
+                                               "muy calurosos",
+                                               "largos",
+                                               "noches frías"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  11
+    },
+    {
+        "id":  "11",
+        "titulo":  "Las semillas crecen",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Para que nazca una planta, primero plantamos una semilla en la tierra. Luego le echamos un poco de agua. El sol la calienta desde el cielo. En pocos días, sale un pequeño brote verde.",
+        "palabras":  34,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde plantamos la semilla?",
+                              "opciones":  [
+                                               "en el agua",
+                                               "en la tierra",
+                                               "en el aire"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué le echamos a la semilla?",
+                              "opciones":  [
+                                               "agua",
+                                               "zumo",
+                                               "leche"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué calienta la semilla?",
+                              "opciones":  [
+                                               "el viento",
+                                               "la luna",
+                                               "el sol"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué color es el brote que sale?",
+                              "opciones":  [
+                                               "rojo",
+                                               "verde",
+                                               "amarillo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  12
+    },
+    {
+        "id":  "12",
+        "titulo":  "Los animales del mar",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "En el mar viven muchos animales diferentes. Los peces respiran bajo el agua usando sus branquias. Los delfines no son peces, son mamíferos y necesitan salir a tomar aire. ¡El océano está lleno de vida!",
+        "palabras":  35,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde viven estos animales?",
+                              "opciones":  [
+                                               "en el bosque",
+                                               "en el desierto",
+                                               "en el mar"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo respiran los peces bajo el agua?",
+                              "opciones":  [
+                                               "con branquias",
+                                               "con pulmones",
+                                               "con la boca"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué son los delfines?",
+                              "opciones":  [
+                                               "peces",
+                                               "pájaros",
+                                               "mamíferos"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué necesitan hacer los delfines?",
+                              "opciones":  [
+                                               "comer algas",
+                                               "salir a tomar aire",
+                                               "dormir en la arena"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  13
+    },
+    {
+        "id":  "13",
+        "titulo":  "Los cinco sentidos",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Las personas tenemos cinco sentidos. Con los ojos podemos ver los colores. Con los oídos escuchamos la música. Con la nariz olemos las flores. Con la lengua saboreamos la comida y con la piel tocamos las cosas.",
+        "palabras":  37,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuántos sentidos tenemos?",
+                              "opciones":  [
+                                               "tres",
+                                               "cinco",
+                                               "siete"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Con qué vemos los colores?",
+                              "opciones":  [
+                                               "con la nariz",
+                                               "con los ojos",
+                                               "con la piel"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hacemos con los oídos?",
+                              "opciones":  [
+                                               "oler flores",
+                                               "escuchar música",
+                                               "saborear comida"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué usamos la lengua?",
+                              "opciones":  [
+                                               "para ver",
+                                               "para tocar",
+                                               "para saborear"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  14
+    }
+]

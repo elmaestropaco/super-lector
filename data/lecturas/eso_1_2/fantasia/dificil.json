@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "182",
+        "titulo":  "El pacto de las sombras",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "En el Imperio de Umbra, alcanzar el estatus de mago supremo exige un sacrificio que pocos están dispuestos a realizar: el Pacto de la Escisión. Para dominar la manipulación de la materia, el aprendiz debe renunciar voluntariamente a su propia sombra en un complejo ritual mágico. La sombra, que representa la capacidad humana de sentir empatía y dolor emocional, es encerrada en un frasco de plomo. Como resultado, los magos supremos obtienen un poder incalculable y una mente analítica perfecta, pero se convierten en seres fríos e insensibles, incapaces de comprender el sufrimiento ajeno o experimentar el amor genuino.",
+        "palabras":  99,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se denomina el ritual necesario para convertirse en mago supremo?",
+                              "opciones":  [
+                                               "El Pacto de la Escisión",
+                                               "El Juramento de Sangre",
+                                               "La Prueba del Fuego"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué elemento físico e intangible deben renunciar los aprendices?",
+                              "opciones":  [
+                                               "a sus recuerdos de la infancia",
+                                               "a su propia sombra",
+                                               "a su voz"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué cualidad humana fundamental representa ese elemento que entregan?",
+                              "opciones":  [
+                                               "la inteligencia matemática",
+                                               "la capacidad de sentir empatía y dolor",
+                                               "la fuerza física"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué efecto secundario psicológico sufren los magos tras completar el ritual?",
+                              "opciones":  [
+                                               "tienen pesadillas constantes",
+                                               "pierden la memoria reciente",
+                                               "se vuelven fríos e insensibles"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  183
+    },
+    {
+        "id":  "183",
+        "titulo":  "La forja estelar",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "La Orden de los Herreros Astrales domina una técnica metalúrgica prohibida por los reyes del continente. No utilizan hierro ni bronce para forjar sus espadas, sino fragmentos de meteoritos caídos del cielo oscuro. El proceso de forja es extremadamente delicado y peligroso: requiere el silencio más absoluto y debe realizarse en el cráter de un volcán inactivo para aprovechar el calor geotérmico residual. Si el herrero pierde la concentración o comete el más mínimo error al golpear el metal extraterrestre, la inmensa energía contenida en el meteorito puede provocar una fisura en el tejido de la realidad, abriendo grietas hacia otras dimensiones.",
+        "palabras":  102,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué material exclusivo emplean los Herreros Astrales en su oficio?",
+                              "opciones":  [
+                                               "acero valyrio indestructible",
+                                               "fragmentos de meteoritos caídos del cielo",
+                                               "oro líquido mezclado con plata"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué condición ambiental es estrictamente necesaria durante el proceso de forja?",
+                              "opciones":  [
+                                               "música a todo volumen",
+                                               "lluvia torrencial",
+                                               "el silencio más absoluto"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De dónde extraen el inmenso calor necesario para fundir este material?",
+                              "opciones":  [
+                                               "de hechizos de fuego",
+                                               "del cráter de un volcán inactivo",
+                                               "de hornos de carbón gigantes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es el peligro catastrófico de cometer un error al golpear el yunque?",
+                              "opciones":  [
+                                               "que la espada se rompa en mil pedazos",
+                                               "que se abra una grieta hacia otras dimensiones",
+                                               "que el volcán entre en erupción"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  184
+    },
+    {
+        "id":  "184",
+        "titulo":  "El laberinto del minotauro mecánico",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "Bajo el Palacio de Cobre se extiende un laberinto colosal diseñado por el inventor más brillante del reino. A diferencia de los laberintos tradicionales de muros de piedra, este es una obra maestra de la ingeniería mecánica, formado por engranajes giratorios y paredes de latón que cambian de posición cada hora. En su centro patrulla el Minotauro de Cuerda, un autómata despiadado impulsado por vapor. La leyenda asegura que la única forma de escapar no es usando un hilo de seda o memorizando el camino, sino enfrentándose a los propios miedos interiores, lo que provoca que los engranajes de la bestia se atasquen por la energía del valor.",
+        "palabras":  108,
+        "preguntas":  [
+                          {
+                              "p":  "¿Quién fue el responsable de diseñar este complejo laberinto subterráneo?",
+                              "opciones":  [
+                                               "los dioses antiguos",
+                                               "el inventor más brillante del reino",
+                                               "un rey enloquecido"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué material están hechas las paredes que cambian de posición?",
+                              "opciones":  [
+                                               "de cristal de espejo",
+                                               "de ladrillos rojos",
+                                               "de latón y engranajes"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué tipo de criatura vigila los pasillos de esta trampa colosal?",
+                              "opciones":  [
+                                               "un animal mitológico real",
+                                               "un autómata despiadado impulsado por vapor",
+                                               "un ejército de soldados de élite"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es la estrategia clave y poco convencional para salir victorioso del laberinto?",
+                              "opciones":  [
+                                               "usar un mapa detallado",
+                                               "enfrentarse a los propios miedos interiores",
+                                               "correr más rápido que la bestia"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  185
+    }
+]

@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "34",
+        "titulo":  "Feria de los inventos",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "Este fin de semana tuvo lugar la Feria de Ciencias en el pabellón de deportes. Estudiantes de todos los colegios mostraron sus mejores inventos. El invento ganador fue un robot hecho con cajas de cartón recicladas que ayuda a separar la basura. El premio fue entregado por la famosa científica María Blasco.",
+        "palabras":  52,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde se celebró la feria?",
+                              "opciones":  [
+                                               "en el colegio",
+                                               "en el pabellón de deportes",
+                                               "en el parque"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué mostraron los estudiantes?",
+                              "opciones":  [
+                                               "sus mejores dibujos",
+                                               "sus mejores inventos",
+                                               "sus mascotas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué estaba hecho el robot ganador?",
+                              "opciones":  [
+                                               "de metal",
+                                               "de plástico nuevo",
+                                               "de cajas de cartón"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Para qué servía el robot?",
+                              "opciones":  [
+                                               "para hacer la cama",
+                                               "para separar la basura",
+                                               "para barrer el suelo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  35
+    },
+    {
+        "id":  "35",
+        "titulo":  "Limpieza en la playa",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "Un grupo de voluntarios pasó el sábado limpiando la playa de Las Gaviotas. Recogieron más de veinte bolsas llenas de plásticos, botellas y papeles que la gente había dejado en la arena. Gracias a su esfuerzo, ahora los peces y los bañistas podrán disfrutar de un mar mucho más limpio y seguro para todos.",
+        "palabras":  54,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué limpiaron los voluntarios?",
+                              "opciones":  [
+                                               "el bosque",
+                                               "la playa de Las Gaviotas",
+                                               "el parque de la ciudad"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuántas bolsas recogieron?",
+                              "opciones":  [
+                                               "más de veinte",
+                                               "diez",
+                                               "cinco"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué había dentro de las bolsas?",
+                              "opciones":  [
+                                               "conchas marinas",
+                                               "plásticos, botellas y papeles",
+                                               "algas y piedras"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para quién será más seguro el mar ahora?",
+                              "opciones":  [
+                                               "solo para los peces",
+                                               "solo para los barcos",
+                                               "para peces y bañistas"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  36
+    },
+    {
+        "id":  "36",
+        "titulo":  "El desfile de gigantes",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "Las fiestas del pueblo han comenzado con el tradicional desfile de gigantes y cabezudos. Las enormes figuras pasearon por las calles principales bailando al ritmo de los tambores y las trompetas. Los niños corrían delante de ellos mientras caía confeti de colores desde los balcones. La fiesta terminará esta noche con fuegos artificiales.",
+        "palabras":  53,
+        "preguntas":  [
+                          {
+                              "p":  "¿Con qué han comenzado las fiestas del pueblo?",
+                              "opciones":  [
+                                               "con un castillo",
+                                               "con un desfile de gigantes",
+                                               "con una carrera"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Al ritmo de qué instrumentos bailaban?",
+                              "opciones":  [
+                                               "guitarras y pianos",
+                                               "tambores y trompetas",
+                                               "flautas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué caía desde los balcones?",
+                              "opciones":  [
+                                               "agua",
+                                               "flores",
+                                               "confeti de colores"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo terminará la fiesta esta noche?",
+                              "opciones":  [
+                                               "con música",
+                                               "con fuegos artificiales",
+                                               "con una cena"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  37
+    }
+]

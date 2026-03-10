@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "122",
+        "titulo":  "La biblioteca del multiverso",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "Oculta tras una falsa estantería en la sección de literatura antigua, se halla la Biblioteca del Multiverso. Este espacio arquitectónico carece de paredes; sus infinitas estanterías flotan en un vacío estrellado y están interconectadas por escaleras de luz etérea. Los libros que alberga no contienen historias inventadas, sino crónicas exactas de realidades alternativas. El gran peligro de leerlos radica en que, si el lector profundiza demasiado en la narración y no cierra el tomo al escuchar el tercer repique de la campana espectral, su cuerpo físico será absorbido por las páginas, quedando atrapado para siempre en esa otra dimensión.",
+        "palabras":  99,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo es la estructura arquitectónica de esta biblioteca secreta?",
+                              "opciones":  [
+                                               "es un castillo circular",
+                                               "carece de paredes y flota en un vacío estrellado",
+                                               "es una cueva subterránea"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué tipo de contenido albergan los libros de este lugar?",
+                              "opciones":  [
+                                               "cuentos infantiles clásicos",
+                                               "poemas de magia oscura",
+                                               "crónicas exactas de realidades alternativas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué sonido avisa al lector de que debe cerrar el libro inmediatamente?",
+                              "opciones":  [
+                                               "el tercer repique de una campana espectral",
+                                               "el silbato del bibliotecario",
+                                               "el crujido de las estanterías"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué consecuencia drástica sufre quien ignora la advertencia?",
+                              "opciones":  [
+                                               "se queda ciego",
+                                               "su cuerpo es absorbido quedando atrapado en otra dimensión",
+                                               "pierde la memoria por completo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  123
+    },
+    {
+        "id":  "123",
+        "titulo":  "El último aliento del dragón",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "Hace siglos, cuando la magia comenzó a extinguirse en los reinos del norte, el último gran dragón de obsidiana decidió sacrificarse para proteger el Valle de los Elfos. Subió a la cumbre del Pico Nevado y exhaló un aliento gélido y denso que no quemaba, sino que se transformaba en una perpetua neblina mágica. Esta bruma envolvió el valle por completo, volviéndolo indetectable para los ejércitos humanos invasores. Desde entonces, el espíritu del dragón pervive en la bruma, manifestándose en forma de susurros ancestrales que guían a los elfos perdidos de vuelta a sus hogares seguros.",
+        "palabras":  96,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué decidió sacrificarse el último gran dragón de obsidiana?",
+                              "opciones":  [
+                                               "para demostrar su poder",
+                                               "para proteger el Valle de los Elfos",
+                                               "para evitar morir de vejez"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué característica inusual tenía el aliento que exhaló desde la cumbre?",
+                              "opciones":  [
+                                               "quemaba todo a su paso",
+                                               "era venenoso",
+                                               "era gélido, no quemaba y formaba neblina"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál fue el efecto práctico de la perpetua neblina mágica?",
+                              "opciones":  [
+                                               "hizo crecer los árboles",
+                                               "volvió el valle indetectable para los humanos invasores",
+                                               "congeló el río principal"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué manera pervive el espíritu del dragón en la actualidad?",
+                              "opciones":  [
+                                               "como una estatua de hielo",
+                                               "como susurros ancestrales que guían a los elfos",
+                                               "como una estrella en el cielo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  124
+    },
+    {
+        "id":  "124",
+        "titulo":  "El pacto de la luna roja",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "Cada cien años, el firmamento nocturno se tiñe de un intenso color carmesí debido a un fenómeno astronómico místico conocido como el Eclipse de Sangre. Durante esa única noche, las leyes de la física se suspenden y el Gremio de los Ilusionistas experimenta un poder inabarcable. Sus trucos de prestidigitación dejan de ser meros engaños visuales: si sacan una paloma de una chistera, el ave adquiere proporciones gigantescas; si hacen desaparecer una moneda, esta se esfuma de la existencia misma. Sin embargo, el pacto exige que toda magia creada sea deshecha antes del amanecer, o los ilusionistas perderán su sombra para la eternidad.",
+        "palabras":  103,
+        "preguntas":  [
+                          {
+                              "p":  "¿Con qué frecuencia ocurre el fenómeno místico del Eclipse de Sangre?",
+                              "opciones":  [
+                                               "cada diez años",
+                                               "cada cien años",
+                                               "una vez al milenio"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué le sucede al Gremio de los Ilusionistas durante esa noche?",
+                              "opciones":  [
+                                               "sus trucos se convierten en magia real e inabarcable",
+                                               "pierden sus poderes por completo",
+                                               "se vuelven invisibles"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué ejemplo pone el texto sobre los efectos de esta magia temporal?",
+                              "opciones":  [
+                                               "pueden volar sin escoba",
+                                               "las palomas de los sombreros se vuelven gigantes",
+                                               "pueden leer la mente de las personas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué terrible castigo sufren si no deshacen la magia antes del amanecer?",
+                              "opciones":  [
+                                               "se convierten en piedra",
+                                               "son desterrados del gremio",
+                                               "pierden su sombra para la eternidad"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  125
+    }
+]

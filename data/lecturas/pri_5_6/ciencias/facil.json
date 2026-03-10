@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "125",
+        "titulo":  "La célula, unidad de vida",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Todos los seres vivos, desde la ballena azul hasta la hormiga más pequeña, están formados por piezas diminutas llamadas células. Son tan minúsculas que no podemos verlas a simple vista, por lo que necesitamos usar un microscopio. Existen organismos unicelulares, que están formados por una sola célula, como las bacterias. Por otro lado, los seres humanos somos organismos pluricelulares, ya que nuestro cuerpo está compuesto por millones de células que trabajan en equipo para mantenernos vivos y sanos.",
+        "palabras":  78,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué instrumento necesitamos para ver las células?",
+                              "opciones":  [
+                                               "lupa",
+                                               "telescopio",
+                                               "microscopio"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué es un organismo unicelular?",
+                              "opciones":  [
+                                               "uno con muchas células",
+                                               "uno formado por una sola célula",
+                                               "uno que no tiene células"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué ejemplo de organismo unicelular da el texto?",
+                              "opciones":  [
+                                               "la ballena",
+                                               "la hormiga",
+                                               "las bacterias"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué tipo de organismo somos los seres humanos?",
+                              "opciones":  [
+                                               "unicelulares",
+                                               "pluricelulares",
+                                               "bacterianos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  126
+    },
+    {
+        "id":  "126",
+        "titulo":  "El pulmón verde del planeta",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Los bosques tropicales, como la Amazonía, son conocidos como los pulmones de la Tierra. Las plantas absorben un gas dañino llamado dióxido de carbono y, gracias a la luz del sol y al agua, lo transforman en oxígeno puro mediante el proceso de la fotosíntesis. Este oxígeno es vital para la respiración de todos los animales y seres humanos. Si destruimos los bosques mediante la tala indiscriminada, habrá menos árboles para limpiar el aire, lo que aumentará la contaminación global y afectará a nuestra salud.",
+        "palabras":  85,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se conoce a los bosques tropicales?",
+                              "opciones":  [
+                                               "el corazón del planeta",
+                                               "los pulmones de la Tierra",
+                                               "el cerebro del mundo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué gas dañino absorben las plantas?",
+                              "opciones":  [
+                                               "oxígeno puro",
+                                               "dióxido de carbono",
+                                               "nitrógeno líquido"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué es vital el oxígeno que producen?",
+                              "opciones":  [
+                                               "para fabricar agua",
+                                               "para la respiración de animales y humanos",
+                                               "para que haya viento"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué consecuencia tiene la tala indiscriminada según el texto?",
+                              "opciones":  [
+                                               "más oxígeno puro",
+                                               "animales más sanos",
+                                               "aumento de la contaminación global"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  127
+    },
+    {
+        "id":  "127",
+        "titulo":  "Los gigantes gaseosos",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "En nuestro Sistema Solar, los planetas se dividen en dos grupos: rocosos y gaseosos. Júpiter, Saturno, Urano y Neptuno forman el grupo de los gigantes gaseosos. Están situados muy lejos del Sol y no tienen una superficie sólida sobre la que una nave espacial pueda aterrizar. Saturno es muy famoso por sus espectaculares y brillantes anillos, que están formados principalmente por trozos de hielo, rocas y polvo espacial que giran a gran velocidad a su alrededor.",
+        "palabras":  76,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué dos grupos se dividen los planetas del Sistema Solar?",
+                              "opciones":  [
+                                               "calientes y fríos",
+                                               "rocosos y gaseosos",
+                                               "grandes y pequeños"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál de estos planetas es un gigante gaseoso?",
+                              "opciones":  [
+                                               "Marte",
+                                               "Saturno",
+                                               "la Tierra"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué no puede aterrizar una nave en estos planetas?",
+                              "opciones":  [
+                                               "porque están muy cerca del Sol",
+                                               "porque no tienen superficie sólida",
+                                               "porque hay muchos alienígenas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué están formados principalmente los anillos de Saturno?",
+                              "opciones":  [
+                                               "de gases tóxicos",
+                                               "de hielo, rocas y polvo espacial",
+                                               "de estrellas fugaces"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  128
+    },
+    {
+        "id":  "128",
+        "titulo":  "El viaje interminable del agua",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "El agua de nuestro planeta nunca está quieta, sino que realiza un viaje constante llamado el ciclo del agua. El calor del Sol evapora el agua de los océanos, convirtiéndola en vapor invisible que sube a la atmósfera. Al enfriarse en las alturas, el vapor se condensa formando nubes. Finalmente, cuando las nubes están muy pesadas, el agua se precipita en forma de lluvia, nieve o granizo, regresando a los ríos y mares para comenzar este ciclo vital una vez más.",
+        "palabras":  81,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué fuente de energía hace que el agua se evapore?",
+                              "opciones":  [
+                                               "el calor de los volcanes",
+                                               "el calor del Sol",
+                                               "el viento fuerte"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué se convierte el agua de los océanos al evaporarse?",
+                              "opciones":  [
+                                               "en hielo sólido",
+                                               "en vapor invisible",
+                                               "en nieve fría"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sucede cuando el vapor se enfría en las alturas?",
+                              "opciones":  [
+                                               "se condensa formando nubes",
+                                               "cae inmediatamente como granizo",
+                                               "desaparece en el espacio"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué ocurre cuando las nubes están muy pesadas?",
+                              "opciones":  [
+                                               "se vuelven verdes",
+                                               "el agua se precipita",
+                                               "se convierten en estrellas"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  129
+    }
+]

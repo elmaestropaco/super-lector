@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "46",
+        "titulo":  "El desayuno de Ana",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Ana se levanta pronto para ir al colegio. Su papá le prepara leche con cereales y una manzana. Después de comer, Ana se lava los dientes con su cepillo azul. Coge su mochila amarilla y sale de casa muy contenta.",
+        "palabras":  40,
+        "preguntas":  [
+                          {
+                              "p":  "¿A dónde va Ana?",
+                              "opciones":  [
+                                               "al parque",
+                                               "al colegio",
+                                               "al cine"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué come en el desayuno?",
+                              "opciones":  [
+                                               "galletas",
+                                               "tostadas",
+                                               "leche con cereales"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué color es su cepillo de dientes?",
+                              "opciones":  [
+                                               "verde",
+                                               "azul",
+                                               "rojo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué coge antes de salir de casa?",
+                              "opciones":  [
+                                               "su abrigo",
+                                               "su paraguas",
+                                               "su mochila amarilla"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  47
+    },
+    {
+        "id":  "47",
+        "titulo":  "El partido de fútbol",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Los niños de la clase de primero juegan al fútbol en el patio. Tienen un balón de colores. Carlos chuta muy fuerte y mete un gol en la portería. Todos los amigos saltan y se abrazan para celebrarlo.",
+        "palabras":  38,
+        "preguntas":  [
+                          {
+                              "p":  "¿A qué juegan los niños?",
+                              "opciones":  [
+                                               "al tenis",
+                                               "al baloncesto",
+                                               "al fútbol"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde están jugando?",
+                              "opciones":  [
+                                               "en el parque",
+                                               "en el patio",
+                                               "en la playa"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién mete el gol?",
+                              "opciones":  [
+                                               "Carlos",
+                                               "María",
+                                               "Juan"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué hacen los amigos para celebrarlo?",
+                              "opciones":  [
+                                               "llorar",
+                                               "saltar y abrazarse",
+                                               "sentarse"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  48
+    },
+    {
+        "id":  "48",
+        "titulo":  "Dibujando con tiza",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Elvira y su hermano salen al parque con una caja de tizas. Dibujan un arcoíris gigante en el suelo. Usan muchos colores brillantes. Cuando terminan, se sientan a merendar un bocadillo de queso mirando su obra de arte.",
+        "palabras":  38,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué llevan Elvira y su hermano al parque?",
+                              "opciones":  [
+                                               "una pelota",
+                                               "una caja de tizas",
+                                               "un libro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué dibujan en el suelo?",
+                              "opciones":  [
+                                               "un coche",
+                                               "un perro",
+                                               "un arcoíris"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo son los colores que usan?",
+                              "opciones":  [
+                                               "oscuros",
+                                               "brillantes",
+                                               "grises"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué meriendan al terminar?",
+                              "opciones":  [
+                                               "un bocadillo de queso",
+                                               "una fruta",
+                                               "un yogur"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  49
+    },
+    {
+        "id":  "49",
+        "titulo":  "El muñeco roto",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Hugo estaba triste porque se le rompió su muñeco de trapo favorito. Su amiga Laura lo vio llorar y le prestó sus bloques de construcción. Juntos hicieron una torre muy alta y Hugo volvió a sonreír.",
+        "palabras":  36,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué estaba triste Hugo?",
+                              "opciones":  [
+                                               "estaba enfermo",
+                                               "se rompió su muñeco",
+                                               "perdió un cromo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo era el muñeco de Hugo?",
+                              "opciones":  [
+                                               "de madera",
+                                               "de plástico",
+                                               "de trapo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le prestó su amiga Laura?",
+                              "opciones":  [
+                                               "una pelota",
+                                               "bloques de construcción",
+                                               "un cuento"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hicieron juntos?",
+                              "opciones":  [
+                                               "una casa",
+                                               "un coche",
+                                               "una torre alta"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  50
+    }
+]

@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "4",
+        "titulo":  "El árbol de cristal",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "En el centro del bosque encantado hay un árbol extraño. Sus hojas no son verdes, son de cristal brillante. Cuando el viento sopla, el árbol suena como una caja de música. Los animales del bosque se sientan a su alrededor para escuchar la dulce melodía antes de dormir.",
+        "palabras":  48,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué son las hojas del árbol?",
+                              "opciones":  [
+                                               "de oro",
+                                               "de cristal",
+                                               "de plata"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde está el árbol?",
+                              "opciones":  [
+                                               "en el bosque",
+                                               "en una montaña",
+                                               "junto al río"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué suena cuando sopla el viento?",
+                              "opciones":  [
+                                               "a una campana",
+                                               "a un tambor",
+                                               "a una caja de música"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué hacen los animales al escucharlo?",
+                              "opciones":  [
+                                               "bailan",
+                                               "se sientan a escuchar",
+                                               "salen corriendo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  5
+    },
+    {
+        "id":  "5",
+        "titulo":  "La poción de colores",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "El mago Merlín preparó una poción en su caldero gigante. Echó polvo de estrellas, jugo de mora y una pluma de búho. La mezcla empezó a echar humo de color rosa y luego azul. Al final, la poción servía para hacer reír a cualquiera que estuviera triste.",
+        "palabras":  47,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde preparó la poción?",
+                              "opciones":  [
+                                               "en un vaso",
+                                               "en un caldero",
+                                               "en un plato"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué fruta usó para la poción?",
+                              "opciones":  [
+                                               "fresa",
+                                               "manzana",
+                                               "mora"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué color era el primer humo que salió?",
+                              "opciones":  [
+                                               "rosa",
+                                               "azul",
+                                               "verde"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Para qué servía la poción?",
+                              "opciones":  [
+                                               "para volar",
+                                               "para ser invisible",
+                                               "para hacer reír"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  6
+    },
+    {
+        "id":  "6",
+        "titulo":  "El gigante amable",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "Rufo es un gigante tan alto que su cabeza toca las nubes. Aunque parece asustadizo, es muy amable con todos. Ayuda a los campesinos a recoger las manzanas de los árboles más altos sin necesidad de escaleras. De merienda, se come cincuenta bocadillos de queso.",
+        "palabras":  45,
+        "preguntas":  [
+                          {
+                              "p":  "¿Hasta dónde llega la cabeza de Rufo?",
+                              "opciones":  [
+                                               "hasta los árboles",
+                                               "hasta las nubes",
+                                               "hasta el sol"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo es el carácter del gigante?",
+                              "opciones":  [
+                                               "muy enfadado",
+                                               "muy amable",
+                                               "muy llorón"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué recoge para ayudar a los campesinos?",
+                              "opciones":  [
+                                               "peras",
+                                               "manzanas",
+                                               "naranjas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuántos bocadillos se come de merienda?",
+                              "opciones":  [
+                                               "diez",
+                                               "veinte",
+                                               "cincuenta"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  7
+    }
+]

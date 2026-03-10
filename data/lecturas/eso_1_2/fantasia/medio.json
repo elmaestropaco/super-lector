@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "179",
+        "titulo":  "La ciudad suspendida",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "Aeria es una majestuosa metrópolis construida sobre un islote de roca que flota a tres mil metros sobre el nivel del mar. La ciudad no se mantiene en el aire por arte de magia, sino gracias a la sustentación que le proporcionan cuatro inmensas cadenas forjadas con acero celestial, ancladas en las montañas de la superficie. El problema radica en que, tras siglos de exposición a las nubes ácidas, los eslabones principales han comenzado a oxidarse gravemente. El Gremio de Ingenieros busca desesperadamente un alquimista capaz de sintetizar polvo de estrella para restaurar el metal antes de que la ciudad se desplome hacia el abismo.",
+        "palabras":  105,
+        "preguntas":  [
+                          {
+                              "p":  "¿Sobre qué estructura física está construida la metrópolis de Aeria?",
+                              "opciones":  [
+                                               "sobre un volcán activo",
+                                               "sobre un islote de roca flotante",
+                                               "sobre una nube sólida"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué mecanismo mantiene a la ciudad suspendida en el aire?",
+                              "opciones":  [
+                                               "cuatro inmensas cadenas de acero celestial",
+                                               "un campo de fuerza mágico",
+                                               "hélices gigantescas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué fenómeno meteorológico ha causado el deterioro del anclaje?",
+                              "opciones":  [
+                                               "los huracanes de verano",
+                                               "las tormentas de nieve",
+                                               "las nubes ácidas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué extraño material necesitan los ingenieros para solucionar la crisis?",
+                              "opciones":  [
+                                               "aluminio reforzado",
+                                               "polvo de estrella sintetizado",
+                                               "diamante líquido"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  180
+    },
+    {
+        "id":  "180",
+        "titulo":  "El ladrón de recuerdos",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "En las noches sin luna, una figura etérea envuelta en una capa gris se cuela en las habitaciones de los ancianos. Se le conoce como el Ladrón de Recuerdos. Utilizando una fina aguja de cristal, extrae de sus mentes las memorias dolorosas y los traumas de la juventud, almacenándolos en esferas luminiscentes que guarda en su zurrón. Aunque muchos creen que es una criatura despiadada, en realidad actúa movido por la compasión, liberando a las personas de su carga emocional para que puedan afrontar sus últimos años con una paz mental absoluta, aunque para ello deban olvidar ciertas partes de su vida.",
+        "palabras":  102,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué momento específico actúa el Ladrón de Recuerdos?",
+                              "opciones":  [
+                                               "durante las tormentas",
+                                               "en las noches sin luna",
+                                               "al mediodía"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué tipo de memorias extrae concretamente de sus víctimas?",
+                              "opciones":  [
+                                               "los recuerdos felices de la infancia",
+                                               "las habilidades matemáticas",
+                                               "las memorias dolorosas y los traumas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde almacena los recuerdos una vez que los ha robado?",
+                              "opciones":  [
+                                               "en libros en blanco",
+                                               "en esferas luminiscentes",
+                                               "en cajas de música"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es la verdadera motivación que impulsa a este misterioso ser?",
+                              "opciones":  [
+                                               "vender los recuerdos al mejor postor",
+                                               "la maldad pura",
+                                               "la compasión para darles paz mental"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  181
+    },
+    {
+        "id":  "181",
+        "titulo":  "El eco de las montañas",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "Los habitantes del Valle del Eco siempre han creído que los retumbos constantes que escuchan por las noches provienen de desprendimientos de rocas o tormentas lejanas. Sin embargo, los antiguos pergaminos revelan una verdad mucho más sobrecogedora: la cordillera entera es, en realidad, un grupo de titanes primigenios sumidos en un letargo milenario. El eco no es más que el sonido de sus ronquidos resonando en las cavernas. Según la profecía, si alguien hace sonar el \"Cuerno del Alba\" desde el pico más alto, los titanes despertarán de su sueño de piedra, alterando para siempre la geografía del continente.",
+        "palabras":  99,
+        "preguntas":  [
+                          {
+                              "p":  "¿De dónde creían los habitantes que provenían los fuertes retumbos nocturnos?",
+                              "opciones":  [
+                                               "de monstruos subterráneos",
+                                               "de desprendimientos de rocas o tormentas",
+                                               "de los ejércitos enemigos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es la verdadera naturaleza geológica de la cordillera según los pergaminos?",
+                              "opciones":  [
+                                               "es una muralla construida por humanos",
+                                               "es un grupo de titanes en letargo",
+                                               "es el caparazón de una tortuga gigante"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué fenómeno cotidiano produce realmente el famoso \"eco\" del valle?",
+                              "opciones":  [
+                                               "el viento chocando contra las paredes",
+                                               "los ronquidos de los titanes dormidos",
+                                               "el agua de un río subterráneo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué acción concreta desencadenaría el fin del letargo de estas criaturas?",
+                              "opciones":  [
+                                               "cantar una canción prohibida",
+                                               "encender un gran fuego",
+                                               "hacer sonar el Cuerno del Alba"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  182
+    }
+]

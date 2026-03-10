@@ -1,0 +1,145 @@
+﻿[
+    {
+        "id":  "16",
+        "titulo":  "Los planetas del sistema solar",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "Nuestro planeta se llama Tierra y forma parte del Sistema Solar. En total hay ocho planetas que giran sin parar alrededor del sol. Mercurio es el planeta más cercano al sol y por eso hace muchísimo calor allí. Júpiter es el más grande de todos y tiene muchas lunas. Nosotros vivimos en el tercer planeta.",
+        "palabras":  55,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuántos planetas hay en el Sistema Solar?",
+                              "opciones":  [
+                                               "seis",
+                                               "ocho",
+                                               "diez"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hacen los planetas alrededor del sol?",
+                              "opciones":  [
+                                               "están quietos",
+                                               "giran sin parar",
+                                               "chocan entre ellos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es el planeta más cercano al sol?",
+                              "opciones":  [
+                                               "Mercurio",
+                                               "Tierra",
+                                               "Júpiter"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿En qué posición está nuestro planeta desde el sol?",
+                              "opciones":  [
+                                               "en el primero",
+                                               "en el segundo",
+                                               "en el tercero"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  17
+    },
+    {
+        "id":  "17",
+        "titulo":  "Los volcanes en erupción",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "Un volcán parece una montaña normal, pero por dentro tiene roca muy caliente llamada magma. Cuando el volcán se despierta y entra en erupción, expulsa humo, cenizas y esa roca fundida hacia el exterior. Una vez que el magma sale a la superficie y resbala por la montaña, cambia de nombre y se le llama lava. Al enfriarse, la lava se convierte en piedra dura.",
+        "palabras":  65,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué tiene el volcán por dentro?",
+                              "opciones":  [
+                                               "agua fría",
+                                               "roca muy caliente",
+                                               "hielo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué expulsa el volcán cuando entra en erupción?",
+                              "opciones":  [
+                                               "agua y arena",
+                                               "humo, cenizas y magma"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se llama el magma cuando sale a la superficie?",
+                              "opciones":  [
+                                               "fuego",
+                                               "lava",
+                                               "barro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué se convierte la lava cuando se enfría?",
+                              "opciones":  [
+                                               "en polvo",
+                                               "en cristal",
+                                               "en piedra dura"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  18
+    },
+    {
+        "id":  "18",
+        "titulo":  "El esqueleto humano",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "Todos tenemos un esqueleto dentro del cuerpo formado por doscientos seis huesos. Los huesos son duros y sirven para sostenernos de pie, como el tronco de un árbol. Además, protegen partes muy importantes de nuestro interior. Por ejemplo, el cráneo es como un casco duro que protege el cerebro, y las costillas forman una jaula para cuidar el corazón y los pulmones.",
+        "palabras":  62,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuántos huesos tiene nuestro esqueleto?",
+                              "opciones":  [
+                                               "cien",
+                                               "doscientos seis",
+                                               "trescientos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué sirven los huesos principales?",
+                              "opciones":  [
+                                               "para volar",
+                                               "para sostenernos de pie",
+                                               "para dormir mejor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué órgano protege el cráneo?",
+                              "opciones":  [
+                                               "el corazón",
+                                               "los pulmones",
+                                               "el cerebro"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué huesos forman una jaula para proteger el corazón?",
+                              "opciones":  [
+                                               "las costillas",
+                                               "el cráneo",
+                                               "las piernas"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  19
+    }
+]

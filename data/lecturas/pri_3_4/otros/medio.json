@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "109",
+        "titulo":  "El semáforo estropeado",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "Esta mañana de camino a la escuela, el semáforo del cruce principal estaba apagado. Los coches pitaban y nadie sabía cuándo avanzar. Por suerte, llegó una agente de policía con un chaleco amarillo reflectante. Se colocó en el centro de la calle y usó un silbato y sus manos para dirigir el tráfico de forma ordenada. Gracias a ella, todos los niños cruzaron por el paso de cebra con total seguridad.",
+        "palabras":  71,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué problema había de camino a la escuela?",
+                              "opciones":  [
+                                               "la calle estaba cortada",
+                                               "el semáforo estaba apagado",
+                                               "había llovido mucho"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién llegó para solucionar el problema?",
+                              "opciones":  [
+                                               "un mecánico",
+                                               "una agente de policía",
+                                               "el alcalde"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color era el chaleco que llevaba puesto?",
+                              "opciones":  [
+                                               "verde",
+                                               "naranja",
+                                               "amarillo reflectante"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué objetos usó para dirigir el tráfico?",
+                              "opciones":  [
+                                               "un silbato y sus manos",
+                                               "una linterna y una señal",
+                                               "un altavoz"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  110
+    },
+    {
+        "id":  "110",
+        "titulo":  "El buzón de los sentimientos",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "En la clase de cuarto, el profesor ha colocado una caja de cartón decorada con estrellas de colores. La llama \"el buzón de los sentimientos\". Si algún alumno se siente triste, enfadado o preocupado por algo, puede escribirlo en un papel de forma anónima y meterlo por la ranura. Los viernes, el profesor lee algunos papeles sin decir nombres para hablar entre todos sobre cómo resolver esos problemas.",
+        "palabras":  68,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo está decorada la caja de cartón?",
+                              "opciones":  [
+                                               "con flores rojas",
+                                               "con estrellas de colores",
+                                               "con dibujos de animales"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se llama esa caja?",
+                              "opciones":  [
+                                               "el buzón de los sentimientos",
+                                               "la caja de las quejas",
+                                               "el baúl de los secretos"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo deben escribir los alumnos en el papel?",
+                              "opciones":  [
+                                               "poniendo su nombre grande",
+                                               "de forma anónima",
+                                               "con bolígrafo rojo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué día se leen los papeles en clase?",
+                              "opciones":  [
+                                               "los lunes",
+                                               "los miércoles",
+                                               "los viernes"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  111
+    },
+    {
+        "id":  "111",
+        "titulo":  "El consumo responsable",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "La factura de la luz en casa de Sofía había subido mucho este mes. Toda la familia se reunió en el salón para buscar soluciones y ahorrar energía. Decidieron apagar siempre la luz al salir de una habitación, aprovechar más la luz del sol abriendo las persianas por la mañana, y no dejar la puerta de la nevera abierta mientras piensan qué merendar. Con estos pequeños gestos, cuidarán del planeta y de sus ahorros.",
+        "palabras":  74,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué problema tenían en la casa de Sofía?",
+                              "opciones":  [
+                                               "se rompió la televisión",
+                                               "la factura de la luz subió mucho",
+                                               "no tenían agua caliente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde se reunió la familia para hablar?",
+                              "opciones":  [
+                                               "en la cocina",
+                                               "en el comedor",
+                                               "en el salón"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué deben hacer al salir de una habitación?",
+                              "opciones":  [
+                                               "cerrar la puerta con llave",
+                                               "apagar siempre la luz",
+                                               "abrir la ventana"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué electrodoméstico no deben dejar abierto mucho tiempo?",
+                              "opciones":  [
+                                               "la lavadora",
+                                               "el microondas",
+                                               "la nevera"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  112
+    }
+]

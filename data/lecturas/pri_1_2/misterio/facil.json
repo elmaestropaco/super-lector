@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "37",
+        "titulo":  "El calcetín desaparecido",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Martín no encuentra su calcetín rojo. Miró debajo de la cama y dentro del zapato, pero no estaba. Al final, vio a su perro Rufo durmiendo sobre algo rojo en el pasillo. ¡Era su calcetín!",
+        "palabras":  35,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué perdió Martín?",
+                              "opciones":  [
+                                               "un zapato",
+                                               "un calcetín rojo",
+                                               "un gorro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde miró primero?",
+                              "opciones":  [
+                                               "en el armario",
+                                               "debajo de la cama",
+                                               "en el baño"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién tenía el calcetín?",
+                              "opciones":  [
+                                               "su gato",
+                                               "su hermano",
+                                               "su perro Rufo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué estaba haciendo el perro?",
+                              "opciones":  [
+                                               "jugando",
+                                               "durmiendo",
+                                               "comiendo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  38
+    },
+    {
+        "id":  "38",
+        "titulo":  "Las huellas de barro",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Alguien dejó huellas de barro en la cocina. Mamá preguntó quién fue. Las huellas eran muy pequeñas y tenían forma de garritas. Siguiendo las marcas, encontraron al gato Tito escondido detrás de la puerta.",
+        "palabras":  34,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué había en la cocina?",
+                              "opciones":  [
+                                               "agua",
+                                               "huellas de barro",
+                                               "hojas secas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué tamaño eran las huellas?",
+                              "opciones":  [
+                                               "muy grandes",
+                                               "medianas",
+                                               "muy pequeñas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué forma tenían?",
+                              "opciones":  [
+                                               "de zapato",
+                                               "de círculo",
+                                               "de garritas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién se escondía detrás de la puerta?",
+                              "opciones":  [
+                                               "el perro",
+                                               "el gato Tito",
+                                               "el abuelo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  39
+    },
+    {
+        "id":  "39",
+        "titulo":  "El pastel mordido",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "La abuela hizo un pastel de manzana y lo dejó en la mesa para que se enfriara. Cuando volvió, el pastel tenía un bocado grande. En la mesa había una pluma verde. ¡El loro Paco se lo había comido!",
+        "palabras":  39,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué era el pastel?",
+                              "opciones":  [
+                                               "de chocolate",
+                                               "de manzana",
+                                               "de fresa"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde dejó el pastel la abuela?",
+                              "opciones":  [
+                                               "en la nevera",
+                                               "en la ventana",
+                                               "en la mesa"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué encontró la abuela en la mesa?",
+                              "opciones":  [
+                                               "una pluma verde",
+                                               "una moneda",
+                                               "un pelo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Quién le dio el bocado al pastel?",
+                              "opciones":  [
+                                               "el loro Paco",
+                                               "el gato",
+                                               "un ratón"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  40
+    },
+    {
+        "id":  "40",
+        "titulo":  "La caja misteriosa",
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "En el jardín apareció una caja de madera cerrada. Lucas la movió y escuchó un sonido suave dentro. Parecía que algo rascaba la madera. Al abrirla con cuidado, ¡salió una tortuga pequeña!",
+        "palabras":  32,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde apareció la caja?",
+                              "opciones":  [
+                                               "en el salón",
+                                               "en el jardín",
+                                               "en la calle"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué material era la caja?",
+                              "opciones":  [
+                                               "de cartón",
+                                               "de plástico",
+                                               "de madera"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué sonido se escuchaba dentro?",
+                              "opciones":  [
+                                               "algo rascando",
+                                               "algo cantando",
+                                               "algo llorando"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué había dentro de la caja?",
+                              "opciones":  [
+                                               "un pollito",
+                                               "una tortuga",
+                                               "un conejo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  41
+    }
+]

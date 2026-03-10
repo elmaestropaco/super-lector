@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "192",
+        "titulo":  "El escudo del sistema inmunitario",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "El sistema inmunitario humano es un ejército microscópico altamente especializado cuya misión es proteger al organismo de patógenos externos. Cuando un virus invasor logra penetrar nuestras barreras, células llamadas macrófagos inician la defensa engullendo al enemigo. Sin embargo, la verdadera estrategia a largo plazo recae en los linfocitos, que fabrican anticuerpos. Estas proteínas son como llaves diseñadas a medida para encajar perfectamente en la estructura del virus, neutralizándolo. Lo más extraordinario es que el sistema guarda una memoria inmunológica, de modo que si el mismo virus ataca años después, las defensas actúan con tal rapidez que la enfermedad no llega a desarrollarse.",
+        "palabras":  102,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuál es la función principal de los macrófagos en la respuesta inicial?",
+                              "opciones":  [
+                                               "crear anticuerpos",
+                                               "engullir al patógeno invasor",
+                                               "reparar los tejidos dañados"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué producen los linfocitos para neutralizar de forma específica al virus?",
+                              "opciones":  [
+                                               "glóbulos rojos",
+                                               "nuevas bacterias",
+                                               "anticuerpos diseñados a medida"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué se compara a los anticuerpos con llaves?",
+                              "opciones":  [
+                                               "porque abren las células del cuerpo",
+                                               "porque encajan perfectamente en la estructura del virus",
+                                               "porque son de metales pesados"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué ventaja crucial proporciona la memoria inmunológica?",
+                              "opciones":  [
+                                               "permite curar heridas más rápido",
+                                               "evita contagiarse de cualquier parásito",
+                                               "una respuesta muy rápida futura que frena la enfermedad"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  193
+    },
+    {
+        "id":  "193",
+        "titulo":  "En busca de la zona ricitos de oro",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "Los astrofísicos que buscan vida más allá de nuestro sistema solar centran sus telescopios en los llamados exoplanetas, mundos que orbitan estrellas lejanas. Sin embargo, no cualquier planeta es un candidato válido. Para albergar la vida tal como la conocemos, el exoplaneta debe encontrarse en la zona de habitabilidad estelar, coloquialmente conocida como la \"zona ricitos de oro\". En esta franja orbital, la temperatura no es ni demasiado abrasadora (como para evaporar los océanos) ni demasiado gélida (como para congelarlos permanentemente), permitiendo la existencia indispensable de agua en estado líquido en su superficie rocosa.",
+        "palabras":  94,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué es exactamente un exoplaneta según los astrofísicos?",
+                              "opciones":  [
+                                               "un planeta expulsado de nuestro sistema solar",
+                                               "un mundo que orbita una estrella lejana",
+                                               "una luna sin atmósfera"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué nombre coloquial recibe la zona de habitabilidad estelar?",
+                              "opciones":  [
+                                               "zona cero",
+                                               "zona de confort térmico",
+                                               "zona ricitos de oro"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué condición térmica caracteriza a esta franja orbital específica?",
+                              "opciones":  [
+                                               "el calor es abrasador todo el año",
+                                               "las temperaturas son de congelación extrema",
+                                               "no es ni demasiado abrasadora ni demasiado gélida"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué elemento crucial permite esta temperatura idónea en la superficie?",
+                              "opciones":  [
+                                               "la formación de gases tóxicos",
+                                               "la existencia indispensable de agua en estado líquido",
+                                               "la creación de metales preciosos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  194
+    },
+    {
+        "id":  "194",
+        "titulo":  "El tiempo relativo",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "Según nuestra experiencia cotidiana, el tiempo transcurre de forma inmutable e idéntica para todos, pero la Teoría de la Relatividad de Albert Einstein demostró que esto es una ilusión. El tiempo es, de hecho, relativo y elástico. Uno de los postulados de la relatividad especial afirma que cuanto más rápido se mueve un objeto a través del espacio, más lento transcurre el tiempo para él en comparación con un observador en reposo. Este fenómeno, llamado dilatación temporal, es imperceptible a velocidades diarias, pero si un astronauta viajara a una velocidad cercana a la de la luz durante un año, al regresar a la Tierra descubriría que para sus familiares habrían pasado décadas.",
+        "palabras":  112,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué físico formuló la teoría que desafió la percepción inmutable del tiempo?",
+                              "opciones":  [
+                                               "Isaac Newton",
+                                               "Albert Einstein",
+                                               "Stephen Hawking"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo transcurre el tiempo para un objeto que se mueve a gran velocidad en el espacio?",
+                              "opciones":  [
+                                               "más lento en comparación con un observador en reposo",
+                                               "mucho más rápido que en la Tierra",
+                                               "exactamente igual en todas partes"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué nombre científico recibe este sorprendente fenómeno físico?",
+                              "opciones":  [
+                                               "contracción espacial",
+                                               "dilatación temporal",
+                                               "aceleración gravitatoria"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué no notamos este fenómeno en nuestra vida cotidiana humana?",
+                              "opciones":  [
+                                               "porque el tiempo no existe realmente",
+                                               "porque es imperceptible a velocidades tan bajas",
+                                               "porque nuestros relojes son digitales"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  195
+    }
+]

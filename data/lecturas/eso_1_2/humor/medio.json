@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "199",
+        "titulo":  "El traductor traicionero",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "A las once de la noche, recordando que tenía que entregar una redacción en inglés sobre su familia, Diego decidió utilizar un traductor automático gratuito y de dudosa calidad en internet. Escribió el texto en español rápidamente sin revisar y lo imprimió. Al día siguiente, la profesora le pidió que leyera su trabajo en voz alta. En lugar de decir que su madre era \"una profesora amable y cariñosa\", el software lo había traducido como \"una pirata peligrosa y radiactiva\". Diego continuó leyendo con total seguridad, sin entender por qué toda la clase y la profesora lloraban de la risa mientras él describía cómo su madre abordaba barcos los fines de semana.",
+        "palabras":  112,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué usó Diego un traductor automático de dudosa calidad?",
+                              "opciones":  [
+                                               "porque se lo mandó la profesora",
+                                               "porque no sabía escribir a mano",
+                                               "porque se acordó tarde del trabajo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué quería escribir originalmente sobre la profesión de su madre?",
+                              "opciones":  [
+                                               "que era una médica famosa",
+                                               "que era una profesora amable",
+                                               "que era una cocinera excelente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo tradujo el software la descripción de su madre?",
+                              "opciones":  [
+                                               "como una pirata peligrosa y radiactiva",
+                                               "como una heroína del espacio",
+                                               "como una mujer invisible"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo reaccionó Diego mientras leía el texto y todos se reían?",
+                              "opciones":  [
+                                               "salió corriendo del aula",
+                                               "continuó leyendo con total seguridad",
+                                               "se puso a llorar de vergüenza"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  200
+    },
+    {
+        "id":  "200",
+        "titulo":  "El autocorrector rebelde",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "Armado de valor, Jorge decidió enviarle un mensaje de WhatsApp a Marta, la chica que le gustaba desde hacía meses. Quería ser sutil pero romántico, así que tecleó deprisa: \"Ayer te vi en el parque, eres muy guapa\". Por desgracia, no desactivó el autocorrector del móvil, que decidió cambiar la última palabra. Le dio a enviar sin leer y bloqueó la pantalla. A los cinco minutos, recibió como respuesta un signo de interrogación gigante. Al revisar el chat, Jorge descubrió horrorizado que le había enviado: \"Ayer te vi en el parque, eres una garrapata\". Contempló seriamente la idea de arrojar su teléfono al río y mudarse a vivir a una montaña remota.",
+        "palabras":  112,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué intención tenía Jorge al escribirle el mensaje a Marta?",
+                              "opciones":  [
+                                               "pedirle los deberes de matemáticas",
+                                               "ser sutil pero romántico",
+                                               "gastarle una broma pesada"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué error tecnológico le arruinó los planes?",
+                              "opciones":  [
+                                               "se quedó sin batería",
+                                               "envió la foto equivocada",
+                                               "el autocorrector cambió la última palabra"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué animal acabó apareciendo en el mensaje en lugar del piropo?",
+                              "opciones":  [
+                                               "una cucaracha",
+                                               "una garrapata",
+                                               "una serpiente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué solución drástica se planteó Jorge tras descubrir su error garrafal?",
+                              "opciones":  [
+                                               "pedirle perdón inmediatamente",
+                                               "arrojar el teléfono al río y mudarse a una montaña",
+                                               "echarle la culpa a su hermano"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  201
+    },
+    {
+        "id":  "201",
+        "titulo":  "El perro extraterrestre",
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "La tía Rosa se presentó en la cena familiar de Nochebuena presumiendo de su nueva mascota exótica: un perro sin pelo de raza extraña que parecía el resultado de cruzar un murciélago con una gárgola de piedra. El adolescente de la casa, Víctor, intentó acariciarle la cabeza para ser educado, pero el animal emitió un chillido agudo idéntico al sonido de un módem antiguo conectándose a internet. Víctor llegó a la inquebrantable conclusión de que su tía había adoptado a un espía alienígena. Pasó toda la cena vigilando al animal de reojo, absolutamente convencido de que usaba el microondas de la cocina para enviar coordenadas de ataque a su nave nodriza.",
+        "palabras":  111,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué aspecto peculiar tenía la nueva mascota de la tía Rosa?",
+                              "opciones":  [
+                                               "parecía un lobo siberiano gigante",
+                                               "parecía un cruce de murciélago y gárgola",
+                                               "parecía un gato persa muy peludo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué ruido emitió el animal cuando Víctor intentó acariciarlo?",
+                              "opciones":  [
+                                               "un ladrido fuerte y grave",
+                                               "un ronroneo muy suave",
+                                               "un chillido idéntico a un módem antiguo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué teoría conspirativa se formó Víctor sobre el animal?",
+                              "opciones":  [
+                                               "que era un robot del gobierno",
+                                               "que era un espía alienígena",
+                                               "que era un animal mágico disfrazado"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo creía el adolescente que el animal contactaba con su nave?",
+                              "opciones":  [
+                                               "aullando a la luna llena",
+                                               "escribiendo en el ordenador portátil",
+                                               "usando el microondas de la cocina"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  202
+    }
+]

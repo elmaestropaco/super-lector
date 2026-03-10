@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "112",
+        "titulo":  "El oficio de madrugada",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "Mientras la mayoría de la ciudad duerme profundamente, el reloj del obrador de Luis marca las tres de la madrugada. A esa hora, Luis amasa la harina de trigo con agua, sal y levadura fresca. El trabajo del panadero exige un gran esfuerzo físico y mucha dedicación diaria. Primero deja reposar la masa para que crezca y gane volumen. Después, hornea las barras a altas temperaturas hasta que la corteza queda dorada y crujiente, listas para el desayuno de los vecinos.",
+        "palabras":  81,
+        "preguntas":  [
+                          {
+                              "p":  "¿A qué hora empieza a trabajar Luis?",
+                              "opciones":  [
+                                               "a las tres de la madrugada",
+                                               "a las seis de la mañana",
+                                               "a las doce de la noche"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué ingredientes principales mezcla en el obrador?",
+                              "opciones":  [
+                                               "azúcar, huevos y leche",
+                                               "harina, agua, sal y levadura",
+                                               "avena y miel"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué deja reposar la masa antes de hornearla?",
+                              "opciones":  [
+                                               "para que se enfríe",
+                                               "para que crezca y gane volumen",
+                                               "para poder cortarla mejor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo debe quedar la corteza del pan tras el horneado?",
+                              "opciones":  [
+                                               "blanda y blanca",
+                                               "dorada y crujiente",
+                                               "tostada y negra"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  113
+    },
+    {
+        "id":  "113",
+        "titulo":  "El templo del silencio",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "Las bibliotecas públicas son espacios maravillosos donde conviven miles de historias, pero requieren cumplir ciertas normas de cortesía. Al cruzar sus puertas, es fundamental moderar el tono de voz para no interrumpir la concentración de los demás lectores o estudiantes. Además, los libros prestados deben tratarse con sumo cuidado, evitando doblar las esquinas de las páginas, conocidas como \"orejas\", y asegurándose de devolverlos en la fecha acordada para que otras personas puedan disfrutarlos.",
+        "palabras":  73,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo describe el texto a las bibliotecas públicas?",
+                              "opciones":  [
+                                               "como lugares muy ruidosos",
+                                               "como espacios maravillosos",
+                                               "como tiendas de libros"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué es fundamental moderar el tono de voz?",
+                              "opciones":  [
+                                               "porque el bibliotecario se enfada",
+                                               "para no interrumpir la concentración de los demás",
+                                               "porque está prohibido hablar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué acción perjudicial para los libros se conoce como \"hacer orejas\"?",
+                              "opciones":  [
+                                               "rayar las portadas con bolígrafo",
+                                               "arrancar las hojas rotas",
+                                               "doblar las esquinas de las páginas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué es importante devolver los libros en la fecha acordada?",
+                              "opciones":  [
+                                               "para no pagar una multa",
+                                               "para que otras personas puedan disfrutarlos",
+                                               "para que compren libros nuevos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  114
+    },
+    {
+        "id":  "114",
+        "titulo":  "La melodía de la constancia",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "contenido":  "Aprender a tocar el violín no es una tarea que se domine en unas pocas semanas. Cuando Elena empezó sus clases en el conservatorio, sus dedos le dolían al presionar las cuerdas tensas y el sonido que sacaba del instrumento parecía el maullido de un gato asustado. Estuvo a punto de rendirse por la frustración. Sin embargo, su profesor le explicó que el talento se construye a base de práctica constante. Tras un año de ensayo diario, Elena logró tocar una hermosa sonata sin fallar ni una sola nota.",
+        "palabras":  89,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué instrumento musical intenta aprender a tocar Elena?",
+                              "opciones":  [
+                                               "la guitarra clásica",
+                                               "el violín",
+                                               "el piano de cola"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sensación física experimentaba al principio de las clases?",
+                              "opciones":  [
+                                               "le dolían los dedos",
+                                               "le dolía la espalda",
+                                               "se mareaba mucho"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué se parecía el sonido que sacaba al principio?",
+                              "opciones":  [
+                                               "al maullido de un gato asustado",
+                                               "al canto de un pájaro",
+                                               "al ruido de un tren"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué le explicó su profesor sobre el talento musical?",
+                              "opciones":  [
+                                               "que se tiene desde el nacimiento",
+                                               "que se construye a base de práctica constante",
+                                               "que se compra en las tiendas"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  115
+    }
+]

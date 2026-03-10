@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "28",
+        "titulo":  "Un bebé elefante en el zoo",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Hoy ha nacido un bebé elefante en el zoológico de la ciudad. Es muy pequeño y tiene orejas grandes. Su mamá le enseña a usar la trompa para beber agua. Muchos niños han ido a verlo esta mañana.",
+        "palabras":  38,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué animal ha nacido?",
+                              "opciones":  [
+                                               "león",
+                                               "elefante",
+                                               "mono"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde ha nacido?",
+                              "opciones":  [
+                                               "en la selva",
+                                               "en el zoológico",
+                                               "en el circo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué le enseña su mamá?",
+                              "opciones":  [
+                                               "a usar la trompa",
+                                               "a correr rápido",
+                                               "a comer hojas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Quién ha ido a verlo?",
+                              "opciones":  [
+                                               "muchos niños",
+                                               "los abuelos",
+                                               "nadie"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  29
+    },
+    {
+        "id":  "29",
+        "titulo":  "Premio de dibujo",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "El colegio del barrio ha ganado un premio muy importante. Los alumnos pintaron un mural gigante sobre la paz en el patio. El alcalde les ha dado una medalla de oro y muchos libros nuevos para la biblioteca.",
+        "palabras":  38,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué ha ganado el colegio?",
+                              "opciones":  [
+                                               "un trofeo",
+                                               "un premio",
+                                               "un partido"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pintaron los alumnos?",
+                              "opciones":  [
+                                               "un cuadro pequeño",
+                                               "un coche",
+                                               "un mural gigante"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Sobre qué trataba el dibujo?",
+                              "opciones":  [
+                                               "sobre los animales",
+                                               "sobre la paz",
+                                               "sobre el espacio"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué les ha dado el alcalde?",
+                              "opciones":  [
+                                               "una medalla y libros",
+                                               "una copa",
+                                               "juguetes"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  30
+    },
+    {
+        "id":  "30",
+        "titulo":  "Nieve en la montaña",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Las noticias del tiempo dicen que ha nevado mucho en la montaña azul. La nieve cubre todos los árboles y parece un manto blanco. Este fin de semana, las familias podrán ir a hacer muñecos de nieve y tirar bolas.",
+        "palabras":  40,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde ha nevado?",
+                              "opciones":  [
+                                               "en la playa",
+                                               "en la ciudad",
+                                               "en la montaña"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué color es la montaña ahora?",
+                              "opciones":  [
+                                               "verde",
+                                               "blanca",
+                                               "marrón"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué cubre la nieve?",
+                              "opciones":  [
+                                               "las casas",
+                                               "los coches",
+                                               "los árboles"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué podrán hacer las familias?",
+                              "opciones":  [
+                                               "bañarse",
+                                               "hacer muñecos de nieve",
+                                               "pescar"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  31
+    }
+]

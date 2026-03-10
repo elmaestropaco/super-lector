@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "129",
+        "titulo":  "El ordenador central de nuestro cuerpo",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "El cerebro humano actúa como el ordenador central de nuestro organismo. Forma parte del sistema nervioso junto con la médula espinal y una red infinita de nervios que recorren nuestro cuerpo como cables eléctricos. Cuando tocas algo caliente, los nervios de tu mano envían una señal de alerta a gran velocidad hasta el cerebro. En fracciones de segundo, el cerebro procesa la información y manda la orden a los músculos de tu brazo para que lo retires inmediatamente, evitando así una quemadura grave.",
+        "palabras":  83,
+        "preguntas":  [
+                          {
+                              "p":  "¿Con qué máquina compara el texto al cerebro humano?",
+                              "opciones":  [
+                                               "con un reloj suizo",
+                                               "con un motor de coche",
+                                               "con el ordenador central"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué elementos forman el sistema nervioso junto al cerebro?",
+                              "opciones":  [
+                                               "el corazón y las venas",
+                                               "la médula espinal y los nervios",
+                                               "los pulmones y las costillas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué función cumplen los nervios cuando tocas algo caliente?",
+                              "opciones":  [
+                                               "enfrían la piel afectada",
+                                               "envían una señal de alerta al cerebro",
+                                               "bloquean el dolor al instante"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es el objetivo de retirar el brazo rápidamente?",
+                              "opciones":  [
+                                               "hacer ejercicio muscular",
+                                               "evitar una quemadura grave",
+                                               "asustar a quien esté cerca"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  130
+    },
+    {
+        "id":  "130",
+        "titulo":  "El mensaje oculto en las rocas",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "Los paleontólogos son científicos que estudian los fósiles para comprender cómo era la vida en la Tierra hace millones de años. Un fósil puede ser el hueso de un dinosaurio, pero también la huella petrificada de un animal prehistórico o un insecto atrapado en ámbar. Gracias a estos restos fosilizados, los expertos han descubierto que las aves modernas son descendientes directas de un grupo de pequeños dinosaurios carnívoros que, con el paso de los siglos, desarrollaron plumas para protegerse del frío.",
+        "palabras":  81,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué estudian principalmente los paleontólogos?",
+                              "opciones":  [
+                                               "las estrellas lejanas",
+                                               "los fósiles",
+                                               "el clima actual"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Además de huesos, qué otros ejemplos de fósiles menciona el texto?",
+                              "opciones":  [
+                                               "monedas de oro y espadas",
+                                               "huellas petrificadas o insectos en ámbar",
+                                               "vasijas de barro antiguas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De quiénes descienden directamente las aves modernas?",
+                              "opciones":  [
+                                               "de los reptiles marinos",
+                                               "de los mamíferos voladores",
+                                               "de pequeños dinosaurios carnívoros"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué desarrollaron plumas estos dinosaurios en un principio?",
+                              "opciones":  [
+                                               "para poder volar más alto",
+                                               "para protegerse del frío",
+                                               "para atraer a sus parejas"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  131
+    },
+    {
+        "id":  "131",
+        "titulo":  "La fuerza invisible del magnetismo",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "El magnetismo es una fuerza invisible de la naturaleza capaz de atraer ciertos metales, como el hierro o el níquel. Nuestro propio planeta funciona como un imán gigantesco porque su núcleo interno está formado por metales fundidos en constante movimiento. Esto genera un campo magnético que envuelve a la Tierra como un escudo protector, desviando las peligrosas radiaciones solares para que no lleguen a la superficie. Además, este campo magnético es el que permite que las brújulas de los navegantes apunten siempre hacia el norte.",
+        "palabras":  85,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué tipo de metales es capaz de atraer el magnetismo?",
+                              "opciones":  [
+                                               "oro y plata",
+                                               "hierro y níquel",
+                                               "cobre y aluminio"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué la Tierra funciona como un imán gigantesco?",
+                              "opciones":  [
+                                               "porque gira muy rápido",
+                                               "porque su núcleo está formado por metales fundidos",
+                                               "porque tiene mucha agua salada"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué función vital cumple el campo magnético de la Tierra?",
+                              "opciones":  [
+                                               "atrae a los meteoritos",
+                                               "desvía peligrosas radiaciones solares",
+                                               "calienta los océanos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué instrumento de navegación funciona gracias a este campo magnético?",
+                              "opciones":  [
+                                               "el telescopio",
+                                               "el termómetro",
+                                               "la brújula"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  132
+    }
+]

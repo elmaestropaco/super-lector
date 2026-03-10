@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "209",
+        "titulo":  "Limpieza de órbita a gran escala",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "La Agencia Espacial Europea planea lanzar una misión sin precedentes para capturar y destruir toneladas de basura espacial que orbita la Tierra a velocidades vertiginosas. Estos restos, formados por satélites obsoletos y fragmentos de cohetes, representan una amenaza letal para la Estación Espacial Internacional y para la red global de telecomunicaciones. La nave \"ClearSpace-1\" utilizará una red gigante y un sofisticado arpón magnético para atrapar los escombros metálicos y arrastrarlos hacia la atmósfera terrestre, donde se desintegrarán sin peligro por la extrema fricción del descenso.",
+        "palabras":  85,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué problema crítico intenta resolver la misión de la Agencia Espacial Europea?",
+                              "opciones":  [
+                                               "la falta de satélites meteorológicos",
+                                               "la destrucción de basura espacial en órbita",
+                                               "la exploración de asteroides lejanos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A quién o a qué amenaza directamente la acumulación de estos escombros?",
+                              "opciones":  [
+                                               "a los aviones de pasajeros comerciales",
+                                               "a la Estación Espacial y la red de telecomunicaciones",
+                                               "al clima de los continentes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué herramientas tecnológicas utilizará la nave para capturar los restos?",
+                              "opciones":  [
+                                               "imanes gigantes y rayos láser",
+                                               "una red gigante y un arpón magnético",
+                                               "brazos mecánicos de titanio"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se destruirá finalmente la chatarra espacial una vez capturada?",
+                              "opciones":  [
+                                               "lanzándola hacia el sol",
+                                               "enterrándola en la luna",
+                                               "desintegrándola por la fricción al entrar en la atmósfera"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  210
+    },
+    {
+        "id":  "210",
+        "titulo":  "Carne cultivada sin sacrificios",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Científicos de un laboratorio de biotecnología han logrado cultivar filetes de carne de vacuno aptos para el consumo humano a partir de células madre extraídas de una vaca viva, sin necesidad de sacrificar a ningún animal. Este asombroso avance científico no solo responde a dilemas éticos sobre el bienestar animal, sino que promete reducir de manera drástica las ingentes emisiones de gases de efecto invernadero y el enorme consumo de agua generados por la ganadería tradicional. Su único obstáculo actual es el prohibitivo coste de producción, que impide su llegada masiva a los supermercados locales.",
+        "palabras":  95,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuál es el principal logro biotecnológico mencionado en el texto?",
+                              "opciones":  [
+                                               "clonar vacas gigantes",
+                                               "cultivar filetes de carne a partir de células madre",
+                                               "crear carne artificial con plantas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué dilema moral y ético intenta resolver esta innovación científica?",
+                              "opciones":  [
+                                               "el alto coste de los alimentos",
+                                               "el bienestar animal al no sacrificar ganado",
+                                               "el uso excesivo de pesticidas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué beneficio ecológico clave aportaría respecto a la ganadería tradicional?",
+                              "opciones":  [
+                                               "reducir emisiones de gases y el consumo de agua",
+                                               "aumentar las zonas de pastoreo",
+                                               "limpiar los ríos contaminados"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cuál es la razón por la que este producto aún no se vende en los supermercados?",
+                              "opciones":  [
+                                               "tiene mal sabor",
+                                               "su prohibitivo coste de producción",
+                                               "está prohibido por las leyes"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  211
+    },
+    {
+        "id":  "211",
+        "titulo":  "El octavo continente sumergido",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Un equipo internacional de geólogos ha publicado el primer mapa topográfico detallado de Zelandia, un enorme continente hundido bajo las oscuras aguas del océano Pacífico. Aunque el noventa y cuatro por ciento de su inmensa masa terrestre se encuentra sumergida, dejando solo a la vista las islas de Nueva Zelanda y Nueva Caledonia, los investigadores argumentan ferozmente que Zelandia cumple todos los estrictos criterios geológicos (como el grosor de la corteza y la diversidad de rocas) para ser oficialmente reconocido por la comunidad científica como el octavo continente de nuestro planeta.",
+        "palabras":  91,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué es exactamente Zelandia según el reciente mapa de los geólogos?",
+                              "opciones":  [
+                                               "una fosa marina muy profunda",
+                                               "una cordillera volcánica activa",
+                                               "un enorme continente hundido bajo el Pacífico"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué porcentaje de la masa terrestre de este lugar se encuentra bajo el agua?",
+                              "opciones":  [
+                                               "el cincuenta por ciento",
+                                               "el noventa y cuatro por ciento",
+                                               "casi el diez por ciento"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué territorios actuales son en realidad los \"picos\" de este continente sumergido?",
+                              "opciones":  [
+                                               "Australia y Tasmania",
+                                               "Nueva Zelanda y Nueva Caledonia",
+                                               "Hawái y las islas Fiyi"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué basan los investigadores su petición para que se reconozca como continente?",
+                              "opciones":  [
+                                               "en antiguas leyendas polinesias",
+                                               "en el número de habitantes de las islas",
+                                               "en que cumple todos los criterios geológicos"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  212
+    }
+]

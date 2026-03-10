@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "50",
+        "titulo":  "La bombera valiente",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "Carmen trabaja como bombera en la ciudad. Conduce un camión rojo muy grande que tiene una sirena ruidosa. Su trabajo es apagar incendios con una manguera de agua y rescatar a los gatitos que se suben a los árboles altos. Carmen siempre lleva un casco amarillo para proteger su cabeza.",
+        "palabras":  50,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué trabaja Carmen?",
+                              "opciones":  [
+                                               "policía",
+                                               "bombera",
+                                               "médica"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo es su camión?",
+                              "opciones":  [
+                                               "pequeño y azul",
+                                               "grande y rojo",
+                                               "viejo y blanco"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué usa para apagar los incendios?",
+                              "opciones":  [
+                                               "arena",
+                                               "una manguera de agua",
+                                               "mantas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color es el casco que lleva?",
+                              "opciones":  [
+                                               "rojo",
+                                               "amarillo",
+                                               "negro"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  51
+    },
+    {
+        "id":  "51",
+        "titulo":  "Día de limpieza",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "El sábado por la mañana, toda la familia ayuda a limpiar la casa. Papá barre el suelo del salón mientras mamá limpia los cristales de las ventanas. Los niños ordenan sus juguetes en cajas de colores y hacen sus camas. Después de trabajar en equipo, deciden ir juntos a comer un helado de fresa.",
+        "palabras":  54,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué día limpia la casa la familia?",
+                              "opciones":  [
+                                               "el domingo",
+                                               "el viernes",
+                                               "el sábado"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué hace el papá?",
+                              "opciones":  [
+                                               "barre el suelo",
+                                               "limpia los cristales",
+                                               "hace las camas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Dónde guardan los niños los juguetes?",
+                              "opciones":  [
+                                               "en el armario",
+                                               "en cajas de colores",
+                                               "debajo de la cama"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A dónde van después de trabajar?",
+                              "opciones":  [
+                                               "a comer un helado",
+                                               "a comprar al súper",
+                                               "a la piscina"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  52
+    },
+    {
+        "id":  "52",
+        "titulo":  "La merienda compartida",
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "En el recreo, Samuel sacó de su mochila unas galletas de chocolate riquísimas. Vio que su compañero Diego no tenía merienda porque se le había olvidado en casa. Samuel partió sus galletas por la mitad y le dio una parte a su amigo. Los dos se sentaron en el banco a disfrutar de la comida y hablaron de sus dibujos favoritos.",
+        "palabras":  61,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué sacó Samuel de su mochila?",
+                              "opciones":  [
+                                               "una manzana",
+                                               "un bocadillo",
+                                               "galletas de chocolate"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué no tenía merienda Diego?",
+                              "opciones":  [
+                                               "se la comió antes",
+                                               "se le olvidó en casa",
+                                               "no le gustaba"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hizo Samuel con sus galletas?",
+                              "opciones":  [
+                                               "se las comió todas",
+                                               "las partió por la mitad",
+                                               "las guardó"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué hablaron mientras comían?",
+                              "opciones":  [
+                                               "de sus dibujos favoritos",
+                                               "de los deberes",
+                                               "del partido"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  53
+    }
+]

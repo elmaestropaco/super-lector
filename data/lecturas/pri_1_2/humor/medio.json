@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "23",
+        "titulo":  "El pastel de barro",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "Hugo y Leo querían hacerle una sorpresa a su papá por su cumpleaños. Como no sabían cocinar, fueron al jardín y prepararon un gran pastel de barro. Le pusieron piedras pequeñas como si fueran pepitas de chocolate y hojas de menta arriba. Cuando el papá lo vio, se rió a carcajadas y dijo que prefería comerse una manzana.",
+        "palabras":  58,
+        "preguntas":  [
+                          {
+                              "p":  "¿A quién querían dar una sorpresa?",
+                              "opciones":  [
+                                               "a su mamá",
+                                               "a su papá",
+                                               "a su abuelo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué hicieron el pastel?",
+                              "opciones":  [
+                                               "de chocolate",
+                                               "de arena",
+                                               "de barro"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué usaron para hacer las pepitas de chocolate?",
+                              "opciones":  [
+                                               "piedras pequeñas",
+                                               "semillas",
+                                               "caramelos"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué prefirió comer el papá?",
+                              "opciones":  [
+                                               "el pastel",
+                                               "un plátano",
+                                               "una manzana"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  24
+    },
+    {
+        "id":  "24",
+        "titulo":  "El camaleón confundido",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "Camilo es un camaleón muy despistado. A veces olvida de qué color tiene que ponerse. Un día se sentó sobre una roca gris, pero él se puso de color rosa brillante con lunares amarillos. Un pájaro que pasaba por allí se rió tanto que casi se cae volando. Desde entonces, Camilo lleva un espejo pequeñito en el bolsillo para mirar dónde se sienta.",
+        "palabras":  63,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo es el camaleón Camilo?",
+                              "opciones":  [
+                                               "listo",
+                                               "despistado",
+                                               "rápido"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color se puso sobre la roca gris?",
+                              "opciones":  [
+                                               "verde",
+                                               "rosa con lunares amarillos",
+                                               "marrón"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién se rió de él?",
+                              "opciones":  [
+                                               "un pájaro",
+                                               "una rana",
+                                               "un lagarto"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué lleva ahora Camilo en el bolsillo?",
+                              "opciones":  [
+                                               "un mapa",
+                                               "un espejo pequeñito",
+                                               "una brújula"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  25
+    },
+    {
+        "id":  "25",
+        "titulo":  "La sopa de letras rebelde",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "A la hora de cenar, mamá preparó sopa de letras. A Marcos le encanta jugar con su comida. Empezó a buscar las letras de su nombre con la cuchara. De repente, las letras empezaron a saltar del plato y formaron la palabra \"HOLA\" en el mantel. Marcos se frotó los ojos sin creerlo y la letra O salió rodando y se cayó al suelo.",
+        "palabras":  64,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué preparó la mamá para cenar?",
+                              "opciones":  [
+                                               "sopa de fideos",
+                                               "sopa de letras",
+                                               "puré"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué intentaba buscar Marcos con la cuchara?",
+                              "opciones":  [
+                                               "las letras de su nombre",
+                                               "una mosca",
+                                               "un trozo de carne"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué palabra formaron las letras en el mantel?",
+                              "opciones":  [
+                                               "ADIOS",
+                                               "MAMA",
+                                               "HOLA"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué letra salió rodando y cayó al suelo?",
+                              "opciones":  [
+                                               "la A",
+                                               "la O",
+                                               "la H"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  26
+    }
+]

@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "169",
+        "titulo":  "El valor de un suspenso",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "Tras estudiar durante toda la semana para el difícil examen de historia antigua, Daniel recibió su nota: un cuatro y medio. Al principio, sintió una mezcla de tristeza y rabia, pensando que su esfuerzo no había servido de nada. Su profesor se sentó con él durante el recreo y revisaron juntos el examen. Daniel comprendió que había memorizado las fechas, pero no había entendido bien las causas de los conflictos. Se dio cuenta de que un fracaso puntual no es el fin del mundo, sino una oportunidad para cambiar su método de estudio.",
+        "palabras":  93,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué nota sacó Daniel en su examen de historia antigua?",
+                              "opciones":  [
+                                               "un diez perfecto",
+                                               "un cuatro y medio",
+                                               "un seis raspado"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué emociones sintió inicialmente al ver su calificación?",
+                              "opciones":  [
+                                               "alegría y alivio",
+                                               "tristeza y rabia",
+                                               "indiferencia total"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué gran error había cometido Daniel al preparar la prueba?",
+                              "opciones":  [
+                                               "no estudiar nada en absoluto",
+                                               "copiarse del compañero",
+                                               "memorizar sin entender las causas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué lección importante aprendió sobre el fracaso académico?",
+                              "opciones":  [
+                                               "que siempre es culpa del profesor",
+                                               "que es una oportunidad para cambiar de método",
+                                               "que estudiar no sirve para nada"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  170
+    },
+    {
+        "id":  "170",
+        "titulo":  "La segunda vida de las cosas",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "El abuelo de Elena tiene un pequeño taller en el garaje lleno de herramientas oxidadas y piezas sueltas. Cuando a Elena se le rompió la cremallera de su mochila favorita, iba a tirarla directamente a la basura para comprar otra nueva. Sin embargo, su abuelo le enseñó a descoser la pieza rota con paciencia y a coser una cremallera resistente de repuesto. Elena comprendió que, en la actual sociedad del consumo rápido, reparar los objetos que queremos es un acto de rebeldía que ayuda a reducir la basura del planeta.",
+        "palabras":  90,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué lugar especial tiene el abuelo en la casa?",
+                              "opciones":  [
+                                               "un jardín lleno de flores",
+                                               "un pequeño taller en el garaje",
+                                               "una biblioteca inmensa"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué objeto personal se le había roto a Elena?",
+                              "opciones":  [
+                                               "la cremallera de su mochila favorita",
+                                               "la pantalla de su teléfono móvil",
+                                               "la rueda de su bicicleta"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué iba a hacer Elena inicialmente con el objeto roto?",
+                              "opciones":  [
+                                               "regalárselo a una amiga",
+                                               "tirarlo a la basura y comprar otro",
+                                               "guardarlo en un cajón"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué valiosa lección social aprendió tras arreglar la mochila?",
+                              "opciones":  [
+                                               "que coser es muy aburrido",
+                                               "que reparar objetos reduce la basura del planeta",
+                                               "que las cosas nuevas siempre son mejores"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  171
+    },
+    {
+        "id":  "171",
+        "titulo":  "Valentía en el grupo",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "contenido":  "En el grupo de chat de la clase, alguien envió una foto retocada para burlarse del corte de pelo de un compañero nuevo llamado Tomás. Muchos empezaron a responder con iconos de risas, siguiendo la broma por miedo a no encajar en el grupo. Irene, sintiendo un nudo en el estómago, decidió escribir un mensaje claro: \"Esto no tiene gracia, estamos haciendo daño a Tomás\". Tras su valiente comentario, varios compañeros se disculparon y borraron sus mensajes. Irene demostró que la presión de grupo se puede romper con una sola voz firme.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué tipo de imagen enviaron al grupo de chat de la clase?",
+                              "opciones":  [
+                                               "los deberes de matemáticas resueltos",
+                                               "un vídeo divertido de animales",
+                                               "una foto retocada para burlarse de un alumno"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué muchos compañeros siguieron la broma inicial?",
+                              "opciones":  [
+                                               "porque no conocían a Tomás",
+                                               "por miedo a no encajar en el grupo",
+                                               "porque les pareció muy creativo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sintió Irene físicamente antes de decidir actuar?",
+                              "opciones":  [
+                                               "mucho calor en la cara",
+                                               "un nudo en el estómago",
+                                               "un dolor de cabeza fuerte"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué efecto provocó la valiente intervención de Irene?",
+                              "opciones":  [
+                                               "nadie le hizo caso",
+                                               "la expulsaron del grupo",
+                                               "varios se disculparon y borraron sus mensajes"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  172
+    }
+]

@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "102",
+        "titulo":  "El mensaje en tinta invisible",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "La agencia de jóvenes detectives recibió un sobre sin remitente que solo contenía un folio completamente blanco. Pensaron que era una broma de mal gusto, hasta que la detective jefa, Valeria, notó un ligero olor cítrico al acercar el papel a su nariz. Rápidamente encendió una pequeña lámpara de calor y la acercó al folio. Poco a poco, unas letras marrones empezaron a aparecer en la página. ¡El mensaje secreto había sido escrito usando jugo de limón como tinta invisible!",
+        "palabras":  80,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué contenía el misterioso sobre sin remitente?",
+                              "opciones":  [
+                                               "un mapa roto",
+                                               "una foto antigua",
+                                               "un folio completamente blanco"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué pista fundamental percibió Valeria con su olfato?",
+                              "opciones":  [
+                                               "un olor a quemado",
+                                               "un ligero olor cítrico",
+                                               "un aroma a perfume caro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué herramienta usó para revelar el mensaje oculto?",
+                              "opciones":  [
+                                               "una lupa de gran aumento",
+                                               "unos polvos mágicos",
+                                               "una pequeña lámpara de calor"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué sustancia estaba hecha la tinta invisible?",
+                              "opciones":  [
+                                               "de vinagre blanco",
+                                               "de jugo de limón",
+                                               "de agua salada del mar"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  103
+    },
+    {
+        "id":  "103",
+        "titulo":  "El enigma de las huellas invertidas",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "El campamento de verano amaneció con un extraño suceso. Desde la orilla del lago hasta el comedor, había unas enormes huellas de botas de montaña, pero extrañamente las punteras señalaban hacia el agua, como si el ladrón de galletas hubiera caminado hacia atrás para confundir a los monitores. El intrépido explorador Martín examinó la distancia entre las pisadas y dedujo que nadie camina hacia atrás dando pasos tan largos. El cocinero confesó que se había puesto las botas al revés para gastarles una broma y comerse el postre.",
+        "palabras":  88,
+        "preguntas":  [
+                          {
+                              "p":  "¿Hacia dónde señalaban las punteras de las huellas?",
+                              "opciones":  [
+                                               "hacia el comedor",
+                                               "hacia el bosque oscuro",
+                                               "hacia el agua del lago"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué resultaban extrañas las marcas en el suelo?",
+                              "opciones":  [
+                                               "parecía que caminaban hacia atrás",
+                                               "brillaban en la oscuridad",
+                                               "no tenían talón"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué detalle clave examinó Martín para resolver el caso?",
+                              "opciones":  [
+                                               "la profundidad de las marcas",
+                                               "la distancia entre las pisadas",
+                                               "el tamaño de la suela"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién fue el responsable de la broma del campamento?",
+                              "opciones":  [
+                                               "un animal salvaje",
+                                               "el cocinero",
+                                               "el director del recinto"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  104
+    },
+    {
+        "id":  "104",
+        "titulo":  "La melodía del piano abandonado",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "En el antiguo conservatorio de música abandonado, los vecinos juraban escuchar una melodía lúgubre de piano cada vez que había luna llena. Un grupo de amigos, armados de valor y linternas, decidió colarse por una ventana rota para resolver el misterio. Al acercarse a la sala de conciertos, escucharon las notas desordenadas: plin, plon, plan. Al iluminar el gran piano de cola, descubrieron que no había ningún fantasma pianista, sino una familia de ratones campestres que correteaban por encima de las teclas buscando refugio del frío.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuándo afirmaban los vecinos que sonaba la melodía lúgubre?",
+                              "opciones":  [
+                                               "los viernes a medianoche",
+                                               "cada vez que había luna llena",
+                                               "durante las tormentas de nieve"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por dónde se colaron los amigos al edificio abandonado?",
+                              "opciones":  [
+                                               "por la puerta principal",
+                                               "por el sótano",
+                                               "por una ventana rota"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo sonaban las notas del piano según el texto?",
+                              "opciones":  [
+                                               "perfectamente afinadas",
+                                               "desordenadas",
+                                               "muy rápidas y alegres"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién estaba tocando realmente el instrumento musical?",
+                              "opciones":  [
+                                               "un fantasma pianista",
+                                               "el viento que entraba",
+                                               "una familia de ratones campestres"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  105
+    }
+]

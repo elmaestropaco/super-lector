@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "185",
+        "titulo":  "El manual de la vida",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "En el núcleo de nuestras células reside una molécula fascinante llamada ADN. Su estructura, descubierta en el siglo XX, se asemeja a una escalera de caracol. Los \"peldaños\" de esta escalera están formados por cuatro sustancias químicas que se combinan en parejas específicas. Esta secuencia es como un código o manual de instrucciones que dicta desde el color de nuestros ojos hasta nuestra propensión a ciertas enfermedades. Sorprendentemente, los seres humanos compartimos más del noventa y nueve por ciento de nuestro ADN, lo que demuestra que, a nivel biológico, somos increíblemente similares.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿Con qué objeto cotidiano se compara la estructura del ADN?",
+                              "opciones":  [
+                                               "con un libro abierto",
+                                               "con una escalera de caracol",
+                                               "con una cadena de hierro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde se encuentra esta molécula en nuestro organismo?",
+                              "opciones":  [
+                                               "en el núcleo celular",
+                                               "en la sangre",
+                                               "en el cerebro"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué función tiene la secuencia química de los \"peldaños\"?",
+                              "opciones":  [
+                                               "producir energía",
+                                               "actuar como un manual de instrucciones",
+                                               "transportar oxígeno"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué porcentaje de ADN compartimos todos los seres humanos?",
+                              "opciones":  [
+                                               "el cincuenta por ciento",
+                                               "más del noventa y nueve por ciento",
+                                               "el cien por cien"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  186
+    },
+    {
+        "id":  "186",
+        "titulo":  "Los monstruos del cosmos",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Los agujeros negros son uno de los fenómenos más misteriosos del universo. No son agujeros reales, sino regiones del espacio donde la cantidad de materia está tan concentrada que genera un campo gravitatorio gigantesco. Esta fuerza es tan inmensa que nada, ni siquiera la luz, que es lo más rápido del cosmos, puede escapar de su atracción si se acerca demasiado al llamado \"horizonte de sucesos\". Aunque no podemos verlos directamente porque no emiten luz, los astrónomos detectan su presencia observando cómo su inmensa gravedad afecta a las estrellas y gases cercanos.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué genera el campo gravitatorio gigantesco de un agujero negro?",
+                              "opciones":  [
+                                               "la ausencia total de luz",
+                                               "la materia extremadamente concentrada",
+                                               "el vacío del espacio"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué es el \"horizonte de sucesos\"?",
+                              "opciones":  [
+                                               "el límite del universo",
+                                               "la frontera de donde ni la luz puede escapar",
+                                               "una constelación lejana"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué no podemos ver un agujero negro directamente?",
+                              "opciones":  [
+                                               "porque son muy pequeños",
+                                               "porque están muy lejos",
+                                               "porque no emiten luz"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo saben los astrónomos que estos objetos existen?",
+                              "opciones":  [
+                                               "por su efecto gravitatorio en estrellas cercanas",
+                                               "porque emiten ruidos fuertes",
+                                               "usando telescopios láser"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  187
+    },
+    {
+        "id":  "187",
+        "titulo":  "Líquidos que se comportan como sólidos",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Imagina un charco de agua sobre el que pudieras correr sin hundirte, pero que te atraparía si te quedas quieto. Así actúan los fluidos no newtonianos, como la mezcla de maicena y agua. La peculiaridad de estos fluidos es que su viscosidad cambia dependiendo de la fuerza que se les aplique. Si los golpeas con fuerza, las partículas se bloquean y el fluido se comporta temporalmente como un sólido rígido. En cambio, si introduces la mano suavemente, las partículas tienen tiempo de apartarse y fluye como un líquido normal. Es un experimento fascinante de física de materiales.",
+        "palabras":  97,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué ejemplo clásico de fluido no newtoniano se menciona?",
+                              "opciones":  [
+                                               "agua salada",
+                                               "mezcla de maicena y agua",
+                                               "aceite de motor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué depende el cambio de viscosidad en estos fluidos?",
+                              "opciones":  [
+                                               "de la temperatura ambiente",
+                                               "de la cantidad de luz que reciban",
+                                               "de la fuerza que se les aplique"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué ocurre si golpeas bruscamente la mezcla?",
+                              "opciones":  [
+                                               "salpica por todas partes",
+                                               "se comporta como un sólido rígido",
+                                               "se evapora rápidamente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo debes introducir la mano para que actúe como líquido?",
+                              "opciones":  [
+                                               "muy rápido",
+                                               "suavemente",
+                                               "con los puños cerrados"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  188
+    },
+    {
+        "id":  "188",
+        "titulo":  "El problema de la acidificación",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Los océanos actúan como un gran escudo contra el cambio climático porque absorben una gran parte del dióxido de carbono que los humanos emitimos a la atmósfera. Sin embargo, este exceso de gas está cambiando la química del agua, haciéndola más ácida. Este proceso, conocido como acidificación, es letal para muchos organismos marinos. Los corales, por ejemplo, tienen enormes dificultades para formar sus esqueletos calcáreos, y ciertos moluscos ven cómo sus conchas se debilitan e incluso se disuelven. Si los océanos enferman, toda la cadena trófica marina corre un grave peligro.",
+        "palabras":  91,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué función protectora cumplen los océanos frente al cambio climático?",
+                              "opciones":  [
+                                               "reflejan la luz del sol",
+                                               "absorben gran parte del dióxido de carbono",
+                                               "enfrían los continentes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué efecto químico provoca el exceso de gas en el mar?",
+                              "opciones":  [
+                                               "hace que el agua sea más ácida",
+                                               "reduce la salinidad del agua",
+                                               "evapora el océano más rápido"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué organismo marino le cuesta formar su esqueleto por esto?",
+                              "opciones":  [
+                                               "a los tiburones",
+                                               "a las algas",
+                                               "a los corales"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le ocurre a las conchas de algunos moluscos?",
+                              "opciones":  [
+                                               "se vuelven más duras",
+                                               "se debilitan o disuelven",
+                                               "cambian a colores brillantes"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  189
+    }
+]

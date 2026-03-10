@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "219",
+        "titulo":  "El cuadro menguante",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "El excéntrico coleccionista Lord Blackwood llamó a la policía completamente histérico, afirmando que su cuadro renacentista favorito estaba encogiendo cada noche de forma inexplicable. El inspector, escéptico, midió el lienzo y comprobó que, efectivamente, era dos centímetros más pequeño que la medida registrada en el catálogo oficial de la semana anterior. Tras observar minuciosamente los bordes, el inspector sonrió. El astuto ladrón de arte no había usado magia, sino paciencia: cada noche se colaba en la mansión y sustituía el cuadro por una copia exacta pero milimétricamente más pequeña, esperando robar el original definitivo cuando la réplica fuera tan pequeña que a nadie le importara.",
+        "palabras":  105,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué suceso paranormal aseguraba el coleccionista que le ocurría a su cuadro?",
+                              "opciones":  [
+                                               "que cambiaba de colores solo",
+                                               "que los personajes se movían de noche",
+                                               "que estaba encogiendo cada noche de forma inexplicable"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué demostraron las medidas tomadas por el inspector de policía?",
+                              "opciones":  [
+                                               "que el cuadro medía exactamente lo mismo",
+                                               "que era dos centímetros más pequeño que el registro oficial",
+                                               "que había crecido ligeramente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué brillante y paciente estrategia estaba utilizando el ladrón de arte?",
+                              "opciones":  [
+                                               "recortaba los bordes con unas tijeras cada noche",
+                                               "mojaba el lienzo para que encogiera con el frío",
+                                               "sustituía el cuadro por copias milimétricamente más pequeñas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál era el objetivo final de este elaborado y extraño plan criminal?",
+                              "opciones":  [
+                                               "volver loco al millonario propietario",
+                                               "robar el original definitivo sin que se notara el cambio brusco",
+                                               "vender los marcos de madera por separado"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  220
+    },
+    {
+        "id":  "220",
+        "titulo":  "El código del ajedrez",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "Un famoso espía fue capturado en su despacho, pero antes de ser arrestado, dejó sobre su escritorio un tablero de ajedrez con solo tres piezas colocadas en posiciones muy específicas: un caballo blanco en la casilla G5, un alfil negro en la C4 y un peón en la A1. Su joven aprendiz, al ver la escena fotografiada por la policía, comprendió rápidamente que su maestro no estaba jugando una partida inacabada. Utilizando las coordenadas del tablero para convertirlas en letras del alfabeto (donde A es 1, B es 2, etc.), el aprendiz descifró el mensaje oculto que indicaba el lugar exacto donde el espía había escondido el disco duro con la información secreta.",
+        "palabras":  113,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto dejó el espía en su escritorio antes de ser arrestado?",
+                              "opciones":  [
+                                               "un libro con páginas arrancadas",
+                                               "un tablero de ajedrez con tres piezas colocadas",
+                                               "un reloj parado a una hora exacta"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pensó inicialmente la policía sobre la escena del despacho?",
+                              "opciones":  [
+                                               "que era un código secreto complejo",
+                                               "que el espía estaba jugando una partida inacabada",
+                                               "que las piezas estaban manchadas de veneno"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sistema criptográfico utilizó el espía para ocultar su mensaje?",
+                              "opciones":  [
+                                               "tinta invisible en las casillas blancas",
+                                               "convertir las coordenadas del tablero en letras del alfabeto",
+                                               "un microchip oculto dentro del caballo blanco"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué información vital logró recuperar el joven aprendiz gracias al código?",
+                              "opciones":  [
+                                               "la identidad del verdadero traidor",
+                                               "el número de una cuenta bancaria suiza",
+                                               "el lugar exacto donde estaba escondido el disco duro"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  221
+    },
+    {
+        "id":  "221",
+        "titulo":  "La sombra en el faro",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "El viejo farero del acantilado norte estaba a punto de renunciar a su puesto, aterrorizado por la oscura figura que veía escalar lentamente la escalera de caracol de la torre cada medianoche. Juraba que la sombra no tenía dueño, pues cuando bajaba a investigar, la escalera de piedra estaba vacía. Un periodista local, intrigado por la historia de fantasmas, decidió pasar la noche allí. A medianoche, se dio cuenta de que un enorme albatros tenía la costumbre de planear en círculos exactos alrededor de la potente linterna giratoria del faro, proyectando su sombra deformada y monstruosa sobre la pared interior de la torre curva.",
+        "palabras":  104,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué estaba el farero a punto de renunciar a su solitario puesto?",
+                              "opciones":  [
+                                               "porque el clima era insoportable",
+                                               "por una oscura figura que escalaba la escalera de caracol",
+                                               "porque la luz del faro se había estropeado"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué resultaba más aterrador de la figura que veía el farero?",
+                              "opciones":  [
+                                               "que gritaba su nombre en la oscuridad",
+                                               "que llevaba un cuchillo brillante",
+                                               "que la sombra no parecía tener dueño al investigar"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién decidió investigar la veracidad de esta historia de fantasmas?",
+                              "opciones":  [
+                                               "un periodista local intrigado",
+                                               "un inspector de policía veterano",
+                                               "el hijo del farero asustado"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué causaba realmente la terrorífica proyección en la pared interior?",
+                              "opciones":  [
+                                               "un ladrón trepando con cuerdas",
+                                               "el reflejo de un barco hundido",
+                                               "un enorme albatros planeando alrededor de la linterna"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  222
+    }
+]

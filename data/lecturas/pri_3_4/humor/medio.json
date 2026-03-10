@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "79",
+        "titulo":  "El loro chivato",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "La familia de Paula compró un loro verde muy parlanchín llamado Kiko. Estaban preparando una gran fiesta sorpresa para el cumpleaños del abuelo y habían escondido una bicicleta nueva en el garaje. Cuando el abuelo entró por la puerta, Kiko se puso a gritar a todo pulmón: \"¡Bicicleta en el garaje! ¡Bicicleta en el garaje!\". La sorpresa se arruinó, pero el abuelo se rió a carcajadas y le regaló al loro una pipa de girasol por ser tan sincero.",
+        "palabras":  79,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama el loro parlanchín?",
+                              "opciones":  [
+                                               "Paco",
+                                               "Kiko",
+                                               "Lolo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para quién era la fiesta sorpresa?",
+                              "opciones":  [
+                                               "para Paula",
+                                               "para la abuela",
+                                               "para el abuelo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué habían escondido en el garaje?",
+                              "opciones":  [
+                                               "una tarta enorme",
+                                               "un coche nuevo",
+                                               "una bicicleta nueva"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le dio el abuelo al loro como premio?",
+                              "opciones":  [
+                                               "una galleta salada",
+                                               "una pipa de girasol",
+                                               "un trozo de fruta"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  80
+    },
+    {
+        "id":  "80",
+        "titulo":  "La máquina de hacer deberes",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "Nico es un niño muy ingenioso pero bastante perezoso. Construyó una máquina enorme con cajas de cartón, engranajes y una cinta de correr de hámster para que le hiciera los deberes de matemáticas. La encendió con mucha ilusión y le metió el cuaderno por una ranura. La máquina empezó a pitar, a echar humo de colores y, finalmente, le devolvió el cuaderno lleno de dibujos de vacas espaciales comiendo pizza. Al final, Nico tuvo que hacer las sumas él mismo.",
+        "palabras":  80,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo es el carácter de Nico?",
+                              "opciones":  [
+                                               "ingenioso pero perezoso",
+                                               "muy trabajador",
+                                               "tímido y callado"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué quería que hiciera la máquina?",
+                              "opciones":  [
+                                               "la comida",
+                                               "limpiar su cuarto",
+                                               "los deberes de matemáticas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué color era el humo que salía?",
+                              "opciones":  [
+                                               "negro",
+                                               "gris oscuro",
+                                               "humo de colores"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué dibujos le hizo la máquina en el cuaderno?",
+                              "opciones":  [
+                                               "coches de carreras",
+                                               "vacas espaciales comiendo pizza",
+                                               "robots gigantes"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  81
+    },
+    {
+        "id":  "81",
+        "titulo":  "El alcalde y el limón",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "contenido":  "El pequeño pueblo de Villa Alegre organizó su famoso campeonato anual de muecas. El objetivo era poner la cara más fea y graciosa posible ante el jurado. El alcalde, que iba vestido de traje elegante, no iba a participar. Sin embargo, al beber agua de su vaso, se comió por error un trozo de limón súper ácido que alguien había dejado ahí. Su cara se arrugó tanto que parecía una pasa asustada. El jurado le dio el primer premio por unanimidad.",
+        "palabras":  81,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué concurso organizó el pueblo?",
+                              "opciones":  [
+                                               "de saltos largos",
+                                               "de muecas graciosas",
+                                               "de comer pasteles"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo iba vestido el alcalde del pueblo?",
+                              "opciones":  [
+                                               "de traje elegante",
+                                               "con ropa de deporte",
+                                               "disfrazado de payaso"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué se comió el alcalde por error?",
+                              "opciones":  [
+                                               "un pimiento picante",
+                                               "un trozo de limón súper ácido",
+                                               "una mosca"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A qué se parecía su cara arrugada?",
+                              "opciones":  [
+                                               "a un trapo viejo",
+                                               "a un papel arrugado",
+                                               "a una pasa asustada"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  82
+    }
+]

@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "75",
+        "titulo":  "El maestro en zapatillas",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Don Tomás es el maestro más listo del colegio, pero también el más despistado. Una mañana de invierno, llegó a clase muy serio para explicar las multiplicaciones. Todo iba bien hasta que se sentó en su mesa y cruzó las piernas. ¡Llevaba puestas unas zapatillas de estar por casa con forma de garra de oso! Toda la clase soltó una carcajada y él, rojo como un tomate, dijo que era la nueva moda de París.",
+        "palabras":  75,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo es el maestro Don Tomás?",
+                              "opciones":  [
+                                               "muy aburrido",
+                                               "listo pero despistado",
+                                               "muy estricto"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué iba a explicar esa mañana?",
+                              "opciones":  [
+                                               "las sumas",
+                                               "las restas",
+                                               "las multiplicaciones"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué llevaba puesto en los pies?",
+                              "opciones":  [
+                                               "botas de agua",
+                                               "zapatos nuevos",
+                                               "zapatillas de garra de oso"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué excusa inventó el maestro?",
+                              "opciones":  [
+                                               "que era la moda de París",
+                                               "que le dolían los pies",
+                                               "que se equivocó de zapatos"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  76
+    },
+    {
+        "id":  "76",
+        "titulo":  "Los espaguetis saltarines",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "A la hora de cenar, mamá preparó el plato favorito de Martín: espaguetis con tomate. Pero cuando Martín cogió el tenedor para enrollarlos, los fideos cobraron vida. Empezaron a saltar por encima del plato como si estuvieran en una cama elástica. Uno de los espaguetis salió volando y se quedó pegado justo en la punta de la nariz del perro. Martín se rió tanto que casi se cae de la silla.",
+        "palabras":  71,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué había para cenar?",
+                              "opciones":  [
+                                               "sopa de letras",
+                                               "espaguetis con tomate",
+                                               "puré de patatas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pasó cuando Martín cogió el tenedor?",
+                              "opciones":  [
+                                               "los fideos cobraron vida",
+                                               "el tenedor se rompió",
+                                               "el plato se cayó"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué jugaban los espaguetis?",
+                              "opciones":  [
+                                               "a las cartas",
+                                               "al escondite",
+                                               "a saltar en cama elástica"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde aterrizó un espagueti volador?",
+                              "opciones":  [
+                                               "en la pared",
+                                               "en la nariz del perro",
+                                               "en el pelo de mamá"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  77
+    },
+    {
+        "id":  "77",
+        "titulo":  "El perro peluquero",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Mientras todos dormían la siesta, el perro Bimba encontró unas tijeras de plástico de juguete. Decidió que su amigo el gato Félix necesitaba un cambio de estilo urgente. Con mucho cuidado, Bimba le recortó un poco el pelo del flequillo. Cuando Félix se despertó y se miró en el espejo del pasillo, parecía que llevaba un peinado de roquero punk. Desde ese día, los pájaros del jardín no le tienen miedo, sino que se ríen de él.",
+        "palabras":  77,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué encontró el perro Bimba?",
+                              "opciones":  [
+                                               "un hueso",
+                                               "una pelota",
+                                               "unas tijeras de juguete"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿A quién decidió cortarle el pelo?",
+                              "opciones":  [
+                                               "al gato Félix",
+                                               "a su dueño",
+                                               "a un peluche"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué peinado le hizo al gato?",
+                              "opciones":  [
+                                               "de princesa",
+                                               "de roquero punk",
+                                               "muy corto y elegante"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hacen ahora los pájaros al verlo?",
+                              "opciones":  [
+                                               "salen huyendo",
+                                               "se ríen de él",
+                                               "le tiran migas de pan"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  78
+    },
+    {
+        "id":  "78",
+        "titulo":  "La rebelión de la tostadora",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "En la cocina de Lucas hay una tostadora muy vieja que tiene mucho carácter. Si le metes pan integral, se enfada muchísimo. Ayer por la mañana, en lugar de calentar las rebanadas suavemente, las lanzó por los aires como si fuera una catapulta medieval. Una tostada voló por la ventana y aterrizó justo en la cabeza del cartero, que se pensó que estaba lloviendo pan crujiente.",
+        "palabras":  66,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué electrodoméstico tiene mucho carácter?",
+                              "opciones":  [
+                                               "el microondas",
+                                               "la tostadora",
+                                               "la nevera"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué tipo de pan la enfada muchísimo?",
+                              "opciones":  [
+                                               "el pan blanco",
+                                               "el pan de molde",
+                                               "el pan integral"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo lanzó las rebanadas al aire?",
+                              "opciones":  [
+                                               "como un avión",
+                                               "como una catapulta medieval",
+                                               "como un cohete"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde aterrizó una de las tostadas?",
+                              "opciones":  [
+                                               "en el suelo",
+                                               "en la cabeza del cartero",
+                                               "en el tejado"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  79
+    }
+]

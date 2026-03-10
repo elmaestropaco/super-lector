@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "155",
+        "titulo":  "El fantasma de la ópera escolar",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Los alumnos del coro estaban aterrorizados. Cada tarde, al terminar las clases, se escuchaba una voz profunda y fantasmal cantando ópera en el auditorio vacío. Emma, la alumna más valiente de sexto, decidió esconderse detrás de los asientos para descubrir la verdad. Cuando la misteriosa voz comenzó a entonar una melodía triste, Emma encendió su linterna. ¡No era un fantasma! Era el señor Silva, el conserje gruñón, que practicaba para un concurso de talentos mientras barría el escenario.",
+        "palabras":  78,
+        "preguntas":  [
+                          {
+                              "p":  "¿Quiénes escuchaban la misteriosa voz cada tarde?",
+                              "opciones":  [
+                                               "los profesores",
+                                               "el director",
+                                               "el coro de la escuela"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde ocurría exactamente este escalofriante suceso?",
+                              "opciones":  [
+                                               "en el pasillo",
+                                               "en el auditorio vacío",
+                                               "en el sótano"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué objeto utilizó Emma para descubrir la verdad?",
+                              "opciones":  [
+                                               "una red",
+                                               "una linterna",
+                                               "una cámara de fotos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién era realmente el cantante misterioso?",
+                              "opciones":  [
+                                               "un fantasma",
+                                               "el conserje gruñón",
+                                               "un cantante famoso"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  156
+    },
+    {
+        "id":  "156",
+        "titulo":  "Las huellas brillantes",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Alguien se estaba colando en la cocina del colegio por las noches para robar las galletas con pepitas de chocolate. La única pista que encontró el club de jóvenes detectives fue un rastro de huellas de zapatos que brillaban con un extraño color verde fluorescente en la oscuridad. Rápidamente, se dieron cuenta de que solo un alumno había presumido de haberse comprado unas zapatillas fosforescentes: Pablo. Al ser interrogado, Pablo confesó muy avergonzado que era sonámbulo y caminaba dormido cuando olía a chocolate.",
+        "palabras":  83,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué delicioso botín desaparecía de la cocina del colegio?",
+                              "opciones":  [
+                                               "tartas de manzana",
+                                               "galletas con pepitas de chocolate",
+                                               "bocadillos de jamón"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color brillaban las huellas misteriosas?",
+                              "opciones":  [
+                                               "rojo intenso",
+                                               "amarillo",
+                                               "verde fluorescente"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué característica especial tenían las zapatillas del culpable?",
+                              "opciones":  [
+                                               "tenían ruedas",
+                                               "brillaban en la oscuridad",
+                                               "hacían mucho ruido"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué motivo robaba Pablo las galletas por las noches?",
+                              "opciones":  [
+                                               "para venderlas",
+                                               "porque era sonámbulo",
+                                               "por una apuesta"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  157
+    },
+    {
+        "id":  "157",
+        "titulo":  "La botella del lago",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "Paseando por la orilla del lago, Diego encontró una botella de cristal verde con un papel enrollado en su interior. Al sacarlo, leyó un mensaje escrito con letras temblorosas: \"¡Socorro! Estoy atrapado en la torre oscura del norte\". Asustado, Diego corrió a enseñárselo al policía del pueblo. El agente leyó la nota, soltó una carcajada y señaló hacia la otra orilla del lago. Allí había focos, cámaras y actores grabando una película de piratas. El mensaje era solo un objeto de decoración que se había caído al agua.",
+        "palabras":  88,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde encontró Diego la botella de cristal verde?",
+                              "opciones":  [
+                                               "en el parque",
+                                               "junto a la orilla del lago",
+                                               "en el mar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pedía desesperadamente el mensaje escrito?",
+                              "opciones":  [
+                                               "ayuda desde una torre oscura",
+                                               "comida y agua",
+                                               "un rescate en monedas de oro"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A quién acudió Diego nada más leer el papel?",
+                              "opciones":  [
+                                               "a sus padres",
+                                               "al alcalde",
+                                               "al policía del pueblo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De dónde provenía realmente la nota misteriosa?",
+                              "opciones":  [
+                                               "de un barco hundido",
+                                               "de un rodaje de una película",
+                                               "de un castillo real"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  158
+    },
+    {
+        "id":  "158",
+        "titulo":  "El cuadro inclinado",
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "contenido":  "En el museo local, un gran retrato al óleo de una antigua condesa amanecía torcido todas las mañanas. Daba igual lo perfecto que lo dejara el director la noche anterior, al salir el sol siempre estaba inclinado hacia la derecha. Los rumores sobre el fantasma de la condesa llenaron el pueblo. Sin embargo, tras colocar una cámara de vídeo oculta, descubrieron que no había magia. El paso de los pesados trenes de mercancías por la vía subterránea a medianoche provocaba una vibración en la pared que movía el marco poco a poco.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto amanecía siempre torcido en el museo local?",
+                              "opciones":  [
+                                               "un jarrón chino",
+                                               "una escultura de bronce",
+                                               "el retrato de una condesa"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué rumor fantasioso empezó a circular por el pueblo?",
+                              "opciones":  [
+                                               "que los guardias dormían",
+                                               "que el cuadro era falso",
+                                               "que había un fantasma"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo descubrieron lo que realmente estaba pasando?",
+                              "opciones":  [
+                                               "escondiéndose en un armario",
+                                               "con una cámara oculta",
+                                               "preguntando al pintor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué provocaba la vibración que movía el marco en la pared?",
+                              "opciones":  [
+                                               "los trenes por la vía subterránea",
+                                               "los aviones cercanos",
+                                               "un pequeño terremoto diario"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  159
+    }
+]

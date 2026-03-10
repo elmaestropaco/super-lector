@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "175",
+        "titulo":  "El portal de obsidiana",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Al fondo de una polvorienta tienda de antigüedades, Marcos descubrió un espejo ovalado. Su superficie no era de cristal, sino de obsidiana finamente pulida. Al mirarse en él, no vio su propio reflejo, sino un paisaje desolado sumido en un crepúsculo eterno, iluminado por tres lunas de color cobrizo. Fascinado por aquel mundo alienígena, acercó su mano temblorosa al marco de plata. En el instante en que sus dedos rozaron la piedra negra, una fuerza magnética e invisible tiró de él hacia el interior, sumergiéndolo en el gélido abismo de otra dimensión.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué material estaba hecha la superficie del espejo?",
+                              "opciones":  [
+                                               "de cristal de roca",
+                                               "de plata pulida",
+                                               "de obsidiana oscura"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué momento del día parecía reinar eternamente en aquel paisaje?",
+                              "opciones":  [
+                                               "un amanecer brillante",
+                                               "un crepúsculo eterno",
+                                               "una noche sin estrellas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuántos satélites iluminaban el cielo de ese mundo?",
+                              "opciones":  [
+                                               "una luna gigante",
+                                               "dos soles gemelos",
+                                               "tres lunas de color cobrizo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le ocurrió a Marcos al tocar el objeto mágico?",
+                              "opciones":  [
+                                               "se quemó la mano",
+                                               "fue arrastrado al interior por una fuerza invisible",
+                                               "el espejo se hizo pedazos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  176
+    },
+    {
+        "id":  "176",
+        "titulo":  "El dragón de los vientos",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "A diferencia de las leyendas tradicionales que hablan de bestias escupefuegos, en las cumbres de las Montañas de Sal los dragones controlan la atmósfera. No tienen escamas, sino un pelaje denso que cambia de color según la presión barométrica. Lira, una joven fabricante de cometas, descubrió que al hacer volar una cometa tejida con hilo de plata durante una tormenta eléctrica, podía atraer la atención de estas criaturas. Una tarde, un inmenso dragón de tonos índigo descendió de las nubes, no para atacarla, sino para jugar con su creación en las corrientes de aire.",
+        "palabras":  94,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué elemento de la naturaleza controlan estos dragones?",
+                              "opciones":  [
+                                               "el fuego subterráneo",
+                                               "el agua de los ríos",
+                                               "la atmósfera y el clima"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué está cubierto el cuerpo de estas criaturas mitológicas?",
+                              "opciones":  [
+                                               "de escamas impenetrables",
+                                               "de un pelaje denso que cambia de color",
+                                               "de plumas de águila"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál era la profesión o afición de la joven Lira?",
+                              "opciones":  [
+                                               "cazadora de dragones",
+                                               "fabricante de cometas",
+                                               "meteoróloga real"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué material especial usó Lira en su cometa para atraer a la bestia?",
+                              "opciones":  [
+                                               "seda roja",
+                                               "papel reciclado",
+                                               "hilo de plata"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  177
+    },
+    {
+        "id":  "177",
+        "titulo":  "El relojero de las almas",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "En un callejón escondido de la ciudad de Praga, existe un taller que no repara mecanismos convencionales. El maestro relojero Elías trabaja con \"relojes vitales\", unos pequeños artefactos de oro blanco que representan la energía de una persona. Cuando alguien cae gravemente enfermo, los engranajes de su reloj comienzan a ralentizarse emitiendo un sonido agónico. El trabajo de Elías consiste en limpiar la maquinaria de sombras y tensiones emocionales, engrasando las piezas con lágrimas de alegría pura para que el tic-tac recupere su ritmo vital y el paciente sane.",
+        "palabras":  89,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué ciudad europea se encuentra este peculiar taller?",
+                              "opciones":  [
+                                               "en Viena",
+                                               "en Londres",
+                                               "en Praga"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué representan exactamente los relojes que repara Elías?",
+                              "opciones":  [
+                                               "el tiempo que falta para el fin del mundo",
+                                               "la energía vital de una persona",
+                                               "la riqueza de una familia"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué síntoma presenta el reloj cuando su dueño está muy enfermo?",
+                              "opciones":  [
+                                               "gira al revés",
+                                               "se ralentiza y emite un sonido agónico",
+                                               "se calienta hasta arder"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sustancia inusual utiliza el maestro para engrasar las piezas?",
+                              "opciones":  [
+                                               "aceite de motor refinado",
+                                               "agua bendita",
+                                               "lágrimas de alegría pura"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  178
+    },
+    {
+        "id":  "178",
+        "titulo":  "La biblioteca infinita",
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Los eruditos de la Universidad Mágica custodian la Biblioteca del Confín, un lugar donde los libros no solo contienen palabras, sino universos de bolsillo reales. Si un lector inexperto abre un volumen de aventuras piratas, puede sentir la brisa salada y escuchar los cañonazos; pero si altera el texto escribiendo en los márgenes, cambiará el destino de millones de seres vivos que habitan en esa historia. Por ello, la bibliotecaria jefe, una mujer de mirada severa y guantes de seda, exige un juramento de no intervención antes de permitir el paso a las salas de lectura.",
+        "palabras":  96,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué albergan realmente en su interior los libros de esta biblioteca?",
+                              "opciones":  [
+                                               "mapas del tesoro antiguos",
+                                               "universos de bolsillo reales",
+                                               "hechizos prohibidos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sentido humano se estimula al abrir un libro de piratas?",
+                              "opciones":  [
+                                               "el gusto",
+                                               "el olfato al oler tinta",
+                                               "el tacto de la brisa salada y el oído"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué grave consecuencia tiene escribir en los márgenes de las páginas?",
+                              "opciones":  [
+                                               "te expulsan del edificio",
+                                               "cambias el destino de los seres vivos de esa historia",
+                                               "el libro se prende en llamas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué requisito indispensable exige la bibliotecaria para poder entrar?",
+                              "opciones":  [
+                                               "pagar una alta suma de dinero",
+                                               "llevar guantes de seda",
+                                               "hacer un juramento de no intervención"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  179
+    }
+]

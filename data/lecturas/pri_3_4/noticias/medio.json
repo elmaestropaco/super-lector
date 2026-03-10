@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "89",
+        "titulo":  "Invento para ahorrar agua",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Una estudiante de cuarto curso ha inventado una ducha inteligente que ayuda a no desperdiciar agua. El aparato tiene una luz que se pone roja cuando llevas más de cinco minutos bañándote. Este gran invento ganó el primer premio en la feria de ciencias y podría instalarse pronto en las casas del barrio.",
+        "palabras":  53,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué ha inventado la estudiante?",
+                              "opciones":  [
+                                               "una lavadora",
+                                               "una ducha inteligente",
+                                               "un grifo mágico"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué sirve exactamente el invento?",
+                              "opciones":  [
+                                               "para calentar el agua",
+                                               "para no desperdiciar agua",
+                                               "para dar masajes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color se pone la luz a los cinco minutos?",
+                              "opciones":  [
+                                               "roja",
+                                               "verde",
+                                               "azul"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Dónde ganó el primer premio por su creación?",
+                              "opciones":  [
+                                               "en un concurso de televisión",
+                                               "en la feria de ciencias",
+                                               "en el colegio"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  90
+    },
+    {
+        "id":  "90",
+        "titulo":  "Retorno desde el espacio",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Tres astronautas aterrizaron ayer en el océano Pacífico tras pasar seis meses en la Estación Espacial Internacional. Durante su misión, hicieron muchos experimentos sobre cómo crecen las plantas sin gravedad. Ahora tendrán que descansar unas semanas, ya que sus músculos se han debilitado por flotar tanto tiempo.",
+        "palabras":  47,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde aterrizaron los astronautas?",
+                              "opciones":  [
+                                               "en el océano Atlántico",
+                                               "en el desierto",
+                                               "en el océano Pacífico"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuánto tiempo estuvieron en el espacio?",
+                              "opciones":  [
+                                               "seis meses",
+                                               "un año",
+                                               "tres meses"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Sobre qué hicieron experimentos allá arriba?",
+                              "opciones":  [
+                                               "sobre rocas",
+                                               "sobre plantas sin gravedad",
+                                               "sobre las estrellas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué tienen que descansar ahora en la Tierra?",
+                              "opciones":  [
+                                               "porque tienen sueño",
+                                               "por flotar mucho tiempo",
+                                               "porque sus músculos se debilitaron"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  91
+    },
+    {
+        "id":  "91",
+        "titulo":  "Mosaico romano descubierto",
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Los trabajadores que excavaban un túnel para el nuevo metro se llevaron una gran sorpresa. Encontraron un enorme mosaico romano antiguo bajo el suelo de la ciudad. El mosaico muestra dibujos de peces y delfines hechos con pequeñas piedras de colores. Las obras se han detenido para que los arqueólogos puedan estudiar este tesoro histórico.",
+        "palabras":  55,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué estaban construyendo los trabajadores?",
+                              "opciones":  [
+                                               "un puente",
+                                               "un túnel para el metro",
+                                               "un edificio residencial"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué encontraron antiguo bajo el suelo?",
+                              "opciones":  [
+                                               "un tesoro de oro",
+                                               "un mosaico romano",
+                                               "una espada de hierro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué animales aparecen representados en los dibujos?",
+                              "opciones":  [
+                                               "leones y tigres",
+                                               "águilas y halcones",
+                                               "peces y delfines"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué está hecho ese enorme mosaico?",
+                              "opciones":  [
+                                               "de pequeñas piedras de colores",
+                                               "de cristal templado",
+                                               "de madera tallada"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  92
+    }
+]

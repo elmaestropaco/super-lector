@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "7",
+        "titulo":  "El castillo en las nubes",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "Más allá del arcoíris, existe un castillo flotante hecho de nubes de algodón. Allí viven los guardianes del clima, que deciden si mañana hará sol o lloverá. Tienen una máquina gigante con palancas de colores. Si tiran de la palanca amarilla, el sol brilla con fuerza. Si tiran de la azul, caen gotas de lluvia fina sobre los campos sedientos.",
+        "palabras":  60,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué está hecho el castillo flotante?",
+                              "opciones":  [
+                                               "de piedra",
+                                               "de cristal",
+                                               "de nubes"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quiénes viven en ese castillo?",
+                              "opciones":  [
+                                               "los reyes magos",
+                                               "los guardianes",
+                                               "los duendes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pasa si tiran de la palanca amarilla?",
+                              "opciones":  [
+                                               "nieva mucho",
+                                               "el sol brilla",
+                                               "hay viento"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué sirven las gotas de lluvia fina?",
+                              "opciones":  [
+                                               "para los ríos",
+                                               "para los mares",
+                                               "para los campos"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  8
+    },
+    {
+        "id":  "8",
+        "titulo":  "El unicornio perdido",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "Una mañana de primavera, un pequeño unicornio blanco se perdió en el valle. Su cuerno brillaba con luz propia cuando tenía mucho miedo. Un grupo de ardillas lo encontró llorando junto a un viejo roble. Las ardillas le dieron bellotas para calmar su hambre y lo guiaron por el sendero correcto hasta encontrar a su mamá cerca de la cascada mágica.",
+        "palabras":  61,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué color era el pequeño unicornio?",
+                              "opciones":  [
+                                               "negro",
+                                               "blanco",
+                                               "dorado"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuándo brillaba su cuerno?",
+                              "opciones":  [
+                                               "cuando estaba feliz",
+                                               "cuando tenía miedo",
+                                               "cuando dormía"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué le dieron de comer las ardillas?",
+                              "opciones":  [
+                                               "nueces",
+                                               "moras",
+                                               "bellotas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde encontró a su mamá?",
+                              "opciones":  [
+                                               "cerca de la cascada",
+                                               "en la montaña",
+                                               "en la cueva"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  9
+    },
+    {
+        "id":  "9",
+        "titulo":  "El libro de los secretos",
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "contenido":  "En la biblioteca de la escuela de magia, hay un libro que nadie puede abrir. Tiene una cerradura dorada y está cubierto de polvo antiguo. Se dice que dentro están escritos los hechizos más poderosos del mundo. Un día, el joven aprendiz Leo descubrió que la llave no era de metal, sino que el libro solo se abría si le cantabas una canción de cuna muy suave.",
+        "palabras":  67,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué hay en la biblioteca de la escuela?",
+                              "opciones":  [
+                                               "un mapa",
+                                               "un libro cerrado",
+                                               "una varita"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color es la cerradura del libro?",
+                              "opciones":  [
+                                               "plateada",
+                                               "negra",
+                                               "dorada"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué hay escrito dentro del libro?",
+                              "opciones":  [
+                                               "cuentos de hadas",
+                                               "hechizos poderosos",
+                                               "recetas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo logró Leo abrir el libro?",
+                              "opciones":  [
+                                               "con una llave",
+                                               "con un martillo",
+                                               "cantando una canción"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  10
+    }
+]

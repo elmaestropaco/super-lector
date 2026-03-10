@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "205",
+        "titulo":  "Drones que plantan bosques",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Un proyecto pionero en Australia utiliza enjambres de drones para reforestar áreas devastadas por los terribles incendios forestales. En lugar de plantar pequeños árboles a mano, un proceso muy lento, los drones sobrevuelan el terreno y disparan cápsulas biodegradables que contienen semillas y nutrientes directamente al suelo húmedo. Los ingenieros forestales calculan que un solo operador controlando varios drones puede plantar hasta cuarenta mil semillas al día, acelerando drásticamente la recuperación del ecosistema.",
+        "palabras":  73,
+        "preguntas":  [
+                          {
+                              "p":  "¿Para qué se utiliza la tecnología de drones en este proyecto australiano?",
+                              "opciones":  [
+                                               "para apagar incendios con agua",
+                                               "para reforestar áreas devastadas por el fuego",
+                                               "para vigilar a los cazadores furtivos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué se prefiere este método a la plantación manual tradicional?",
+                              "opciones":  [
+                                               "porque los árboles crecen de colores",
+                                               "porque es mucho más rápido y eficiente",
+                                               "porque da trabajo a los leñadores"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué contienen exactamente las cápsulas que disparan los drones?",
+                              "opciones":  [
+                                               "agua salada y pesticidas",
+                                               "semillas y nutrientes biodegradables",
+                                               "insectos polinizadores"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuántas semillas estiman que puede plantar un operador en una jornada?",
+                              "opciones":  [
+                                               "unas mil",
+                                               "hasta cuarenta mil semillas al día",
+                                               "cerca de un millón"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  206
+    },
+    {
+        "id":  "206",
+        "titulo":  "Casas salidas de una impresora",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "En una innovadora ciudad de Holanda, una familia se ha mudado a la primera casa de Europa construida íntegramente con tecnología de impresión 3D. En lugar de ladrillos y cemento tradicionales, un enorme brazo robótico vertió una mezcla especial de hormigón ecológico capa por capa, siguiendo un plano digital. La construcción de los muros duró apenas cinco días y generó muchos menos residuos de los habituales. Los arquitectos aseguran que este método abaratará el coste de la vivienda en el futuro.",
+        "palabras":  81,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué país europeo se encuentra esta innovadora construcción?",
+                              "opciones":  [
+                                               "en Alemania",
+                                               "en Holanda",
+                                               "en Francia"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué herramienta sustituyó a los albañiles tradicionales en este proyecto?",
+                              "opciones":  [
+                                               "un ejército de drones constructores",
+                                               "una excavadora gigante automática",
+                                               "un enorme brazo robótico de impresión 3D"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál es una de las principales ventajas ecológicas de este método?",
+                              "opciones":  [
+                                               "que la casa es invisible",
+                                               "que generó muchos menos residuos de construcción",
+                                               "que no utiliza agua potable"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué impacto creen los arquitectos que tendrá esta tecnología en la sociedad?",
+                              "opciones":  [
+                                               "hará que todas las casas sean redondas",
+                                               "abaratará el coste de la vivienda en el futuro",
+                                               "prohibirá el uso de la madera"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  207
+    },
+    {
+        "id":  "207",
+        "titulo":  "Perros rastreadores en el hospital",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Un hospital pionero en Londres ha comenzado a \"contratar\" perros rastreadores entrenados para detectar enfermedades metabólicas gracias a su agudísimo sentido del olfato. Estos canes especiales pasean por las salas y pueden identificar alteraciones químicas indetectables en el sudor de los pacientes mucho antes de que los médicos observen los primeros síntomas físicos o de que los análisis de sangre den positivo. El programa busca agilizar los diagnósticos para poder iniciar los tratamientos médicos con mayor margen de tiempo.",
+        "palabras":  79,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde desempeñan su labor estos perros rastreadores tan especiales?",
+                              "opciones":  [
+                                               "en las aduanas de los aeropuertos",
+                                               "en un hospital pionero de Londres",
+                                               "en los bosques de las afueras"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué habilidad canina es la clave para detectar estas enfermedades?",
+                              "opciones":  [
+                                               "su visión nocturna",
+                                               "su agudísimo sentido del olfato",
+                                               "su rapidez al correr"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué alteración física concreta son capaces de identificar los perros?",
+                              "opciones":  [
+                                               "el ritmo de los latidos del corazón",
+                                               "alteraciones químicas indetectables en el sudor",
+                                               "la temperatura de la piel"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es el objetivo final de implementar este curioso programa médico?",
+                              "opciones":  [
+                                               "hacer compañía a los niños enfermos",
+                                               "agilizar los diagnósticos e iniciar tratamientos a tiempo",
+                                               "ahorrar dinero en maquinaria médica"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  208
+    },
+    {
+        "id":  "208",
+        "titulo":  "Apagón digital en las aulas",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "contenido":  "Varios países europeos han aprobado recientemente leyes que prohíben de forma tajante el uso de teléfonos móviles en los institutos durante toda la jornada escolar. El objetivo principal de la medida gubernamental no es castigar a los adolescentes, sino fomentar la interacción social cara a cara durante los recreos y reducir las constantes interrupciones en las aulas. Los primeros informes de los centros educativos indican que el nivel de concentración de los alumnos ha mejorado y que los casos de acoso escolar cibernético se han reducido notablemente.",
+        "palabras":  87,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué medida polémica han aprobado varios países europeos recientemente?",
+                              "opciones":  [
+                                               "dar ordenadores gratis a todos",
+                                               "prohibir el uso de móviles en los institutos",
+                                               "acortar las horas de clase"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es el propósito real del gobierno con esta nueva normativa?",
+                              "opciones":  [
+                                               "castigar a los alumnos con peores notas",
+                                               "fomentar la interacción social y reducir interrupciones",
+                                               "ahorrar electricidad en los colegios"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué efecto positivo han notado los centros respecto al rendimiento académico?",
+                              "opciones":  [
+                                               "los alumnos aprueban sin estudiar",
+                                               "el nivel de concentración de los alumnos ha mejorado",
+                                               "leen el doble de libros al mes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué problema social grave ha disminuido gracias a esta prohibición?",
+                              "opciones":  [
+                                               "el vandalismo en las calles",
+                                               "el robo de material escolar",
+                                               "el acoso escolar cibernético"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  209
+    }
+]

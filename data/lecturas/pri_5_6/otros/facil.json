@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "165",
+        "titulo":  "El estratega del equipo",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Hugo acaba de llegar al colegio y va en silla de ruedas. En la clase de Educación Física, los demás pensaban que no podría jugar al baloncesto con ellos. Sin embargo, el profesor le pidió que fuera el árbitro y organizador de las jugadas. Hugo demostró tener una visión del juego increíble, indicando a sus compañeros dónde colocarse para hacer los mejores pases. Gracias a su inteligencia y estrategia, su equipo ganó el pequeño torneo de la clase y todos celebraron juntos la victoria.",
+        "palabras":  84,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se desplaza Hugo por el colegio?",
+                              "opciones":  [
+                                               "con muletas",
+                                               "en bicicleta",
+                                               "en silla de ruedas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué rol le asignó el profesor en la clase de Educación Física?",
+                              "opciones":  [
+                                               "recoger los balones",
+                                               "árbitro y organizador de jugadas",
+                                               "animador en la grada"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué habilidad especial demostró tener Hugo durante el partido?",
+                              "opciones":  [
+                                               "corría muy rápido",
+                                               "una visión del juego increíble",
+                                               "saltaba más que nadie"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo terminó el pequeño torneo de baloncesto de la clase?",
+                              "opciones":  [
+                                               "con un empate",
+                                               "con una discusión general",
+                                               "su equipo ganó y lo celebraron juntos"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  166
+    },
+    {
+        "id":  "166",
+        "titulo":  "El rumor digital",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Una tarde, Lucas leyó un mensaje muy alarmante en una red social: \"¡Mañana cierran todos los colegios por una plaga de mosquitos gigantes!\". Asustado, estuvo a punto de reenviarlo a todos sus contactos. Sin embargo, recordó lo que le enseñaron en clase de informática. Buscó la noticia en la página web oficial del ayuntamiento y en un periódico conocido, pero no encontró nada. Se dio cuenta de que era una noticia falsa, diseñada solo para asustar y conseguir \"me gustas\", así que decidió borrar el mensaje.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué decía el mensaje alarmante que leyó Lucas?",
+                              "opciones":  [
+                                               "que cancelaban los exámenes",
+                                               "que cerraban los colegios por mosquitos",
+                                               "que iba a nevar mucho"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué estuvo a punto de hacer Lucas al leerlo?",
+                              "opciones":  [
+                                               "esconderse en su cuarto",
+                                               "llamar a la policía",
+                                               "reenviarlo a todos sus contactos"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde buscó información para comprobar si era cierto?",
+                              "opciones":  [
+                                               "en la web del ayuntamiento y periódicos",
+                                               "preguntando a un amigo",
+                                               "mirando por la ventana"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Por qué se crean a veces estas noticias falsas en internet?",
+                              "opciones":  [
+                                               "para asustar y conseguir \"me gustas\"",
+                                               "para informar a la población",
+                                               "para hacer un trabajo escolar"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  167
+    },
+    {
+        "id":  "167",
+        "titulo":  "El trofeo invisible",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Durante la carrera escolar de relevos, el equipo de cuarto curso iba en primera posición. De repente, al hacer el cambio de turno, a Marcos se le resbaló el testigo de madera y cayó rodando por la pista de atletismo. Perdieron unos segundos preciosos y acabaron en tercer lugar. Marcos estaba a punto de llorar de frustración, pero su compañera de equipo, Sara, le puso la mano en el hombro y le dijo sonriendo: \"No pasa nada, hemos corrido más rápido que nunca y nos hemos esforzado al máximo\".",
+        "palabras":  89,
+        "preguntas":  [
+                          {
+                              "p":  "¿En qué posición iba el equipo de Marcos antes del accidente?",
+                              "opciones":  [
+                                               "en última posición",
+                                               "en segunda posición",
+                                               "en primera posición"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué objeto se le resbaló a Marcos durante la carrera?",
+                              "opciones":  [
+                                               "sus zapatillas",
+                                               "el testigo de madera",
+                                               "una botella de agua"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué lugar terminaron la carrera tras el fallo?",
+                              "opciones":  [
+                                               "en primer lugar",
+                                               "en segundo lugar",
+                                               "en tercer lugar"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo reaccionó Sara ante el error de su compañero?",
+                              "opciones":  [
+                                               "se enfadó muchísimo con él",
+                                               "se fue llorando del campo",
+                                               "le animó destacando su esfuerzo"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  168
+    },
+    {
+        "id":  "168",
+        "titulo":  "La agenda mágica",
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Valeria siempre se sentía muy agobiada los domingos por la tarde porque recordaba de golpe todos los deberes y trabajos que tenía para la semana. Su tutora le regaló una pequeña agenda de colores y le enseñó un truco fundamental: apuntar cada tarea en su día correspondiente y tacharla con un rotulador verde al terminarla. Desde que Valeria aprendió a organizar su tiempo, no solo hace los deberes más tranquila, sino que le sobra un buen rato cada tarde para dibujar en su cuaderno de bocetos.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué día de la semana se sentía muy agobiada Valeria?",
+                              "opciones":  [
+                                               "los lunes por la mañana",
+                                               "los viernes por la tarde",
+                                               "los domingos por la tarde"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién le dio una solución para su problema de estrés?",
+                              "opciones":  [
+                                               "su madre",
+                                               "su tutora",
+                                               "su mejor amiga"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué truco fundamental le enseñaron para usar la agenda?",
+                              "opciones":  [
+                                               "apuntar y tachar las tareas al terminar",
+                                               "arrancar las páginas usadas",
+                                               "dibujar en los márgenes"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué beneficio principal obtuvo al aprender a organizarse?",
+                              "opciones":  [
+                                               "sacar mejores notas en matemáticas",
+                                               "hacer los deberes más rápido y tener tiempo libre",
+                                               "no tener que estudiar nunca más"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  169
+    }
+]

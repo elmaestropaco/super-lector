@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "189",
+        "titulo":  "El rompecabezas continental",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "Si observas un mapamundi, notarás que la costa este de Sudamérica encaja casi perfectamente con la costa oeste de África. Esta observación llevó al científico Alfred Wegener a proponer la teoría de la deriva continental en 1912. Wegener sugirió que hace millones de años todos los continentes estaban unidos en un supercontinente llamado Pangea. Con el tiempo, debido a los movimientos tectónicos en el manto terrestre, esta enorme masa de tierra se fragmentó y las piezas comenzaron a separarse lentamente hasta alcanzar su posición actual. Hoy en día, los satélites confirman que los continentes siguen moviéndose unos centímetros cada año.",
+        "palabras":  100,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué dos costas encajan visualmente en un mapamundi según el texto?",
+                              "opciones":  [
+                                               "Norteamérica y Europa",
+                                               "Sudamérica y África",
+                                               "Asia y Australia"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se llamaba el supercontinente que existió hace millones de años?",
+                              "opciones":  [
+                                               "Eurasia",
+                                               "Gondwana",
+                                               "Pangea"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué causó la fragmentación y separación de las masas de tierra?",
+                              "opciones":  [
+                                               "el impacto de un meteorito gigante",
+                                               "los movimientos tectónicos en el manto terrestre",
+                                               "la erosión de los grandes océanos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué confirman los satélites en la actualidad sobre los continentes?",
+                              "opciones":  [
+                                               "que se han detenido por completo",
+                                               "que volverán a unirse mañana",
+                                               "que siguen moviéndose unos centímetros al año"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  190
+    },
+    {
+        "id":  "190",
+        "titulo":  "El secreto del arcoíris",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "Un arcoíris no es un objeto físico que se pueda tocar, sino un fenómeno óptico y meteorológico fascinante. Para que aparezca, se necesitan dos elementos imprescindibles: luz solar y gotas de agua suspendidas en el aire, normalmente tras una tormenta. Cuando la luz blanca del sol atraviesa las gotas de lluvia, estas actúan como minúsculos prismas. La luz se refracta, es decir, cambia de dirección y velocidad, y se descompone en los diferentes colores del espectro visible. Para poder observar este espectáculo, el observador debe estar siempre de espaldas al sol y mirando hacia la cortina de lluvia.",
+        "palabras":  98,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué es exactamente un arcoíris desde el punto de vista científico?",
+                              "opciones":  [
+                                               "una ilusión mágica",
+                                               "un objeto físico gaseoso",
+                                               "un fenómeno óptico y meteorológico"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué función cumplen las gotas de lluvia en este proceso?",
+                              "opciones":  [
+                                               "actúan como espejos oscuros",
+                                               "actúan como minúsculos prismas",
+                                               "absorben la luz del sol"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué significa que la luz se refracta?",
+                              "opciones":  [
+                                               "que cambia de dirección y velocidad al atravesar el agua",
+                                               "que se vuelve completamente invisible",
+                                               "que aumenta drásticamente su temperatura"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿En qué posición debe colocarse el observador para ver el arcoíris?",
+                              "opciones":  [
+                                               "mirando directamente al sol",
+                                               "de espaldas al sol y mirando a la lluvia",
+                                               "tumbado en el suelo de cara arriba"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  191
+    },
+    {
+        "id":  "191",
+        "titulo":  "La selección natural en las islas",
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "Durante su viaje a bordo del Beagle, Charles Darwin visitó las islas Galápagos, donde quedó intrigado por los pinzones, unos pequeños pájaros. Observó que, aunque las aves de diferentes islas eran muy similares, la forma y tamaño de sus picos variaban enormemente. Darwin dedujo que estas variaciones no eran casuales, sino adaptaciones a la dieta disponible en cada isla. Los pinzones con picos gruesos y fuertes podían romper semillas duras, mientras que los de picos finos cazaban insectos. Los individuos mejor adaptados a su entorno sobrevivían y tenían descendencia, un proceso clave que llamó selección natural.",
+        "palabras":  96,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué animal estudió Darwin detalladamente en las islas Galápagos?",
+                              "opciones":  [
+                                               "tortugas gigantes",
+                                               "iguanas marinas",
+                                               "unos pequeños pájaros llamados pinzones"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué rasgo físico de estas aves variaba enormemente entre las islas?",
+                              "opciones":  [
+                                               "el color del plumaje",
+                                               "la forma y tamaño de sus picos",
+                                               "la envergadura de sus alas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A qué factor ambiental se habían adaptado estas variaciones físicas?",
+                              "opciones":  [
+                                               "a la dieta disponible en cada isla",
+                                               "a los depredadores voladores",
+                                               "al clima extremo del invierno"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo definió Darwin el proceso por el cual sobreviven los mejor adaptados?",
+                              "opciones":  [
+                                               "mutación artificial",
+                                               "selección natural",
+                                               "deriva genética"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  192
+    }
+]

@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "149",
+        "titulo":  "El regreso del lince ibérico",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Buenas noticias para la biodiversidad de la península: las poblaciones de lince ibérico han superado los dos mil ejemplares por primera vez en dos décadas. Esta especie felina, que estuvo al borde de la extinción total en los años noventa, se ha recuperado gracias a intensos programas de cría en cautividad y a la restauración de su hábitat natural. Los expertos advierten que, a pesar del éxito, aún deben construirse más pasos subterráneos en las carreteras para evitar los atropellos mortales que amenazan a estos animales.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué cifra histórica ha alcanzado la población de este felino?",
+                              "opciones":  [
+                                               "cien ejemplares",
+                                               "dos mil ejemplares",
+                                               "cinco mil ejemplares"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿En qué época estuvo la especie al borde de la extinción total?",
+                              "opciones":  [
+                                               "hace cien años",
+                                               "en los años noventa",
+                                               "el año pasado"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué acción fundamental ayudó a su recuperación?",
+                              "opciones":  [
+                                               "la prohibición de tener mascotas",
+                                               "la construcción de zoológicos",
+                                               "los programas de cría en cautividad"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál es una de las principales amenazas actuales para estos linces?",
+                              "opciones":  [
+                                               "los atropellos mortales en las carreteras",
+                                               "los grandes depredadores",
+                                               "la falta de agua potable"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  150
+    },
+    {
+        "id":  "150",
+        "titulo":  "Un planeta de diamantes",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Un equipo internacional de astrónomos ha detectado un exoplaneta situado a cuarenta años luz de la Tierra con una composición química extraordinaria. A diferencia de nuestro mundo, que es rico en oxígeno y silicio, este planeta rocoso contiene una cantidad gigantesca de carbono puro. Debido a las inmensas presiones y temperaturas en su interior, los científicos teorizan que gran parte de su núcleo y manto podrían estar cristalizados en forma de diamante macizo. El hallazgo demuestra la increíble variedad de mundos que existen en el universo.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿A qué distancia se encuentra el exoplaneta detectado?",
+                              "opciones":  [
+                                               "a un millón de kilómetros",
+                                               "a diez años luz",
+                                               "a cuarenta años luz"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué elemento químico abunda de forma gigantesca en este mundo?",
+                              "opciones":  [
+                                               "oxígeno puro",
+                                               "carbono puro",
+                                               "hierro fundido"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué motivo ese elemento se ha cristalizado formando diamantes?",
+                              "opciones":  [
+                                               "por las inmensas presiones y temperaturas",
+                                               "por el intenso frío",
+                                               "por la gravedad lunar"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué conclusión general extraen los astrónomos de este hallazgo?",
+                              "opciones":  [
+                                               "que hay vida extraterrestre",
+                                               "que existe una increíble variedad de mundos",
+                                               "que podemos viajar allí"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  151
+    },
+    {
+        "id":  "151",
+        "titulo":  "La biblioteca rodante",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Para fomentar la lectura en las zonas rurales más aisladas del país, el Ministerio de Cultura ha puesto en marcha un proyecto denominado \"Bibliobús\". Se trata de una flota de autobuses antiguos reconvertidos en modernas bibliotecas que recorren las carreteras de montaña. En su interior albergan más de tres mil volúmenes, conexión a internet por satélite y una pequeña zona de lectura con sillones. Cada dos semanas, el autobús visita los pequeños pueblos para que los vecinos puedan renovar sus préstamos literarios sin tener que desplazarse a la ciudad.",
+        "palabras":  89,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objetivo principal tiene el proyecto del Ministerio?",
+                              "opciones":  [
+                                               "vender libros antiguos",
+                                               "fomentar la lectura en zonas aisladas",
+                                               "dar clases de conducir"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué están compuestos los vehículos que forman la flota?",
+                              "opciones":  [
+                                               "de furgonetas de reparto",
+                                               "de trenes abandonados",
+                                               "de autobuses antiguos reconvertidos"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué servicio tecnológico ofrecen además de los libros físicos?",
+                              "opciones":  [
+                                               "conexión a internet por satélite",
+                                               "impresoras en 3D",
+                                               "gafas de realidad virtual"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Con qué frecuencia visita el Bibliobús los pequeños pueblos?",
+                              "opciones":  [
+                                               "todos los domingos",
+                                               "cada dos semanas",
+                                               "una vez al año"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  152
+    }
+]

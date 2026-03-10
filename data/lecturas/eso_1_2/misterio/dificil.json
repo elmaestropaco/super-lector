@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "222",
+        "titulo":  "El misterio del hielo seco",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "El inestimable zafiro \"Corazón del Océano\" fue sustraído de la cámara acorazada de un banco suizo. Lo incomprensible del caso era que la puerta blindada, que solo se abría desde fuera, había sido bloqueada desde el interior con una pesada barra de acero de cincuenta kilos. Era una habitación hermética perfecta. El astuto ladrón había utilizado la física a su favor: introdujo un enorme bloque de hielo seco (dióxido de carbono sólido) para sostener la barra de acero en alto mientras salía de la sala. Con el paso de las horas, el hielo seco se sublimó, pasando directamente de estado sólido a gas sin dejar charcos de agua, dejando caer la barra en su sitio y cerrando la sala desde dentro.",
+        "palabras":  121,
+        "preguntas":  [
+                          {
+                              "p":  "¿De dónde fue sustraído el inestimable zafiro mencionado en el texto?",
+                              "opciones":  [
+                                               "de un museo en Londres",
+                                               "de la cámara acorazada de un banco suizo",
+                                               "de la mansión de un duque millonario"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué elemento convertía la escena en un misterio de \"habitación hermética\"?",
+                              "opciones":  [
+                                               "no había puertas ni ventanas visibles",
+                                               "la puerta estaba bloqueada desde dentro con una barra de acero",
+                                               "las cámaras de seguridad se borraron solas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué material químico y físico utilizó el ladrón para llevar a cabo su plan?",
+                              "opciones":  [
+                                               "ácido sulfúrico corrosivo",
+                                               "hielo seco o dióxido de carbono sólido",
+                                               "nitrógeno líquido congelante"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué este material fue perfecto para no dejar ninguna pista en el suelo?",
+                              "opciones":  [
+                                               "porque se lo comieron los ratones",
+                                               "porque se sublimó pasando a gas sin dejar charcos de agua",
+                                               "porque el ladrón lo recogió al salir"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  223
+    },
+    {
+        "id":  "223",
+        "titulo":  "El enigma del té helado",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "Dos acaudalados hombres de negocios se reunieron en la terraza de un restaurante en pleno mes de agosto. Ambos pidieron exactamente la misma bebida: té helado servido de la misma jarra de cristal. El señor Smith se bebió su vaso de un solo trago, sediento por el calor abrasador, y se marchó apresuradamente. El señor Jones, en cambio, bebió el suyo a pequeños sorbos durante una larga hora mientras leía el periódico. Al terminar, Jones cayó fulminado al suelo por un letal veneno incoloro, mientras que Smith sobrevivió sin un rasguño. El inspector dedujo brillantemente que el veneno no estaba en el líquido del té, sino congelado en el interior de los cubitos de hielo, que solo tuvieron tiempo de derretirse en el vaso del hombre que bebió despacio.",
+        "palabras":  129,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué consumieron exactamente los dos hombres de negocios en la terraza?",
+                              "opciones":  [
+                                               "café hirviendo con leche",
+                                               "agua con gas y limón",
+                                               "té helado servido de la misma jarra"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué diferencia hubo en la forma de beber de ambos sujetos?",
+                              "opciones":  [
+                                               "uno usó pajita y el otro no",
+                                               "Smith bebió de un trago y Jones a pequeños sorbos durante una hora",
+                                               "los dos bebieron exactamente igual"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué trágico y repentino destino sufrió el señor Jones tras terminar su bebida?",
+                              "opciones":  [
+                                               "salió corriendo asustado",
+                                               "cayó fulminado al suelo por un letal veneno",
+                                               "se quedó ciego de forma temporal"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál fue la brillante deducción del inspector sobre el modus operandi del asesino?",
+                              "opciones":  [
+                                               "el veneno estaba en el borde del vaso de Jones",
+                                               "el veneno estaba congelado en los cubitos de hielo",
+                                               "el veneno fue inyectado en el periódico"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  224
+    },
+    {
+        "id":  "224",
+        "titulo":  "El testamento musical",
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "contenido":  "El eminente criptógrafo y pianista aficionado Arthur Pendelton falleció dejando a sus herederos un testamento inusual: una sencilla partitura musical en blanco y negro sin ninguna letra escrita. Sus hijos, frustrados, pensaron que la demencia había nublado la mente de su padre en sus últimos días. Sin embargo, su sobrina Clara, estudiante de música, se percató de que la partitura utilizaba la notación musical anglosajona, donde las notas musicales se representan con letras (A, B, C, D, E, F, G). Al traducir las notas de la melodía al alfabeto y reordenarlas, Clara descubrió la combinación secreta de diez letras que abría la caja fuerte del despacho de su tío, heredando así la fortuna completa.",
+        "palabras":  114,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué dejó el eminente criptógrafo a su familia como testamento?",
+                              "opciones":  [
+                                               "un mapa del tesoro antiguo",
+                                               "un poema de mil versos",
+                                               "una sencilla partitura musical sin letra"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué pensaron inicialmente los hijos de Arthur sobre el documento?",
+                              "opciones":  [
+                                               "que era un genio incomprendido",
+                                               "que la demencia había nublado la mente de su padre",
+                                               "que la verdadera herencia estaba enterrada"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sistema específico reconoció la sobrina Clara en el documento?",
+                              "opciones":  [
+                                               "el código binario informático",
+                                               "el lenguaje de signos",
+                                               "la notación musical anglosajona con letras"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué logró abrir Clara tras traducir y reordenar el mensaje musical oculto?",
+                              "opciones":  [
+                                               "la puerta del castillo familiar",
+                                               "la caja fuerte del despacho de su tío",
+                                               "el baúl de los recuerdos de su abuela"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  225
+    }
+]

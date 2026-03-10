@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "115",
+        "titulo":  "El espejo de los mundos",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Leo estaba explorando el desván de su nueva casa cuando encontró un espejo ovalado cubierto por una sábana polvorienta. Al limpiar el cristal con la manga de su jersey, no vio su propio reflejo, sino un paisaje asombroso con un cielo de color violeta y árboles cuyas hojas parecían de cristal tintineante. Intrigado, acercó la mano a la superficie y descubrió que el cristal no era sólido, sino que cedía como si fuera la superficie de un estanque. Había descubierto un portal hacia una dimensión desconocida.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde encontró Leo el espejo ovalado?",
+                              "opciones":  [
+                                               "en el sótano",
+                                               "en el salón",
+                                               "en el desván"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué color tenía el cielo del paisaje que vio en el reflejo?",
+                              "opciones":  [
+                                               "azul intenso",
+                                               "violeta",
+                                               "naranja rojizo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A qué sonaban las hojas de los árboles de aquel mundo?",
+                              "opciones":  [
+                                               "a cristal tintineante",
+                                               "a campanas de bronce",
+                                               "a viento aullador"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué textura tenía la superficie del espejo al tocarla?",
+                              "opciones":  [
+                                               "era dura como la piedra",
+                                               "cedía como el agua de un estanque",
+                                               "estaba ardiendo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  116
+    },
+    {
+        "id":  "116",
+        "titulo":  "El grifo de piedra",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "En la entrada del gran Museo de Historia antigua descansaba la estatua de un grifo, una criatura mitológica con cuerpo de león y cabeza y alas de águila. Durante el día, los turistas se hacían fotos apoyados en sus garras de granito gris. Sin embargo, cuando el sol se ocultaba y el vigilante cerraba las puertas, la piedra comenzaba a resquebrajarse suavemente. El grifo sacudía sus alas, cobraba vida y se pasaba la noche entera sobrevolando el tejado del museo para proteger las valiosas reliquias de los ladrones.",
+        "palabras":  88,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué es exactamente un grifo según el texto?",
+                              "opciones":  [
+                                               "un pájaro gigante",
+                                               "una criatura con cuerpo de león y cabeza de águila",
+                                               "un dragón de piedra"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hacían los turistas durante el día con la estatua?",
+                              "opciones":  [
+                                               "la limpiaban",
+                                               "le tiraban monedas",
+                                               "se hacían fotos apoyados en ella"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuándo cobraba vida la criatura mitológica?",
+                              "opciones":  [
+                                               "al amanecer",
+                                               "al mediodía",
+                                               "cuando el sol se ocultaba"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál era la misión nocturna del grifo?",
+                              "opciones":  [
+                                               "asustar al vigilante",
+                                               "buscar comida en la ciudad",
+                                               "proteger las valiosas reliquias del museo"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  117
+    },
+    {
+        "id":  "117",
+        "titulo":  "El bosque de los susurros",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Existe un frondoso bosque en los límites del reino donde los árboles no son plantas comunes, sino antiguos sabios transformados en madera. Si un viajero camina por sus senderos en absoluto silencio, puede escuchar cómo los troncos murmuran secretos del pasado. Una joven elfa llamada Lira acudía allí cada tarde para aprender la historia de sus antepasados. Los árboles, agradecidos por su compañía y su respeto, dejaban caer sobre ella hojas doradas que brillaban en la oscuridad como luciérnagas.",
+        "palabras":  79,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué son en realidad los árboles de este frondoso bosque?",
+                              "opciones":  [
+                                               "antiguos sabios transformados en madera",
+                                               "ilusiones mágicas",
+                                               "espíritus del agua"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué condición debe cumplir el viajero para escuchar a los árboles?",
+                              "opciones":  [
+                                               "cantar una canción",
+                                               "caminar en absoluto silencio",
+                                               "llevar una ofrenda"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué iba la joven elfa Lira al bosque cada tarde?",
+                              "opciones":  [
+                                               "para recoger frutos",
+                                               "para cazar",
+                                               "para aprender la historia de sus antepasados"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo demostraban los árboles su agradecimiento hacia Lira?",
+                              "opciones":  [
+                                               "dándole agua fresca",
+                                               "dejando caer hojas doradas que brillaban",
+                                               "creando un escudo de ramas"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  118
+    },
+    {
+        "id":  "118",
+        "titulo":  "La brújula del deseo",
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Un joven marinero llamado Elian compró una extraña brújula en el mercado de un puerto lejano. El artefacto estaba fabricado con oro envejecido y no tenía los puntos cardinales marcados en su esfera. El vendedor, un anciano de barba blanca, le explicó que la aguja no señalaba el norte magnético, sino el lugar donde se encontraba aquello que el corazón de su dueño más anhelaba. Elian, que llevaba años buscando a su hermana perdida en un naufragio, vio cómo la aguja giraba velozmente hasta apuntar hacia el misterioso Mar de las Nieblas.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué material estaba fabricada la extraña brújula?",
+                              "opciones":  [
+                                               "de plata brillante",
+                                               "de madera tallada",
+                                               "de oro envejecido"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué faltaba en la esfera del artefacto?",
+                              "opciones":  [
+                                               "la aguja principal",
+                                               "los puntos cardinales",
+                                               "el cristal protector"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Hacia dónde apuntaba realmente la aguja mágica?",
+                              "opciones":  [
+                                               "hacia el tesoro más cercano",
+                                               "hacia el norte magnético",
+                                               "hacia lo que más anhelaba el corazón"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿A quién buscaba el joven marinero Elian?",
+                              "opciones":  [
+                                               "a su padre pirata",
+                                               "a su hermana perdida en un naufragio",
+                                               "a un rey desterrado"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  119
+    }
+]

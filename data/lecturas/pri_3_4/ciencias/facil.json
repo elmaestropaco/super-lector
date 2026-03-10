@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "65",
+        "titulo":  "Los estados del agua",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "El agua es una sustancia increíble porque puede presentarse en tres estados diferentes en la naturaleza. Cuando bebemos agua del grifo, está en estado líquido. Si la metemos en el congelador y hace mucho frío, se convierte en hielo duro, que es su estado sólido. Y cuando mamá calienta agua en la olla para hacer sopa, el agua se transforma en vapor invisible, que es su estado gaseoso.",
+        "palabras":  68,
+        "preguntas":  [
+                          {
+                              "p":  "¿En cuántos estados se presenta el agua?",
+                              "opciones":  [
+                                               "uno",
+                                               "dos",
+                                               "tres"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿En qué estado está el agua del grifo?",
+                              "opciones":  [
+                                               "sólido",
+                                               "líquido",
+                                               "gaseoso"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué le pasa al agua en el congelador?",
+                              "opciones":  [
+                                               "se evapora",
+                                               "se convierte en hielo duro",
+                                               "se vuelve de colores"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se llama el agua cuando se transforma en vapor?",
+                              "opciones":  [
+                                               "hielo",
+                                               "estado sólido",
+                                               "estado gaseoso"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  66
+    },
+    {
+        "id":  "66",
+        "titulo":  "Las plantas y el sol",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Las plantas son seres vivos muy especiales porque fabrican su propio alimento. Para hacerlo, necesitan tres cosas muy importantes: la luz brillante del sol, el agua de la lluvia que recogen por las raíces y el aire que respiran por las hojas. Este proceso mágico se llama fotosíntesis. Gracias a este trabajo, las plantas crecen fuertes y nos regalan oxígeno para respirar.",
+        "palabras":  62,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué son especiales las plantas?",
+                              "opciones":  [
+                                               "porque caminan",
+                                               "porque fabrican su propio alimento",
+                                               "porque cantan"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por dónde recogen el agua las plantas?",
+                              "opciones":  [
+                                               "por las hojas",
+                                               "por el tallo",
+                                               "por las raíces"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo se llama el proceso de fabricar su comida?",
+                              "opciones":  [
+                                               "fotosíntesis",
+                                               "alimentación",
+                                               "crecimiento"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué nos regalan las plantas para respirar?",
+                              "opciones":  [
+                                               "dióxido de carbono",
+                                               "oxígeno",
+                                               "agua"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  67
+    },
+    {
+        "id":  "67",
+        "titulo":  "El sistema solar",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Nuestro planeta Tierra viaja por el espacio junto a otros siete planetas. Todos ellos giran alrededor de una estrella gigante y caliente llamada Sol. Júpiter es el planeta más grande de todos y tiene rayas de colores. En cambio, Mercurio es el más pequeño y está tan cerca del Sol que allí hace muchísimo calor. La Tierra es el tercer planeta y es el único que tiene agua líquida y vida.",
+        "palabras":  71,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuántos planetas viajan con la Tierra?",
+                              "opciones":  [
+                                               "siete",
+                                               "ocho",
+                                               "nueve"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Alrededor de qué giran los planetas?",
+                              "opciones":  [
+                                               "de la luna",
+                                               "de una estrella gigante llamada Sol",
+                                               "de Júpiter"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es el planeta más grande?",
+                              "opciones":  [
+                                               "Mercurio",
+                                               "la Tierra",
+                                               "Júpiter"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué hace tanto calor en Mercurio?",
+                              "opciones":  [
+                                               "porque tiene volcanes",
+                                               "porque es el más cercano al Sol",
+                                               "porque es el más pequeño"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  68
+    },
+    {
+        "id":  "68",
+        "titulo":  "Los animales vertebrados",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "contenido":  "Los científicos dividen a los animales en dos grandes grupos. Los vertebrados son aquellos que tienen un esqueleto interno formado por huesos y una columna vertebral. Este esqueleto les sirve para sostener su cuerpo y poder moverse. Los perros, las aves, los peces, las ranas y las serpientes son ejemplos de animales vertebrados. Nosotros, los seres humanos, también pertenecemos a este grupo.",
+        "palabras":  62,
+        "preguntas":  [
+                          {
+                              "p":  "¿En cuántos grandes grupos se dividen los animales?",
+                              "opciones":  [
+                                               "dos",
+                                               "tres",
+                                               "cuatro"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué tienen en su interior los vertebrados?",
+                              "opciones":  [
+                                               "solo músculos",
+                                               "un esqueleto con columna vertebral",
+                                               "mucha agua"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué les sirve el esqueleto?",
+                              "opciones":  [
+                                               "para respirar mejor",
+                                               "para sostener su cuerpo y moverse",
+                                               "para hacer la digestión"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A qué grupo pertenecemos los humanos?",
+                              "opciones":  [
+                                               "a los invertebrados",
+                                               "a los vertebrados",
+                                               "a los insectos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  69
+    }
+]

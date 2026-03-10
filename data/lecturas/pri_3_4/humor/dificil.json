@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "82",
+        "titulo":  "El fantasma con alergia",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "En las ruinas del Castillo de la Sombra habita el fantasma de Sir Teodoro. Su mayor ilusión es asustar a los turistas que visitan las torres los fines de semana arrastrando unas pesadas cadenas de hierro. El gran problema es que Teodoro tiene una terrible alergia al polvo milenario del castillo. Justo cuando va a gritar un espeluznante \"¡Buh!\", suelta un tremendo estornudo que hace temblar las armaduras. En lugar de salir corriendo aterrorizados, los turistas siempre le ofrecen un pañuelo de papel con mucha educación.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué ilusión tiene el fantasma Sir Teodoro?",
+                              "opciones":  [
+                                               "cantar ópera",
+                                               "asustar a los turistas",
+                                               "dormir todo el día"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué problema médico sufre este fantasma?",
+                              "opciones":  [
+                                               "dolor de muelas",
+                                               "alergia al polvo milenario",
+                                               "dolor de cabeza constante"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué ruido interrumpe siempre sus sustos?",
+                              "opciones":  [
+                                               "una risa nerviosa",
+                                               "un tremendo estornudo",
+                                               "un ataque de tos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo reaccionan los turistas al oírlo?",
+                              "opciones":  [
+                                               "gritan asustados",
+                                               "salen corriendo",
+                                               "le ofrecen un pañuelo de papel"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  83
+    },
+    {
+        "id":  "83",
+        "titulo":  "Las vacaciones equivocadas",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "La familia García preparó las maletas con bañadores, crema solar y toallas para pasar quince días en las cálidas playas del sur. En la estación, el padre se distrajo mirando un puesto de revistas y subieron corriendo al tren equivocado en el último segundo. Después de cinco horas de viaje, las puertas se abrieron y una ráfaga de viento helado les congeló la nariz. Habían llegado a un pueblo en la cima de la montaña más alta del país. Pasaron las vacaciones haciendo muñecos de nieve vestidos con bañador de flores.",
+        "palabras":  91,
+        "preguntas":  [
+                          {
+                              "p":  "¿A dónde planeaba viajar la familia García?",
+                              "opciones":  [
+                                               "a la ciudad",
+                                               "a las cálidas playas del sur",
+                                               "al bosque"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué se distrajo el padre en la estación?",
+                              "opciones":  [
+                                               "comprando agua",
+                                               "mirando un puesto de revistas",
+                                               "hablando por teléfono"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué sintieron al abrirse las puertas del tren?",
+                              "opciones":  [
+                                               "calor sofocante",
+                                               "un viento helado",
+                                               "olor a sal marina"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo decoraron a los muñecos de nieve que hicieron?",
+                              "opciones":  [
+                                               "con bufandas rojas",
+                                               "con sombreros de copa",
+                                               "con bañadores de flores"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  84
+    },
+    {
+        "id":  "84",
+        "titulo":  "El ladrón de tartas torpe",
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "Un famoso ladrón de guante blanco intentó robar la tarta nupcial gigante de una boda elegante celebrada en un lujoso hotel. Se coló en la cocina a medianoche caminando de puntillas como un gato sigiloso. Logró cargar el pesado pastel de cinco pisos de chocolate en sus brazos, pero no vio una piel de plátano en el suelo que había tirado el chef. Resbaló y dio tres volteretas en el aire antes de aterrizar de cabeza dentro de la tarta. Cuando llegó la policía, el ladrón parecía un enorme monstruo de nata montada pidiendo ayuda.",
+        "palabras":  95,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué intentaba robar el ladrón del hotel?",
+                              "opciones":  [
+                                               "joyas valiosas",
+                                               "dinero de la caja",
+                                               "una tarta nupcial gigante"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿De qué sabor era el pastel de cinco pisos?",
+                              "opciones":  [
+                                               "de fresa",
+                                               "de chocolate",
+                                               "de vainilla"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Con qué tropezó el ladrón en la cocina?",
+                              "opciones":  [
+                                               "con una silla",
+                                               "con una piel de plátano",
+                                               "con un cubo de agua"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué aspecto tenía cuando llegó la policía a detenerlo?",
+                              "opciones":  [
+                                               "de monstruo de nata montada",
+                                               "de estatua de piedra",
+                                               "estaba limpio y ordenado"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  85
+    }
+]

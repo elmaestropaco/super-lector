@@ -1,0 +1,506 @@
+﻿[
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/ciencias/dificil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/ciencias/facil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/ciencias/medio.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/fantasia/dificil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/fantasia/facil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/fantasia/medio.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/humor/dificil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/humor/facil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/humor/medio.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/misterio/dificil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/misterio/facil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/misterio/medio.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/noticias/dificil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/noticias/facil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/noticias/medio.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/otros/dificil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/otros/facil.json"
+    },
+    {
+        "curso":  "eso_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/eso_1_2/otros/medio.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/ciencias/dificil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/ciencias/facil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "count":  2,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/ciencias/medio.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/fantasia/dificil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/fantasia/facil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/fantasia/medio.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "count":  2,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/humor/dificil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/humor/facil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/humor/medio.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/misterio/dificil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/misterio/facil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "count":  2,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/misterio/medio.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/noticias/dificil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/noticias/facil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/noticias/medio.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "count":  2,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/otros/dificil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/otros/facil.json"
+    },
+    {
+        "curso":  "pri_1_2",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_1_2/otros/medio.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/ciencias/dificil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/ciencias/facil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/ciencias/medio.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/fantasia/dificil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/fantasia/facil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/fantasia/medio.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/humor/dificil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/humor/facil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/humor/medio.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/misterio/dificil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/misterio/facil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/misterio/medio.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/noticias/dificil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/noticias/facil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/noticias/medio.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/otros/dificil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/otros/facil.json"
+    },
+    {
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_3_4/otros/medio.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/ciencias/dificil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/ciencias/facil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/ciencias/medio.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/fantasia/dificil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/fantasia/facil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/fantasia/medio.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/humor/dificil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/humor/facil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/humor/medio.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/misterio/dificil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/misterio/facil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/misterio/medio.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/noticias/dificil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/noticias/facil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/noticias/medio.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "dificil",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/otros/dificil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "count":  4,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/otros/facil.json"
+    },
+    {
+        "curso":  "pri_5_6",
+        "tematica":  "otros",
+        "dificultad":  "medio",
+        "count":  3,
+        "file":  "C:/Users/Paco/Desktop/Apps/Velocidad Lectora/data/lecturas/pri_5_6/otros/medio.json"
+    }
+]

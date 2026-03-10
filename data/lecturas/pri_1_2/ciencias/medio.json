@@ -1,0 +1,98 @@
+﻿[
+    {
+        "id":  "14",
+        "titulo":  "El ciclo del agua",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "El calor del sol hace que el agua de los ríos y mares suba al cielo. Esto se llama evaporación. Arriba, el agua forma las nubes que vemos. Cuando las nubes se llenan mucho, el agua cae en forma de lluvia o nieve y vuelve a los ríos.",
+        "palabras":  48,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué hace subir el agua al cielo?",
+                              "opciones":  [
+                                               "el viento",
+                                               "el frío",
+                                               "el calor del sol"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo se llama cuando el agua sube?",
+                              "opciones":  [
+                                               "lluvia",
+                                               "evaporación",
+                                               "nieve"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué forma el agua cuando está arriba en el cielo?",
+                              "opciones":  [
+                                               "arcoíris",
+                                               "nubes",
+                                               "estrellas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo vuelve a caer el agua a la tierra?",
+                              "opciones":  [
+                                               "en forma de lluvia o nieve",
+                                               "en forma de vapor",
+                                               "en forma de hielo seco"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  15
+    },
+    {
+        "id":  "15",
+        "titulo":  "Los dinosaurios",
+        "curso":  "pri_1_2",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "Los dinosaurios vivieron en la Tierra hace millones de años, mucho antes que los humanos. Algunos eran carnívoros, como el T-Rex, y comían carne. Otros eran herbívoros, como el Diplodocus, y solo comían hojas de los árboles más altos. Hoy en día solo podemos ver sus huesos en los museos.",
+        "palabras":  50,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cuándo vivieron los dinosaurios?",
+                              "opciones":  [
+                                               "hace millones de años",
+                                               "hace cien años",
+                                               "hace poco tiempo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué comían los dinosaurios carnívoros?",
+                              "opciones":  [
+                                               "plantas",
+                                               "carne",
+                                               "insectos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué comía el Diplodocus?",
+                              "opciones":  [
+                                               "carne",
+                                               "hojas de árboles",
+                                               "peces"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde podemos ver hoy sus restos?",
+                              "opciones":  [
+                                               "en el zoológico",
+                                               "en los parques",
+                                               "en los museos"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  16
+    }
+]

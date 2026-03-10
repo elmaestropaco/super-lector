@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "132",
+        "titulo":  "El libro de instrucciones de la vida",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "En el núcleo de casi todas nuestras células se esconde una molécula fascinante llamada ADN, que tiene la forma de una escalera de caracol muy retorcida. El ADN contiene la información genética de cada ser vivo, funcionando como un complejo libro de instrucciones. Define características hereditarias como el color de los ojos, la forma del cabello e incluso la predisposición a ciertas enfermedades. La mitad de este material genético lo heredamos de nuestra madre y la otra mitad de nuestro padre, lo que explica por qué compartimos rasgos físicos con ambos progenitores.",
+        "palabras":  92,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde se esconde la molécula de ADN?",
+                              "opciones":  [
+                                               "en el torrente sanguíneo",
+                                               "en el núcleo de casi todas nuestras células",
+                                               "en la superficie de la piel"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué forma geométrica tiene el ADN?",
+                              "opciones":  [
+                                               "una escalera de caracol muy retorcida",
+                                               "una esfera perfecta",
+                                               "un cubo transparente"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué función principal tiene el ADN en los seres vivos?",
+                              "opciones":  [
+                                               "digerir los alimentos pesados",
+                                               "funcionar como un libro de instrucciones genéticas",
+                                               "transportar el oxígeno a los pulmones"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué compartimos rasgos físicos con nuestros dos padres?",
+                              "opciones":  [
+                                               "porque vivimos en la misma casa",
+                                               "porque heredamos la mitad del material genético de cada uno",
+                                               "porque comemos los mismos alimentos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  133
+    },
+    {
+        "id":  "133",
+        "titulo":  "El delicado equilibrio de la sabana",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "En los vastos ecosistemas de la sabana africana, la supervivencia depende de un equilibrio sumamente frágil. Los depredadores superdotados, como el guepardo, controlan las poblaciones de herbívoros, evitando así que especies como las gacelas se multipliquen en exceso y agoten la vegetación. Si los depredadores desaparecieran debido a la caza furtiva, el número de herbívoros crecería de forma descontrolada. Esto provocaría el sobrepastoreo, la desertificación del terreno y, finalmente, la inanición de los propios herbívoros al quedarse sin pastos suficientes para alimentarse.",
+        "palabras":  82,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué función ecológica cumplen depredadores como el guepardo en la sabana?",
+                              "opciones":  [
+                                               "plantar nuevas semillas",
+                                               "controlar las poblaciones de herbívoros",
+                                               "proteger a las gacelas de los leones"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué pasaría con la vegetación si las gacelas se multiplicaran en exceso?",
+                              "opciones":  [
+                                               "crecería más fuerte y verde",
+                                               "se agotaría rápidamente",
+                                               "se volvería venenosa"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es la principal amenaza humana que menciona el texto para los depredadores?",
+                              "opciones":  [
+                                               "la contaminación del agua",
+                                               "la deforestación",
+                                               "la caza furtiva"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué grave consecuencia final sufrirían los herbívoros si desaparecen los depredadores?",
+                              "opciones":  [
+                                               "aprenderían a cazar",
+                                               "la inanición por falta de pastos",
+                                               "migrarían a las ciudades"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  134
+    },
+    {
+        "id":  "134",
+        "titulo":  "El misterioso cuarto estado de la materia",
+        "curso":  "pri_5_6",
+        "tematica":  "ciencias",
+        "dificultad":  "dificil",
+        "contenido":  "En la escuela solemos aprender que la materia se presenta en tres estados fundamentales: sólido, líquido y gaseoso. Sin embargo, en el universo existe un cuarto estado mucho más abundante llamado plasma. El plasma se forma cuando un gas se somete a temperaturas extremadamente altas, provocando que sus átomos se descompongan y liberen electrones. Las estrellas, incluido nuestro Sol, son gigantescas esferas de plasma ardiente. En la Tierra, podemos observar este cuarto estado de forma natural durante las tormentas eléctricas, concretamente en el resplandor fulgurante de un relámpago que rasga el cielo nocturno.",
+        "palabras":  93,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué aprendemos habitualmente sobre la materia en la escuela?",
+                              "opciones":  [
+                                               "que solo existe el estado sólido",
+                                               "que no tiene masa",
+                                               "que se presenta en tres estados fundamentales"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo se denomina el cuarto estado de la materia mencionado en el texto?",
+                              "opciones":  [
+                                               "plasma",
+                                               "gelatina",
+                                               "antimateria"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Bajo qué condición extrema se forma este cuarto estado?",
+                              "opciones":  [
+                                               "al congelar el agua muy rápido",
+                                               "al someter un gas a temperaturas extremadamente altas",
+                                               "al mezclar dos líquidos tóxicos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué fenómeno natural terrestre es un ejemplo visible de plasma?",
+                              "opciones":  [
+                                               "la erupción de un volcán de lava",
+                                               "el arcoíris después de la lluvia",
+                                               "el resplandor fulgurante de un relámpago"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  135
+    }
+]

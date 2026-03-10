@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "142",
+        "titulo":  "El loro diplomático",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "El ayuntamiento de la ciudad había organizado una reunión internacional extremadamente formal con embajadores de varios países. Todo transcurría bajo un estricto protocolo y un silencio sepulcral, hasta que un loro guacamayo escapado de una pajarería entró volando por el gran ventanal abierto. El ave aterrizó en el micrófono del alcalde y, con una voz estridente y comercial, empezó a gritar: \"¡Oferta en plátanos! ¡Lleve tres y pague dos! ¡Barato, barato!\". Los embajadores, que no hablaban bien el idioma, pensaron que era una extraña bienvenida tradicional y comenzaron a aplaudir entusiasmados.",
+        "palabras":  91,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué tipo de evento se estaba celebrando en el ayuntamiento?",
+                              "opciones":  [
+                                               "un concurso de talentos locales",
+                                               "una reunión internacional extremadamente formal",
+                                               "una asamblea de vecinos enfadados"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué animal interrumpió la ceremonia protocolaria?",
+                              "opciones":  [
+                                               "una paloma mensajera",
+                                               "un gato callejero hambriento",
+                                               "un loro guacamayo escapado"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué frases gritaba el animal por el micrófono del alcalde?",
+                              "opciones":  [
+                                               "insultos a los políticos",
+                                               "ofertas de supermercado sobre plátanos",
+                                               "canciones populares antiguas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué los embajadores comenzaron a aplaudir entusiasmados?",
+                              "opciones":  [
+                                               "porque pensaron que era una bienvenida tradicional",
+                                               "porque les gustaban mucho los pájaros",
+                                               "porque querían comprar plátanos baratos"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  143
+    },
+    {
+        "id":  "143",
+        "titulo":  "El detective de pacotilla",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "El señor Godofredo, tras leer demasiadas novelas de misterio barato, se autoproclamó el investigador privado oficial de su bloque de pisos. Su primer gran caso fue la desaparición de la maceta de geranios de su propia ventana. Trató a todos sus vecinos como sospechosos de alto riesgo, interrogando al cartero con una lámpara en la cara y tomando las huellas dactilares del perro del quinto piso. Tras tres días de intensa búsqueda y mapas con chinchetas, su esposa le recordó amablemente que él mismo había metido la maceta en el salón el martes pasado para que no se congelara por la noche.",
+        "palabras":  102,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué profesión se inventó el señor Godofredo?",
+                              "opciones":  [
+                                               "investigador privado oficial del bloque",
+                                               "abogado defensor de los vecinos",
+                                               "guardia de seguridad nocturno"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cuál fue su primer gran caso a resolver?",
+                              "opciones":  [
+                                               "el robo de un coche de lujo",
+                                               "la desaparición de su maceta de geranios",
+                                               "un asesinato en el ascensor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿A qué animal llegó a tomarle las huellas dactilares?",
+                              "opciones":  [
+                                               "al gato del conserje",
+                                               "al pájaro del vecino",
+                                               "al perro del quinto piso"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Dónde estaba realmente el objeto desaparecido?",
+                              "opciones":  [
+                                               "en la basura del edificio",
+                                               "en el salón de su propia casa",
+                                               "en el balcón de la vecina"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  144
+    },
+    {
+        "id":  "144",
+        "titulo":  "La rebelión de los maniquíes",
+        "curso":  "pri_5_6",
+        "tematica":  "humor",
+        "dificultad":  "dificil",
+        "contenido":  "El director de unos grandes almacenes ordenó vestir a todos los maniquíes de los escaparates con trajes de baño invernales de colores horribles para una promoción que nadie entendía. Una noche, el conserje escuchó un ruido plástico procedente de la primera planta. Al asomarse, juraría haber visto a tres maniquíes intentando quitarse los feos gorros de lana de color mostaza, indignados por su falta de estilo. A la mañana siguiente, el director encontró a todos los muñecos de plástico luciendo elegantes trajes de chaqueta negra que habían cogido de la sección de caballeros. La tienda jamás volvió a vender ropa ridícula.",
+        "palabras":  101,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué ropa llevaban los maniquíes por orden del director?",
+                              "opciones":  [
+                                               "trajes de gala antiguos",
+                                               "ropa deportiva flúor",
+                                               "trajes de baño invernales horribles"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién escuchó un ruido extraño durante la noche?",
+                              "opciones":  [
+                                               "el director de la tienda",
+                                               "el conserje nocturno",
+                                               "un policía de la calle"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué intentaban quitarse los muñecos por falta de estilo?",
+                              "opciones":  [
+                                               "unos zapatos de payaso",
+                                               "unos feos gorros de lana color mostaza",
+                                               "unas gafas de sol gigantes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué ropa aparecieron vistiendo a la mañana siguiente?",
+                              "opciones":  [
+                                               "elegantes trajes de chaqueta negra",
+                                               "pijamas de rayas azules",
+                                               "abrigos de piel sintética"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  145
+    }
+]

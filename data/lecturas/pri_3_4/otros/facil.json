@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "105",
+        "titulo":  "El huerto del colegio",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Este año, los alumnos de tercero han empezado a cuidar un pequeño huerto en el patio. Cada viernes por la tarde, se ponen los guantes y riegan los tomates y las lechugas. La profesora Laura les ha explicado que hace falta mucha paciencia para ver crecer las plantas. Ayer, por fin, recogieron su primer tomate rojo.",
+        "palabras":  56,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué han empezado a cuidar los alumnos?",
+                              "opciones":  [
+                                               "un jardín de flores",
+                                               "un pequeño huerto",
+                                               "un parque de arena"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué día de la semana trabajan allí?",
+                              "opciones":  [
+                                               "los lunes",
+                                               "los miércoles",
+                                               "los viernes"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué verduras están plantando?",
+                              "opciones":  [
+                                               "patatas y zanahorias",
+                                               "tomates y lechugas",
+                                               "cebollas y pimientos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué recogieron ayer por primera vez?",
+                              "opciones":  [
+                                               "una lechuga verde",
+                                               "un tomate rojo",
+                                               "una manzana"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  106
+    },
+    {
+        "id":  "106",
+        "titulo":  "Las palabras mágicas",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Mateo estaba enfadado porque su torre de piezas se había caído al suelo. Su hermano pequeño tropezó sin querer y la derrumbó. Al principio, Mateo gritó mucho, pero luego respiró hondo y entendió que fue un accidente. Su hermano le pidió perdón con un abrazo, y juntos volvieron a construir una torre aún más alta y resistente.",
+        "palabras":  57,
+        "preguntas":  [
+                          {
+                              "p":  "¿Por qué estaba enfadado Mateo?",
+                              "opciones":  [
+                                               "porque perdió un juguete",
+                                               "porque su torre se cayó",
+                                               "porque no quería cenar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién derrumbó la torre?",
+                              "opciones":  [
+                                               "su hermano pequeño",
+                                               "su perro",
+                                               "un golpe de viento"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué hizo Mateo después de gritar?",
+                              "opciones":  [
+                                               "se fue a dormir",
+                                               "respiró hondo y entendió el accidente",
+                                               "rompió otras piezas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo le pidió perdón su hermano?",
+                              "opciones":  [
+                                               "dándole un caramelo",
+                                               "con un dibujo",
+                                               "con un abrazo"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  107
+    },
+    {
+        "id":  "107",
+        "titulo":  "Normas en el autobús",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Mañana nos vamos de excursión al museo de ciencias. El conductor del autobús nos ha recordado tres normas muy importantes para viajar seguros. La primera es llevar siempre abrochado el cinturón de seguridad. La segunda es no levantarse del asiento mientras el motor está en marcha. Y la tercera es hablar bajito para no distraerle.",
+        "palabras":  55,
+        "preguntas":  [
+                          {
+                              "p":  "¿A dónde van de excursión?",
+                              "opciones":  [
+                                               "al zoológico",
+                                               "al museo de ciencias",
+                                               "al cine"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuántas normas les recordó el conductor?",
+                              "opciones":  [
+                                               "dos",
+                                               "tres",
+                                               "cuatro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué deben llevar siempre abrochado?",
+                              "opciones":  [
+                                               "el abrigo",
+                                               "la mochila",
+                                               "el cinturón de seguridad"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Por qué tienen que hablar bajito?",
+                              "opciones":  [
+                                               "para no despertar a los demás",
+                                               "para no distraer al conductor",
+                                               "porque les duele la garganta"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  108
+    },
+    {
+        "id":  "108",
+        "titulo":  "Un compañero de lejos",
+        "curso":  "pri_3_4",
+        "tematica":  "otros",
+        "dificultad":  "facil",
+        "contenido":  "Hoy ha llegado un niño nuevo a nuestra clase. Se llama Amir y viene de un país diferente. Al principio, estaba un poco tímido en el recreo y se sentó solo en un banco. Lucía y yo nos acercamos para invitarle a jugar al pilla-pilla. Amir sonrió muchísimo y nos enseñó algunas palabras en su idioma.",
+        "palabras":  56,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama el niño nuevo?",
+                              "opciones":  [
+                                               "Pablo",
+                                               "Amir",
+                                               "Carlos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde se sentó al principio del recreo?",
+                              "opciones":  [
+                                               "en un banco solo",
+                                               "en los columpios",
+                                               "en el suelo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A qué juego le invitaron Lucía y el narrador?",
+                              "opciones":  [
+                                               "al escondite",
+                                               "al fútbol",
+                                               "al pilla-pilla"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué les enseñó Amir?",
+                              "opciones":  [
+                                               "unos trucos de magia",
+                                               "palabras en su idioma",
+                                               "un baile nuevo"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  109
+    }
+]

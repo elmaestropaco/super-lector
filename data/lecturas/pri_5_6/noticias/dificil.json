@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "152",
+        "titulo":  "Piel artificial en 3D",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "Un grupo de bioingenieros de una prestigiosa universidad ha logrado un avance médico revolucionario al crear piel humana artificial utilizando impresoras 3D de última generación. Esta bio-tinta está compuesta por células de donantes y proteínas naturales que se imprimen capa a capa con precisión milimétrica. El tejido resultante es capaz de regenerar heridas graves y quemaduras severas en un tiempo récord, reduciendo drásticamente las infecciones hospitalarias. Este ensayo clínico pionero podría cambiar para siempre el futuro de la cirugía reconstructiva.",
+        "palabras":  80,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué avance revolucionario han logrado los bioingenieros?",
+                              "opciones":  [
+                                               "crear huesos de titanio",
+                                               "crear piel humana con impresoras 3D",
+                                               "inventar una vacuna"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué elementos está compuesta la bio-tinta que utilizan?",
+                              "opciones":  [
+                                               "de plásticos y metales",
+                                               "de células de donantes y proteínas naturales",
+                                               "de agua salada"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuál es el principal beneficio de aplicar este nuevo tejido?",
+                              "opciones":  [
+                                               "cambia el color de la piel",
+                                               "regenera heridas graves y quemaduras severas",
+                                               "previene la caída del cabello"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué problema hospitalario se reduce drásticamente con este avance?",
+                              "opciones":  [
+                                               "las infecciones graves",
+                                               "las listas de espera",
+                                               "el coste de los medicamentos"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  153
+    },
+    {
+        "id":  "153",
+        "titulo":  "El iceberg gigante se fragmenta",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "Los satélites meteorológicos de la agencia espacial han confirmado que el A-76, considerado hasta ahora el iceberg más extenso del mundo, ha comenzado a fracturarse en tres grandes bloques mientras navega a la deriva por el océano Antártico. Este coloso de hielo, que tiene una superficie superior a la de la isla de Mallorca, se desprendió de la plataforma de hielo de Roenne hace tres años. Aunque el deshielo de estos icebergs flotantes no eleva directamente el nivel del mar, los oceanógrafos advierten que la alteración de las corrientes marinas afectaría a las ballenas.",
+        "palabras":  94,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué nombre recibe el iceberg mencionado en el artículo?",
+                              "opciones":  [
+                                               "B-52",
+                                               "A-76",
+                                               "Titanic"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué tamaño comparativo tiene este bloque de hielo a la deriva?",
+                              "opciones":  [
+                                               "como un estadio",
+                                               "superior a la isla de Mallorca",
+                                               "como el continente europeo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué el derretimiento de este iceberg no eleva directamente el mar?",
+                              "opciones":  [
+                                               "se evapora al instante",
+                                               "el agua está muy fría",
+                                               "porque ya es hielo que flota"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué especie animal podría verse afectada por la alteración del mar?",
+                              "opciones":  [
+                                               "los osos polares",
+                                               "las ballenas",
+                                               "los pingüinos emperador"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  154
+    },
+    {
+        "id":  "154",
+        "titulo":  "El auge de la moda circular",
+        "curso":  "pri_5_6",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "La industria textil, tradicionalmente conocida por ser una de las más contaminantes del planeta, está experimentando una transformación radical gracias a la economía circular. Varias multinacionales han anunciado que para finales de la década fabricarán sus prendas exclusivamente a partir de tejidos reciclados procedentes de ropa vieja y plásticos rescatados del océano. Este cambio de paradigma busca abandonar el dañino modelo de \"usar y tirar\", promoviendo la durabilidad de las prendas y reduciendo drásticamente el consumo masivo de agua y pesticidas en los cultivos de algodón.",
+        "palabras":  86,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se considera tradicionalmente a la industria textil?",
+                              "opciones":  [
+                                               "como la más solidaria",
+                                               "como una de las más contaminantes",
+                                               "como pionera espacial"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué origen tendrán los tejidos de estas marcas en la próxima década?",
+                              "opciones":  [
+                                               "seda natural",
+                                               "algodón tradicional",
+                                               "ropa vieja y plásticos rescatados"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué dañino modelo de consumo busca abandonar la moda circular?",
+                              "opciones":  [
+                                               "el de precios altos",
+                                               "el de ropa a medida",
+                                               "el modelo de usar y tirar"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué cultivo requiere un enorme consumo de agua y pesticidas?",
+                              "opciones":  [
+                                               "el lino",
+                                               "el algodón",
+                                               "la lana"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  155
+    }
+]

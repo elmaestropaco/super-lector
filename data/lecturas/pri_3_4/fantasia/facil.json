@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "55",
+        "titulo":  "El dragón de cristal",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "En las Montañas Heladas vive un dragón diferente. Sus escamas no son de fuego, sino de cristal transparente. Cuando sale a volar por la mañana, los rayos del sol atraviesan su cuerpo y proyectan arcoíris sobre la nieve. Se alimenta de nubes de algodón y bebe agua dulce de los glaciares.",
+        "palabras":  51,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde vive el dragón?",
+                              "opciones":  [
+                                               "en un volcán",
+                                               "en las Montañas Heladas",
+                                               "en el bosque oscuro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué están hechas sus escamas?",
+                              "opciones":  [
+                                               "de fuego",
+                                               "de hielo",
+                                               "de cristal transparente"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué proyecta cuando le da el sol?",
+                              "opciones":  [
+                                               "sombras oscuras",
+                                               "arcoíris",
+                                               "rayos láser"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué se alimenta principalmente?",
+                              "opciones":  [
+                                               "de ovejas",
+                                               "de nubes de algodón",
+                                               "de peces de río"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  56
+    },
+    {
+        "id":  "56",
+        "titulo":  "La pócima menguante",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "La aprendiz de bruja, Martina, se equivocó al leer su antiguo libro de hechizos. En lugar de hacer una pócima para volar, preparó una mezcla de color morado que encogía las cosas. Por accidente, derramó una gota sobre su escoba y esta se volvió del tamaño de un bolígrafo. ¡Ahora tiene que barrer el suelo con una escoba diminuta!",
+        "palabras":  59,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama la aprendiz de bruja?",
+                              "opciones":  [
+                                               "Martina",
+                                               "Margarita",
+                                               "Matilda"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿De qué color era la mezcla que preparó?",
+                              "opciones":  [
+                                               "verde brillante",
+                                               "naranja",
+                                               "color morado"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué efecto tenía realmente la pócima?",
+                              "opciones":  [
+                                               "hacía volar",
+                                               "encogía las cosas",
+                                               "hacía invisible"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué tamaño se quedó la escoba?",
+                              "opciones":  [
+                                               "como un árbol",
+                                               "como un bolígrafo",
+                                               "como una aguja"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  57
+    },
+    {
+        "id":  "57",
+        "titulo":  "El guardián del bosque",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "En el centro del bosque milenario hay un fresno gigante que tiene ojos de corteza y boca. Es el Guardián. Su trabajo es vigilar que nadie ensucie el río ni moleste a las crías de los animales. Si alguien tira basura, el Guardián mueve sus pesadas ramas y crea un viento huracanado que expulsa a los intrusos del lugar.",
+        "palabras":  59,
+        "preguntas":  [
+                          {
+                              "p":  "¿Quién es el Guardián del bosque?",
+                              "opciones":  [
+                                               "un duende viejo",
+                                               "un fresno gigante",
+                                               "un oso pardo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué rasgos especiales tiene el árbol?",
+                              "opciones":  [
+                                               "alas y plumas",
+                                               "frutos de oro",
+                                               "ojos y boca"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál es la misión principal del Guardián?",
+                              "opciones":  [
+                                               "que llueva mucho",
+                                               "que nadie ensucie el río",
+                                               "que crezcan las flores"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hace para expulsar a los intrusos?",
+                              "opciones":  [
+                                               "crea un viento huracanado",
+                                               "lanza piedras enormes",
+                                               "se pone a gritar"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  58
+    },
+    {
+        "id":  "58",
+        "titulo":  "Las zapatillas saltarinas",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "facil",
+        "contenido":  "Lucas compró unas zapatillas rojas en una misteriosa tienda de antigüedades. Cuando se las puso y dio un salto, se elevó hasta el tejado de su casa. Las zapatillas tenían magia antigua escondida en sus gruesos cordones. Ahora Lucas no camina hacia el colegio, sino que llega dando brincos gigantes por encima de los semáforos y los árboles.",
+        "palabras":  58,
+        "preguntas":  [
+                          {
+                              "p":  "¿De qué color eran las zapatillas mágicas?",
+                              "opciones":  [
+                                               "rojas",
+                                               "azules",
+                                               "negras"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Dónde compró Lucas el calzado?",
+                              "opciones":  [
+                                               "en un centro comercial",
+                                               "en una tienda de antigüedades",
+                                               "en el mercado"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde residía la magia de las zapatillas?",
+                              "opciones":  [
+                                               "en las suelas de goma",
+                                               "en las plantillas",
+                                               "en los cordones"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo se desplaza ahora Lucas hacia el colegio?",
+                              "opciones":  [
+                                               "volando en monopatín",
+                                               "corriendo muy rápido",
+                                               "dando brincos gigantes"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  59
+    }
+]

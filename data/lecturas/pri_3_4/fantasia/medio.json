@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "59",
+        "titulo":  "El reloj que paraba el tiempo",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "El abuelo de Hugo le regaló un antiguo reloj de bolsillo plateado. Le advirtió seriamente que nunca tocara el botón lateral. Un día, Hugo lo pulsó por pura curiosidad. De repente, los gorriones se quedaron congelados en el cielo y el agua de la fuente dejó de caer, suspendida en el aire. Hugo era el único que podía moverse. Asustado, volvió a apretar el botón de inmediato y el mundo volvió a la normalidad.",
+        "palabras":  74,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué objeto le regaló su abuelo a Hugo?",
+                              "opciones":  [
+                                               "un reloj de pared",
+                                               "un reloj de bolsillo plateado",
+                                               "una brújula dorada"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué botón tenía prohibido tocar?",
+                              "opciones":  [
+                                               "el botón rojo central",
+                                               "el botón superior",
+                                               "el botón lateral"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le ocurrió al agua de la fuente pública?",
+                              "opciones":  [
+                                               "empezó a hervir",
+                                               "dejó de caer suspendida en el aire",
+                                               "cambió de color a verde"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo logró Hugo solucionar el problema?",
+                              "opciones":  [
+                                               "escondiendo el reloj en un cajón",
+                                               "llamando a su abuelo",
+                                               "volviendo a apretar el botón"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  60
+    },
+    {
+        "id":  "60",
+        "titulo":  "La isla de las nubes",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "Los viejos marineros cuentan leyendas sobre una isla flotante en medio del vasto océano. Dicen que allí es donde viajan a descansar las nubes después de provocar una gran tormenta. La isla está gobernada por el Rey Viento, un gigante con barba de pura niebla que organiza a las nubes de algodón para enviarlas a llover a los desiertos más secos del planeta.",
+        "palabras":  63,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde afirman las leyendas que está la isla?",
+                              "opciones":  [
+                                               "en la estratosfera",
+                                               "en medio del vasto océano",
+                                               "sobre la cumbre de un volcán"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Para qué van las nubes a esa isla flotante?",
+                              "opciones":  [
+                                               "para chocar entre ellas",
+                                               "para convertirse en nieve",
+                                               "para descansar tras una tormenta"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Quién es el soberano que gobierna la isla?",
+                              "opciones":  [
+                                               "la Reina Lluvia",
+                                               "el Rey Viento",
+                                               "el Rey Sol"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué está hecha la barba del gigante?",
+                              "opciones":  [
+                                               "de hielo",
+                                               "de agua salada",
+                                               "de pura niebla"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  61
+    },
+    {
+        "id":  "61",
+        "titulo":  "El traductor de animales",
+        "curso":  "pri_3_4",
+        "tematica":  "fantasia",
+        "dificultad":  "medio",
+        "contenido":  "La ingeniosa profesora de ciencias inventó un aparato con forma de auriculares grandes. Al ponérselos en las orejas, podía comprender perfectamente los ladridos de los perros y el canto de los pájaros. Así descubrió que los gorriones del patio del colegio no cantaban por alegría, sino que se avisaban unos a otros del lugar exacto donde habían caído las migas del recreo.",
+        "palabras":  62,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué apariencia tenía el invento de la profesora?",
+                              "opciones":  [
+                                               "de gafas mágicas",
+                                               "de auriculares grandes",
+                                               "de micrófono oculto"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué asombrosa habilidad otorgaba el aparato?",
+                              "opciones":  [
+                                               "volar como un pájaro",
+                                               "ver a gran distancia",
+                                               "entender a los animales"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué especie animal ayudó a hacer el primer descubrimiento?",
+                              "opciones":  [
+                                               "los perros del vecindario",
+                                               "los gorriones del colegio",
+                                               "los gatos callejeros"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué hablaban realmente los pájaros en el patio?",
+                              "opciones":  [
+                                               "de la lluvia inminente",
+                                               "del lugar donde había migas",
+                                               "de la llegada de los gatos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  62
+    }
+]

@@ -1,0 +1,194 @@
+﻿[
+    {
+        "id":  "19",
+        "titulo":  "El mono con gafas",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "El mono Lolo encontró unas gafas en el suelo del zoo. Se las puso y empezó a caminar muy recto. Los otros monos se reían mucho. Lolo pensaba que era un señor muy listo, ¡pero se chocó contra un árbol porque no veía nada!",
+        "palabras":  44,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué encontró el mono Lolo?",
+                              "opciones":  [
+                                               "un plátano",
+                                               "unas gafas",
+                                               "un sombrero"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Dónde encontró las gafas?",
+                              "opciones":  [
+                                               "en el suelo del zoo",
+                                               "en un árbol",
+                                               "en su cama"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué hacían los otros monos?",
+                              "opciones":  [
+                                               "llorar",
+                                               "dormir",
+                                               "reírse"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Contra qué se chocó Lolo?",
+                              "opciones":  [
+                                               "contra un árbol",
+                                               "contra un muro",
+                                               "contra otro mono"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  20
+    },
+    {
+        "id":  "20",
+        "titulo":  "El pingüino friolero",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "Pipo es un pingüino muy raro. ¡No le gusta el frío! Mientras sus amigos nadan en el hielo, Pipo se pone un gorro de lana y una bufanda. Un día intentó hacer una fogata, pero el hielo se derritió y se mojó el culete.",
+        "palabras":  44,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué no le gusta a Pipo?",
+                              "opciones":  [
+                                               "el calor",
+                                               "el frío",
+                                               "pescar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué se pone Pipo?",
+                              "opciones":  [
+                                               "un abrigo de piel",
+                                               "un gorro y una bufanda",
+                                               "unos guantes"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué intentó hacer un día?",
+                              "opciones":  [
+                                               "un muñeco de nieve",
+                                               "una fogata",
+                                               "un pastel"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué se mojó Pipo?",
+                              "opciones":  [
+                                               "las patas",
+                                               "las alas",
+                                               "el culete"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  21
+    },
+    {
+        "id":  "21",
+        "titulo":  "La vaca que canta",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "La vaca Paca no hace \"mu\" como las demás. Paca prefiere cantar. Cuando el granjero enciende la radio, Paca baila y hace \"mu, mu, mu\" al ritmo de la música. Las gallinas le hacen los coros con sus \"cocorocó\".",
+        "palabras":  39,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué hace la vaca Paca?",
+                              "opciones":  [
+                                               "dormir",
+                                               "cantar",
+                                               "comer"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuándo baila Paca?",
+                              "opciones":  [
+                                               "cuando sale el sol",
+                                               "cuando llueve",
+                                               "cuando el granjero enciende la radio"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿A qué ritmo hace \"mu, mu, mu\"?",
+                              "opciones":  [
+                                               "al ritmo de la música",
+                                               "al ritmo del viento",
+                                               "al ritmo del tractor"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Quién le hace los coros?",
+                              "opciones":  [
+                                               "los cerdos",
+                                               "los caballos",
+                                               "las gallinas"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  22
+    },
+    {
+        "id":  "22",
+        "titulo":  "El gato asustadizo",
+        "curso":  "pri_1_2",
+        "tematica":  "humor",
+        "dificultad":  "facil",
+        "contenido":  "El gato Miau es muy grande pero muy cobarde. Un día vio un ratón pequeñito comiendo queso. Miau dio un salto gigante, se subió a la lámpara y no quería bajar. ¡El ratón tuvo que traerle una escalera para ayudarle!",
+        "palabras":  40,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo es el gato Miau?",
+                              "opciones":  [
+                                               "valiente",
+                                               "cobarde",
+                                               "listo"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué estaba haciendo el ratón?",
+                              "opciones":  [
+                                               "comiendo queso",
+                                               "durmiendo",
+                                               "corriendo"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿A dónde se subió el gato?",
+                              "opciones":  [
+                                               "al sofá",
+                                               "a la mesa",
+                                               "a la lámpara"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué le trajo el ratón para ayudarle?",
+                              "opciones":  [
+                                               "una cuerda",
+                                               "una escalera",
+                                               "un cojín"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  23
+    }
+]

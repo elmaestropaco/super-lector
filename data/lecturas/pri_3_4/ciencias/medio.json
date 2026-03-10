@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "69",
+        "titulo":  "La fuerza de la gravedad",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "¿Te has preguntado alguna vez por qué las cosas caen al suelo en lugar de flotar en el aire? Esto sucede por una fuerza invisible llamada gravedad. La Tierra actúa como un imán gigante que atrae hacia su centro a todos los objetos y seres vivos. Gracias a la gravedad, nosotros podemos caminar tranquilamente por la calle sin salir volando hacia el espacio exterior cada vez que damos un salto.",
+        "palabras":  70,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué hace que las cosas caigan al suelo?",
+                              "opciones":  [
+                                               "el viento",
+                                               "la fuerza de la gravedad",
+                                               "el peso del aire"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo actúa nuestro planeta Tierra?",
+                              "opciones":  [
+                                               "como un globo",
+                                               "como un imán gigante",
+                                               "como una peonza"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Hacia dónde atrae la Tierra a los objetos?",
+                              "opciones":  [
+                                               "hacia las nubes",
+                                               "hacia el océano",
+                                               "hacia su centro"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué nos pasaría si no hubiera gravedad al dar un salto?",
+                              "opciones":  [
+                                               "caeríamos más rápido",
+                                               "saldríamos volando hacia el espacio",
+                                               "nos haríamos invisibles"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  70
+    },
+    {
+        "id":  "70",
+        "titulo":  "El ciclo de las mariposas",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "La metamorfosis es el asombroso cambio que sufren algunos insectos. Todo empieza cuando una pequeña oruga sale de un huevo y comienza a comer hojas sin parar. Cuando crece lo suficiente, se envuelve en una capa protectora llamada crisálida o capullo. Allí dentro, su cuerpo se transforma por completo. Después de varias semanas, la crisálida se rompe y sale una hermosa mariposa con alas de colores lista para volar.",
+        "palabras":  69,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se llama el cambio que sufren estos insectos?",
+                              "opciones":  [
+                                               "fotosíntesis",
+                                               "metamorfosis",
+                                               "evaporación"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hace la oruga nada más salir del huevo?",
+                              "opciones":  [
+                                               "volar",
+                                               "dormir",
+                                               "comer hojas sin parar"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo se llama la capa protectora donde se envuelve?",
+                              "opciones":  [
+                                               "crisálida o capullo",
+                                               "nido de seda",
+                                               "cáscara dura"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué sale del capullo al final del proceso?",
+                              "opciones":  [
+                                               "otra oruga",
+                                               "un escarabajo",
+                                               "una hermosa mariposa"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  71
+    },
+    {
+        "id":  "71",
+        "titulo":  "Los volcanes dormidos",
+        "curso":  "pri_3_4",
+        "tematica":  "ciencias",
+        "dificultad":  "medio",
+        "contenido":  "Un volcán es una grieta en la corteza de la Tierra por donde sale magma, que es roca fundida muy caliente del interior del planeta. Cuando el magma sale al exterior, se le llama lava. Sin embargo, no todos los volcanes están echando fuego siempre. Muchos de ellos son volcanes dormidos, lo que significa que llevan cientos de años sin hacer erupción, aunque los científicos los vigilan porque podrían despertar en el futuro.",
+        "palabras":  73,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué es el magma?",
+                              "opciones":  [
+                                               "agua hirviendo",
+                                               "roca fundida del interior del planeta",
+                                               "ceniza fría"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se llama el magma cuando sale al exterior?",
+                              "opciones":  [
+                                               "lava",
+                                               "humo negro",
+                                               "piedra pómez"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué es un volcán dormido?",
+                              "opciones":  [
+                                               "un volcán pequeño",
+                                               "uno que lleva cientos de años sin hacer erupción",
+                                               "uno que está bajo el mar"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué los científicos vigilan a estos volcanes?",
+                              "opciones":  [
+                                               "para limpiarlos",
+                                               "porque podrían despertar en el futuro",
+                                               "para sacar la lava"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  72
+    }
+]

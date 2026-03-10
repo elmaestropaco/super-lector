@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "99",
+        "titulo":  "La habitación cerrada",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "Durante la tormenta, la puerta de la antigua biblioteca se cerró de golpe con un estruendo. Los niños intentaron abrirla desde el pasillo, pero estaba bloqueada por dentro y no había nadie en la habitación. Mirando por el cerrojo de la cerradura, descubrieron el enigma. El viento que entraba por la ventana rota había empujado un pesado diccionario de latín, cayendo justo delante de la puerta.",
+        "palabras":  66,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué clima hacía mientras ocurrió el misterio?",
+                              "opciones":  [
+                                               "hacía mucho sol",
+                                               "había una tormenta",
+                                               "nevaba copiosamente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué intentaban abrir los niños?",
+                              "opciones":  [
+                                               "la puerta de la biblioteca",
+                                               "un cofre de madera",
+                                               "una ventana oxidada"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Por dónde miraron para resolver el enigma?",
+                              "opciones":  [
+                                               "por debajo de la puerta",
+                                               "por el cristal roto",
+                                               "por el cerrojo de la cerradura"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué objeto bloqueaba la puerta por dentro?",
+                              "opciones":  [
+                                               "una silla antigua",
+                                               "un diccionario de latín",
+                                               "un trozo de mármol"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  100
+    },
+    {
+        "id":  "100",
+        "titulo":  "El mapa del pirata cojo",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "En el desván de su bisabuelo, Leo encontró una botella polvorienta que contenía un pergamino enrollado. El mapa mostraba la costa del pueblo y tenía un acertijo escrito con tinta descolorida: \"Camina diez pasos desde la roca con forma de tortuga hacia el este\". Leo esperó a que bajara la marea, contó los pasos exactos y, al cavar en la arena húmeda, halló una caja de madera llena de antiguas monedas de cobre.",
+        "palabras":  73,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde encontró Leo la botella polvorienta?",
+                              "opciones":  [
+                                               "en una cueva de la playa",
+                                               "en el desván de su bisabuelo",
+                                               "en un anticuario"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué forma peculiar tenía la roca del acertijo?",
+                              "opciones":  [
+                                               "forma de calavera",
+                                               "forma de águila",
+                                               "forma de tortuga"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Hacia qué punto cardinal debía caminar?",
+                              "opciones":  [
+                                               "hacia el norte",
+                                               "hacia el este",
+                                               "hacia el sur"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué tesoro había dentro de la caja de madera?",
+                              "opciones":  [
+                                               "joyas preciosas",
+                                               "antiguas monedas de cobre",
+                                               "un compás de oro"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  101
+    },
+    {
+        "id":  "101",
+        "titulo":  "Sombras en el museo",
+        "curso":  "pri_3_4",
+        "tematica":  "misterio",
+        "dificultad":  "medio",
+        "contenido":  "El nuevo vigilante nocturno del museo de historia estaba aterrado. Afirmaba que, pasadas las doce de la noche, una de las armaduras medievales de la sala principal cobraba vida y se paseaba por los pasillos haciendo ruidos metálicos. La directora del museo revisó las cámaras de seguridad al día siguiente. No era una armadura embrujada, sino un nuevo robot de limpieza automático que chocaba torpemente contra las vitrinas de metal.",
+        "palabras":  70,
+        "preguntas":  [
+                          {
+                              "p":  "¿Dónde trabajaba el vigilante nocturno aterrado?",
+                              "opciones":  [
+                                               "en un hospital antiguo",
+                                               "en un museo de historia",
+                                               "en un castillo en ruinas"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué objeto creía que cobraba vida por la noche?",
+                              "opciones":  [
+                                               "una momia egipcia",
+                                               "una armadura medieval",
+                                               "un cuadro famoso"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Quién revisó las cámaras de seguridad para investigar?",
+                              "opciones":  [
+                                               "la policía local",
+                                               "el vigilante de día",
+                                               "la directora del museo"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuál era la verdadera causa de los ruidos metálicos?",
+                              "opciones":  [
+                                               "un robot de limpieza",
+                                               "unos ladrones expertos",
+                                               "el viento en las ventanas"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  102
+    }
+]

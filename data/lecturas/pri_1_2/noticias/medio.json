@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "31",
+        "titulo":  "La nueva biblioteca",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Ayer se inauguró la nueva biblioteca municipal en el centro del pueblo. Tiene tres plantas llenas de cuentos, cómics y enciclopedias. Además, en la primera planta hay una zona con cojines de colores donde los niños pueden tumbarse a leer. La entrada es gratis para todos.",
+        "palabras":  46,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué se ha inaugurado ayer?",
+                              "opciones":  [
+                                               "un hospital",
+                                               "una biblioteca",
+                                               "un colegio"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cuántas plantas tiene?",
+                              "opciones":  [
+                                               "dos",
+                                               "tres",
+                                               "cuatro"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué hay en la primera planta?",
+                              "opciones":  [
+                                               "una piscina",
+                                               "mesas grandes",
+                                               "cojines de colores"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cuánto cuesta la entrada?",
+                              "opciones":  [
+                                               "un euro",
+                                               "nada, es gratis",
+                                               "dos euros"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  32
+    },
+    {
+        "id":  "32",
+        "titulo":  "Un cometa brillante",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "Los astrónomos han descubierto un nuevo cometa en el cielo nocturno. Se llama Cometa Luz y tiene una cola larga y brillante que parece de purpurina. Podrá verse con telescopio durante toda esta semana antes de que viaje muy lejos hacia otras estrellas.",
+        "palabras":  43,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué han descubierto los astrónomos?",
+                              "opciones":  [
+                                               "un planeta",
+                                               "un cometa",
+                                               "un satélite"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Cómo se llama el cometa?",
+                              "opciones":  [
+                                               "Cometa Luz",
+                                               "Estrella Fugaz",
+                                               "Rayo veloz"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿De qué parece estar hecha su cola?",
+                              "opciones":  [
+                                               "de fuego",
+                                               "de agua",
+                                               "de purpurina"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Con qué se podrá ver el cometa?",
+                              "opciones":  [
+                                               "con gafas de sol",
+                                               "con lupa",
+                                               "con telescopio"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  33
+    },
+    {
+        "id":  "33",
+        "titulo":  "La carrera infantil",
+        "curso":  "pri_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "medio",
+        "contenido":  "El domingo pasado se celebró una gran carrera para niños en el parque de la ciudad. Más de cien corredores participaron con sus camisetas rojas. Al llegar a la meta, todos recibieron una botella de agua fresca y una manzana para reponer fuerzas. El ganador fue un niño llamado Lucas.",
+        "palabras":  50,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué se celebró el domingo pasado?",
+                              "opciones":  [
+                                               "un partido de fútbol",
+                                               "una carrera infantil",
+                                               "un torneo de tenis"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué color eran las camisetas?",
+                              "opciones":  [
+                                               "azules",
+                                               "verdes",
+                                               "rojas"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué les dieron al llegar a la meta?",
+                              "opciones":  [
+                                               "agua y una manzana",
+                                               "un zumo y galletas",
+                                               "un refresco"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Cómo se llamaba el ganador?",
+                              "opciones":  [
+                                               "Lucas",
+                                               "Martín",
+                                               "Hugo"
+                                           ],
+                              "correcta":  0
+                          }
+                      ],
+        "source_row":  34
+    }
+]

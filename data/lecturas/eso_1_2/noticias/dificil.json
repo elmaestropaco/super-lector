@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "212",
+        "titulo":  "La novela de la máquina",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "Un sofisticado algoritmo de inteligencia artificial generativa ha sido formalmente nominado a un prestigioso premio literario nacional tras escribir una novela corta de ciencia ficción de forma completamente autónoma, partiendo únicamente de un par de frases de inicio. Mientras los programadores responsables celebran el hito tecnológico como un triunfo histórico del aprendizaje automático, el sindicato de escritores ha levantado la voz de alarma, exigiendo una regulación ética estricta que distinga legalmente la creatividad genuina humana del mero procesamiento estadístico de datos.",
+        "palabras":  81,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué logro inusual ha conseguido este sofisticado algoritmo informático?",
+                              "opciones":  [
+                                               "ganar un campeonato de ajedrez",
+                                               "ser nominado a un premio literario por escribir una novela",
+                                               "traducir un libro en tiempo récord"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿De qué material inicial partió la máquina para crear toda la historia?",
+                              "opciones":  [
+                                               "de un libro de historia antigua",
+                                               "de un resumen completo",
+                                               "únicamente de un par de frases de inicio"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Cómo interpretan los programadores este evento sin precedentes?",
+                              "opciones":  [
+                                               "como un fracaso del sistema",
+                                               "como un triunfo histórico del aprendizaje automático",
+                                               "como un problema técnico menor"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Por qué el sindicato de escritores exige una regulación ética estricta?",
+                              "opciones":  [
+                                               "para ganar más dinero con las ventas",
+                                               "para que los ordenadores no se averíen",
+                                               "para distinguir la creatividad humana del procesamiento de datos"
+                                           ],
+                              "correcta":  2
+                          }
+                      ],
+        "source_row":  213
+    },
+    {
+        "id":  "213",
+        "titulo":  "La muralla contra el desierto",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "El ambicioso proyecto transnacional conocido como la Gran Muralla Verde pretende frenar el inexorable y devastador avance del desierto del Sahara mediante la plantación comunitaria de una franja forestal ininterrumpida de ocho mil kilómetros de largo que cruzará África de este a oeste. Más allá de sus evidentes beneficios ecológicos para restaurar los suelos degradados por la sequía, la iniciativa busca desesperadamente generar empleo local y prevenir las migraciones forzosas causadas por la extrema pobreza y la severa falta de recursos agrícolas en la castigada región del Sahel.",
+        "palabras":  88,
+        "preguntas":  [
+                          {
+                              "p":  "¿Qué es físicamente el proyecto de la Gran Muralla Verde africana?",
+                              "opciones":  [
+                                               "un muro de piedra y hormigón armado",
+                                               "una franja forestal ininterrumpida de ocho mil kilómetros",
+                                               "un canal de agua que cruza el continente"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué fenómeno natural devastador intenta detener principalmente esta iniciativa?",
+                              "opciones":  [
+                                               "las inundaciones monzónicas",
+                                               "el avance de los glaciares",
+                                               "el inexorable avance del desierto del Sahara"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿Qué consecuencia ecológica positiva se espera conseguir con los árboles?",
+                              "opciones":  [
+                                               "aumentar la temperatura global",
+                                               "restaurar los suelos degradados por la sequía",
+                                               "eliminar todas las especies de insectos"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué grave problema social y humano pretende evitar este macroproyecto?",
+                              "opciones":  [
+                                               "la falta de escuelas rurales",
+                                               "las migraciones forzosas causadas por la extrema pobreza",
+                                               "la guerra entre países vecinos"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  214
+    },
+    {
+        "id":  "214",
+        "titulo":  "Tijeras genéticas a debate",
+        "curso":  "eso_1_2",
+        "tematica":  "noticias",
+        "dificultad":  "dificil",
+        "contenido":  "La revolucionaria técnica de edición genética conocida científicamente como CRISPR-Cas9 ha superado con un éxito rotundo su primer ensayo clínico para tratar a pacientes con una grave enfermedad hereditaria de la sangre. Esta asombrosa herramienta, que actúa en las células como unas tijeras moleculares extremadamente precisas, permite a los genetistas \"cortar\" y sustituir las secuencias de ADN defectuosas que causan la patología. A pesar de celebrar el innegable milagro médico, la comunidad bioética internacional debate acaloradamente sobre la urgente necesidad de establecer fronteras legales para evitar la futura creación de \"bebés de diseño\" a la carta.",
+        "palabras":  96,
+        "preguntas":  [
+                          {
+                              "p":  "¿Cómo se denomina la revolucionaria técnica mencionada en el artículo médico?",
+                              "opciones":  [
+                                               "Láser de ADN",
+                                               "Terapia de ondas",
+                                               "CRISPR-Cas9"
+                                           ],
+                              "correcta":  2
+                          },
+                          {
+                              "p":  "¿A qué herramienta cotidiana se compara el funcionamiento de esta técnica?",
+                              "opciones":  [
+                                               "a un ordenador portátil",
+                                               "a unas tijeras moleculares extremadamente precisas",
+                                               "a una lupa de gran aumento"
+                                           ],
+                              "correcta":  1
+                          },
+                          {
+                              "p":  "¿Qué logran hacer exactamente los genetistas con el ADN del paciente?",
+                              "opciones":  [
+                                               "cortar y sustituir las secuencias defectuosas",
+                                               "borrar todo el código genético",
+                                               "duplicar las células enfermas"
+                                           ],
+                              "correcta":  0
+                          },
+                          {
+                              "p":  "¿Qué peligro futuro preocupa profundamente a la comunidad bioética internacional?",
+                              "opciones":  [
+                                               "que los hospitales se queden sin dinero",
+                                               "la futura creación de \"bebés de diseño\" a la carta",
+                                               "que los virus se vuelvan invencibles"
+                                           ],
+                              "correcta":  1
+                          }
+                      ],
+        "source_row":  215
+    }
+]
